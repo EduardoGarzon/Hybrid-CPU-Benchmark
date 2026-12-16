@@ -1,0 +1,31 @@
+\begin{table}[H]
+\centering
+\caption{Potência média do pacote ($P_n$, em W, com $n$ \textit{threads}) dos programas \textit{I/O-bound}}
+\label{tab:potencia-io}
+\footnotesize
+\begin{tabular}{llcccc|cccc}
+\hline
+ & & \multicolumn{4}{c}{performance} & \multicolumn{4}{c}{powersave} \\
+Programa & Cenário & $P_1$ & $P_2$ & $P_4$ & $P_8$ & $P_1$ & $P_2$ & $P_4$ & $P_8$ \\
+\hline
+External Merge Sort & Linux Scheduler & 31,5 & 32,6 & 35,0 & 34,0 & 9,4 & 11,6 & 11,6 & 13,8 \\
+ & P-cores Only & 28,1 & 32,0 & 34,6 & 34,9 & 9,5 & 11,4 & 12,2 & 13,0 \\
+ & P-cores Pinned & 25,9 & 28,6 & 30,4 & 34,3 & 10,1 & 11,3 & 13,3 & 12,7 \\
+ & E-cores Only & 17,3 & 17,3 & 17,6 & 19,5 & 9,9 & 11,5 & 11,9 & 11,3 \\
+ & E-cores Pinned & 16,5 & 17,4 & 17,6 & 22,6 & 9,8 & 11,5 & 11,1 & 11,0 \\
+\hline
+Parallel Grep & Linux Scheduler & 36,2 & 44,2 & 52,0 & 72,6 & 9,0 & 9,8 & 13,8 & 22,2 \\
+ & P-cores Only & 36,9 & 44,5 & 51,2 & 72,1 & 9,1 & 9,8 & 13,6 & 23,8 \\
+ & P-cores Pinned & 32,7 & 38,6 & 50,3 & 72,5 & 8,4 & 10,0 & 13,0 & 21,6 \\
+ & E-cores Only & 20,0 & 22,9 & 27,4 & 37,8 & 6,9 & 7,9 & 12,2 & 12,7 \\
+ & E-cores Pinned & 21,5 & 23,0 & 27,1 & 39,7 & 7,2 & 7,4 & 10,3 & 12,2 \\
+\hline
+Huffman & Linux Scheduler & 30,4 & 29,1 & 30,0 & 29,2 & 11,5 & 10,8 & 10,4 & 11,5 \\
+ & P-cores Only & 30,5 & 28,7 & 29,1 & 29,2 & 10,9 & 10,8 & 10,4 & 12,1 \\
+ & P-cores Pinned & 27,0 & 25,5 & 26,0 & 26,1 & 10,9 & 10,5 & 10,4 & 12,1 \\
+ & E-cores Only & 18,6 & 17,8 & 18,0 & 18,2 & 11,1 & 11,1 & 10,8 & 12,2 \\
+ & E-cores Pinned & 18,7 & 18,6 & 17,9 & 23,0 & 11,3 & 11,4 & 10,8 & 11,2 \\
+\hline
+\end{tabular}
+\legend{Fonte: Elaborado pelo autor.}
+\end{table}

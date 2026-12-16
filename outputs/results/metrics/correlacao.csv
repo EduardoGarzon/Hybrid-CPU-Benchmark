@@ -1,0 +1,2521 @@
+program,profile,scenario_id,scenario_name,governor,threads,par,n_execucoes,rho,status
+md,cpu,s01,linux-scheduler,performance,1,energia,30,0.034037819799777554,calculado
+md,cpu,s02,p-core only,performance,1,energia,30,-0.30545050055617357,calculado
+md,cpu,s03,p-core pinned,performance,1,energia,30,0.3259176863181313,calculado
+md,cpu,s04,e-core only,performance,1,energia,30,0.174638487208009,calculado
+md,cpu,s05,e-core pinned,performance,1,energia,30,0.1599555061179088,calculado
+md,cpu,s01,linux-scheduler,powersave,1,energia,30,-0.037152391546162414,calculado
+md,cpu,s02,p-core only,powersave,1,energia,30,0.7775305895439379,calculado
+md,cpu,s03,p-core pinned,powersave,1,energia,30,0.25962180200222473,calculado
+md,cpu,s04,e-core only,powersave,1,energia,30,0.43492769744160176,calculado
+md,cpu,s05,e-core pinned,powersave,1,energia,30,-0.13192436040044497,calculado
+md,cpu,s01,linux-scheduler,performance,2,energia,30,0.38242491657397115,calculado
+md,cpu,s02,p-core only,performance,2,energia,30,0.41668520578420476,calculado
+md,cpu,s03,p-core pinned,performance,2,energia,30,0.30812013348164635,calculado
+md,cpu,s04,e-core only,performance,2,energia,30,0.011790878754171315,calculado
+md,cpu,s05,e-core pinned,performance,2,energia,30,-0.03092324805339268,calculado
+md,cpu,s01,linux-scheduler,powersave,2,energia,30,0.20088987764182423,calculado
+md,cpu,s02,p-core only,powersave,2,energia,30,0.38998887652947717,calculado
+md,cpu,s03,p-core pinned,powersave,2,energia,30,0.15550611790878752,calculado
+md,cpu,s04,e-core only,powersave,2,energia,30,-0.3610678531701891,calculado
+md,cpu,s05,e-core pinned,powersave,2,energia,30,0.3588431590656285,calculado
+md,cpu,s01,linux-scheduler,performance,4,energia,30,-0.2031145717463849,calculado
+md,cpu,s02,p-core only,performance,4,energia,30,-0.4553948832035596,calculado
+md,cpu,s03,p-core pinned,performance,4,energia,30,-0.4478309232480534,calculado
+md,cpu,s04,e-core only,performance,4,energia,30,0.13370411568409346,calculado
+md,cpu,s05,e-core pinned,performance,4,energia,30,-0.20489432703003344,calculado
+md,cpu,s01,linux-scheduler,powersave,4,energia,30,0.29788654060066744,calculado
+md,cpu,s02,p-core only,powersave,4,energia,30,0.057174638487208065,calculado
+md,cpu,s03,p-core pinned,powersave,4,energia,30,0.15550611790878757,calculado
+md,cpu,s04,e-core only,powersave,4,energia,30,0.11145717463848716,calculado
+md,cpu,s05,e-core pinned,powersave,4,energia,30,-0.2747497219132371,calculado
+md,cpu,s01,linux-scheduler,performance,8,energia,30,0.13592880978865404,calculado
+md,cpu,s02,p-core only,performance,8,energia,30,0.3352614015572859,calculado
+md,cpu,s03,p-core pinned,performance,8,energia,30,0.4745272525027809,calculado
+md,cpu,s04,e-core only,performance,8,energia,30,-0.47586206896551736,calculado
+md,cpu,s05,e-core pinned,performance,8,energia,30,-0.1728587319243605,calculado
+md,cpu,s01,linux-scheduler,powersave,8,energia,30,0.5163515016685206,calculado
+md,cpu,s02,p-core only,powersave,8,energia,30,0.6867630700778642,calculado
+md,cpu,s03,p-core pinned,powersave,8,energia,30,0.7486095661846497,calculado
+md,cpu,s04,e-core only,powersave,8,energia,30,-0.014460511679644045,calculado
+md,cpu,s05,e-core pinned,powersave,8,energia,30,0.2400444938820913,calculado
+md,cpu,s01,linux-scheduler,performance,1,ipc_p,30,0.013125695216907679,calculado
+md,cpu,s02,p-core only,performance,1,ipc_p,30,0.04738598442714128,calculado
+md,cpu,s03,p-core pinned,performance,1,ipc_p,30,-0.09454949944382648,calculado
+md,cpu,s04,e-core only,performance,1,ipc_p,0,,pmu_nao_medida
+md,cpu,s05,e-core pinned,performance,1,ipc_p,0,,pmu_nao_medida
+md,cpu,s01,linux-scheduler,powersave,1,ipc_p,30,-0.6596218020022248,calculado
+md,cpu,s02,p-core only,powersave,1,ipc_p,30,-0.7855394883203561,calculado
+md,cpu,s03,p-core pinned,powersave,1,ipc_p,30,-0.6947719688542825,calculado
+md,cpu,s04,e-core only,powersave,1,ipc_p,0,,pmu_nao_medida
+md,cpu,s05,e-core pinned,powersave,1,ipc_p,0,,pmu_nao_medida
+md,cpu,s01,linux-scheduler,performance,2,ipc_p,30,-0.12791991101223588,calculado
+md,cpu,s02,p-core only,performance,2,ipc_p,30,-0.239154616240267,calculado
+md,cpu,s03,p-core pinned,performance,2,ipc_p,30,-0.46740823136818704,calculado
+md,cpu,s04,e-core only,performance,2,ipc_p,0,,pmu_nao_medida
+md,cpu,s05,e-core pinned,performance,2,ipc_p,0,,pmu_nao_medida
+md,cpu,s01,linux-scheduler,powersave,2,ipc_p,30,-0.5884315906562847,calculado
+md,cpu,s02,p-core only,powersave,2,ipc_p,30,-0.3303670745272524,calculado
+md,cpu,s03,p-core pinned,powersave,2,ipc_p,30,-0.7583982202447165,calculado
+md,cpu,s04,e-core only,powersave,2,ipc_p,0,,pmu_nao_medida
+md,cpu,s05,e-core pinned,powersave,2,ipc_p,0,,pmu_nao_medida
+md,cpu,s01,linux-scheduler,performance,4,ipc_p,30,-0.21156840934371515,calculado
+md,cpu,s02,p-core only,performance,4,ipc_p,30,-0.1007786429365962,calculado
+md,cpu,s03,p-core pinned,performance,4,ipc_p,30,-0.520800889877642,calculado
+md,cpu,s04,e-core only,performance,4,ipc_p,0,,pmu_nao_medida
+md,cpu,s05,e-core pinned,performance,4,ipc_p,0,,pmu_nao_medida
+md,cpu,s01,linux-scheduler,powersave,4,ipc_p,30,-0.7664071190211347,calculado
+md,cpu,s02,p-core only,powersave,4,ipc_p,30,-0.7624026696329256,calculado
+md,cpu,s03,p-core pinned,powersave,4,ipc_p,30,-0.5563959955506119,calculado
+md,cpu,s04,e-core only,powersave,4,ipc_p,0,,pmu_nao_medida
+md,cpu,s05,e-core pinned,powersave,4,ipc_p,0,,pmu_nao_medida
+md,cpu,s01,linux-scheduler,performance,8,ipc_p,30,-0.35617352614015574,calculado
+md,cpu,s02,p-core only,performance,8,ipc_p,30,-0.05628476084538377,calculado
+md,cpu,s03,p-core pinned,performance,8,ipc_p,30,-0.6467185761957733,calculado
+md,cpu,s04,e-core only,performance,8,ipc_p,0,,pmu_nao_medida
+md,cpu,s05,e-core pinned,performance,8,ipc_p,0,,pmu_nao_medida
+md,cpu,s01,linux-scheduler,powersave,8,ipc_p,30,-0.48209121245828684,calculado
+md,cpu,s02,p-core only,powersave,8,ipc_p,30,-0.6302558398220246,calculado
+md,cpu,s03,p-core pinned,powersave,8,ipc_p,30,-0.678309232480534,calculado
+md,cpu,s04,e-core only,powersave,8,ipc_p,0,,pmu_nao_medida
+md,cpu,s05,e-core pinned,powersave,8,ipc_p,0,,pmu_nao_medida
+md,cpu,s01,linux-scheduler,performance,1,ipc_e,30,-0.19154616240266964,calculado
+md,cpu,s02,p-core only,performance,1,ipc_e,0,,pmu_nao_medida
+md,cpu,s03,p-core pinned,performance,1,ipc_e,0,,pmu_nao_medida
+md,cpu,s04,e-core only,performance,1,ipc_e,30,-0.900333704115684,calculado
+md,cpu,s05,e-core pinned,performance,1,ipc_e,30,-0.796218020022247,calculado
+md,cpu,s01,linux-scheduler,powersave,1,ipc_e,30,-0.19688542825361516,calculado
+md,cpu,s02,p-core only,powersave,1,ipc_e,0,,pmu_nao_medida
+md,cpu,s03,p-core pinned,powersave,1,ipc_e,0,,pmu_nao_medida
+md,cpu,s04,e-core only,powersave,1,ipc_e,30,-0.9617352614015577,calculado
+md,cpu,s05,e-core pinned,powersave,1,ipc_e,30,-0.7726362625139045,calculado
+md,cpu,s01,linux-scheduler,performance,2,ipc_e,30,-0.10923248053392653,calculado
+md,cpu,s02,p-core only,performance,2,ipc_e,0,,pmu_nao_medida
+md,cpu,s03,p-core pinned,performance,2,ipc_e,0,,pmu_nao_medida
+md,cpu,s04,e-core only,performance,2,ipc_e,30,-0.5906562847608455,calculado
+md,cpu,s05,e-core pinned,performance,2,ipc_e,30,-0.5203559510567297,calculado
+md,cpu,s01,linux-scheduler,powersave,2,ipc_e,30,0.4674082313681869,calculado
+md,cpu,s02,p-core only,powersave,2,ipc_e,0,,pmu_nao_medida
+md,cpu,s03,p-core pinned,powersave,2,ipc_e,0,,pmu_nao_medida
+md,cpu,s04,e-core only,powersave,2,ipc_e,30,-0.5248053392658509,calculado
+md,cpu,s05,e-core pinned,powersave,2,ipc_e,30,-0.47630700778642954,calculado
+md,cpu,s01,linux-scheduler,performance,4,ipc_e,30,0.03403781979977755,calculado
+md,cpu,s02,p-core only,performance,4,ipc_e,0,,pmu_nao_medida
+md,cpu,s03,p-core pinned,performance,4,ipc_e,0,,pmu_nao_medida
+md,cpu,s04,e-core only,performance,4,ipc_e,30,-0.4794215795328142,calculado
+md,cpu,s05,e-core pinned,performance,4,ipc_e,30,-0.29655172413793096,calculado
+md,cpu,s01,linux-scheduler,powersave,4,ipc_e,30,-0.09677419354838714,calculado
+md,cpu,s02,p-core only,powersave,4,ipc_e,0,,pmu_nao_medida
+md,cpu,s03,p-core pinned,powersave,4,ipc_e,0,,pmu_nao_medida
+md,cpu,s04,e-core only,powersave,4,ipc_e,30,-0.7263626251390434,calculado
+md,cpu,s05,e-core pinned,powersave,4,ipc_e,30,-0.35795328142380434,calculado
+md,cpu,s01,linux-scheduler,performance,8,ipc_e,30,-0.3308120133481647,calculado
+md,cpu,s02,p-core only,performance,8,ipc_e,0,,pmu_nao_medida
+md,cpu,s03,p-core pinned,performance,8,ipc_e,0,,pmu_nao_medida
+md,cpu,s04,e-core only,performance,8,ipc_e,30,-0.6818687430478308,calculado
+md,cpu,s05,e-core pinned,performance,8,ipc_e,30,-0.37931034482758624,calculado
+md,cpu,s01,linux-scheduler,powersave,8,ipc_e,30,-0.300111234705228,calculado
+md,cpu,s02,p-core only,powersave,8,ipc_e,0,,pmu_nao_medida
+md,cpu,s03,p-core pinned,powersave,8,ipc_e,0,,pmu_nao_medida
+md,cpu,s04,e-core only,powersave,8,ipc_e,30,-0.8322580645161288,calculado
+md,cpu,s05,e-core pinned,powersave,8,ipc_e,30,-0.41624026696329264,calculado
+md,cpu,s01,linux-scheduler,performance,1,miss_p,30,-0.04516129032258061,calculado
+md,cpu,s02,p-core only,performance,1,miss_p,30,-0.20533926585094553,calculado
+md,cpu,s03,p-core pinned,performance,1,miss_p,30,-0.34860956618464956,calculado
+md,cpu,s04,e-core only,performance,1,miss_p,0,,pmu_nao_medida
+md,cpu,s05,e-core pinned,performance,1,miss_p,0,,pmu_nao_medida
+md,cpu,s01,linux-scheduler,powersave,1,miss_p,30,0.002892102335928785,calculado
+md,cpu,s02,p-core only,powersave,1,miss_p,30,-0.7410456062291436,calculado
+md,cpu,s03,p-core pinned,powersave,1,miss_p,30,0.36373748609566176,calculado
+md,cpu,s04,e-core only,powersave,1,miss_p,0,,pmu_nao_medida
+md,cpu,s05,e-core pinned,powersave,1,miss_p,0,,pmu_nao_medida
+md,cpu,s01,linux-scheduler,performance,2,miss_p,30,-0.016240266963292557,calculado
+md,cpu,s02,p-core only,performance,2,miss_p,30,-0.02380422691879867,calculado
+md,cpu,s03,p-core pinned,performance,2,miss_p,30,-0.18442714126807563,calculado
+md,cpu,s04,e-core only,performance,2,miss_p,0,,pmu_nao_medida
+md,cpu,s05,e-core pinned,performance,2,miss_p,0,,pmu_nao_medida
+md,cpu,s01,linux-scheduler,powersave,2,miss_p,30,-0.09944382647385987,calculado
+md,cpu,s02,p-core only,powersave,2,miss_p,30,0.2565072302558398,calculado
+md,cpu,s03,p-core pinned,powersave,2,miss_p,30,-0.4344827586206896,calculado
+md,cpu,s04,e-core only,powersave,2,miss_p,0,,pmu_nao_medida
+md,cpu,s05,e-core pinned,powersave,2,miss_p,0,,pmu_nao_medida
+md,cpu,s01,linux-scheduler,performance,4,miss_p,30,-0.012235817575083437,calculado
+md,cpu,s02,p-core only,performance,4,miss_p,30,0.011790878754171289,calculado
+md,cpu,s03,p-core pinned,performance,4,miss_p,30,0.296106785317019,calculado
+md,cpu,s04,e-core only,performance,4,miss_p,0,,pmu_nao_medida
+md,cpu,s05,e-core pinned,performance,4,miss_p,0,,pmu_nao_medida
+md,cpu,s01,linux-scheduler,powersave,4,miss_p,30,-0.08520578420467184,calculado
+md,cpu,s02,p-core only,powersave,4,miss_p,30,-0.39443826473859855,calculado
+md,cpu,s03,p-core pinned,powersave,4,miss_p,30,-0.3686318131256953,calculado
+md,cpu,s04,e-core only,powersave,4,miss_p,0,,pmu_nao_medida
+md,cpu,s05,e-core pinned,powersave,4,miss_p,0,,pmu_nao_medida
+md,cpu,s01,linux-scheduler,performance,8,miss_p,30,0.18531701890989993,calculado
+md,cpu,s02,p-core only,performance,8,miss_p,30,0.08743047830923244,calculado
+md,cpu,s03,p-core pinned,performance,8,miss_p,30,0.3695216907675196,calculado
+md,cpu,s04,e-core only,performance,8,miss_p,0,,pmu_nao_medida
+md,cpu,s05,e-core pinned,performance,8,miss_p,0,,pmu_nao_medida
+md,cpu,s01,linux-scheduler,powersave,8,miss_p,30,0.42513904338153513,calculado
+md,cpu,s02,p-core only,powersave,8,miss_p,30,0.10077864293659623,calculado
+md,cpu,s03,p-core pinned,powersave,8,miss_p,30,0.08965517241379312,calculado
+md,cpu,s04,e-core only,powersave,8,miss_p,0,,pmu_nao_medida
+md,cpu,s05,e-core pinned,powersave,8,miss_p,0,,pmu_nao_medida
+md,cpu,s01,linux-scheduler,performance,1,miss_e,30,0.07363737486095669,calculado
+md,cpu,s02,p-core only,performance,1,miss_e,0,,pmu_nao_medida
+md,cpu,s03,p-core pinned,performance,1,miss_e,0,,pmu_nao_medida
+md,cpu,s04,e-core only,performance,1,miss_e,30,0.20355951056729707,calculado
+md,cpu,s05,e-core pinned,performance,1,miss_e,30,-0.08787541713014463,calculado
+md,cpu,s01,linux-scheduler,powersave,1,miss_e,30,-0.228476084538376,calculado
+md,cpu,s02,p-core only,powersave,1,miss_e,0,,pmu_nao_medida
+md,cpu,s03,p-core pinned,powersave,1,miss_e,0,,pmu_nao_medida
+md,cpu,s04,e-core only,powersave,1,miss_e,30,-0.17730812013348168,calculado
+md,cpu,s05,e-core pinned,powersave,1,miss_e,30,0.15550611790878757,calculado
+md,cpu,s01,linux-scheduler,performance,2,miss_e,30,-0.031368186874304795,calculado
+md,cpu,s02,p-core only,performance,2,miss_e,0,,pmu_nao_medida
+md,cpu,s03,p-core pinned,performance,2,miss_e,0,,pmu_nao_medida
+md,cpu,s04,e-core only,performance,2,miss_e,30,-0.08387096774193552,calculado
+md,cpu,s05,e-core pinned,performance,2,miss_e,30,0.16484983314794224,calculado
+md,cpu,s01,linux-scheduler,powersave,2,miss_e,30,0.03715239154616239,calculado
+md,cpu,s02,p-core only,powersave,2,miss_e,0,,pmu_nao_medida
+md,cpu,s03,p-core pinned,powersave,2,miss_e,0,,pmu_nao_medida
+md,cpu,s04,e-core only,powersave,2,miss_e,30,-0.2872080088987764,calculado
+md,cpu,s05,e-core pinned,powersave,2,miss_e,30,0.14616240266963298,calculado
+md,cpu,s01,linux-scheduler,performance,4,miss_e,30,-0.028253615127919934,calculado
+md,cpu,s02,p-core only,performance,4,miss_e,0,,pmu_nao_medida
+md,cpu,s03,p-core pinned,performance,4,miss_e,0,,pmu_nao_medida
+md,cpu,s04,e-core only,performance,4,miss_e,30,0.09632925472747501,calculado
+md,cpu,s05,e-core pinned,performance,4,miss_e,30,0.27741935483870966,calculado
+md,cpu,s01,linux-scheduler,powersave,4,miss_e,30,0.1973303670745272,calculado
+md,cpu,s02,p-core only,powersave,4,miss_e,0,,pmu_nao_medida
+md,cpu,s03,p-core pinned,powersave,4,miss_e,0,,pmu_nao_medida
+md,cpu,s04,e-core only,powersave,4,miss_e,30,0.1675194660734149,calculado
+md,cpu,s05,e-core pinned,powersave,4,miss_e,30,0.21601779755283662,calculado
+md,cpu,s01,linux-scheduler,performance,8,miss_e,30,0.002892102335928803,calculado
+md,cpu,s02,p-core only,performance,8,miss_e,0,,pmu_nao_medida
+md,cpu,s03,p-core pinned,performance,8,miss_e,0,,pmu_nao_medida
+md,cpu,s04,e-core only,performance,8,miss_e,30,0.37130144605116805,calculado
+md,cpu,s05,e-core pinned,performance,8,miss_e,30,0.28231368186874306,calculado
+md,cpu,s01,linux-scheduler,powersave,8,miss_e,30,-0.5025583982202447,calculado
+md,cpu,s02,p-core only,powersave,8,miss_e,0,,pmu_nao_medida
+md,cpu,s03,p-core pinned,powersave,8,miss_e,0,,pmu_nao_medida
+md,cpu,s04,e-core only,powersave,8,miss_e,30,0.406896551724138,calculado
+md,cpu,s05,e-core pinned,powersave,8,miss_e,30,0.5701890989988877,calculado
+md,cpu,s01,linux-scheduler,performance,1,freq,30,-0.8945494994438267,calculado
+md,cpu,s02,p-core only,performance,1,freq,30,-0.9866518353726365,calculado
+md,cpu,s03,p-core pinned,performance,1,freq,30,-0.9895416355353509,calculado
+md,cpu,s04,e-core only,performance,1,freq,30,0.3960838147399337,calculado
+md,cpu,s05,e-core pinned,performance,1,freq,30,0.1609062974581694,calculado
+md,cpu,s01,linux-scheduler,powersave,1,freq,30,-0.2793808001053063,calculado
+md,cpu,s02,p-core only,powersave,1,freq,30,-0.8249490778876818,calculado
+md,cpu,s03,p-core pinned,powersave,1,freq,30,0.00567349014586617,calculado
+md,cpu,s04,e-core only,powersave,1,freq,30,0.259416646850118,calculado
+md,cpu,s05,e-core pinned,powersave,1,freq,30,-0.33875123839888793,calculado
+md,cpu,s01,linux-scheduler,performance,2,freq,30,-0.7806451612903228,calculado
+md,cpu,s02,p-core only,performance,2,freq,30,-0.9154616240266962,calculado
+md,cpu,s03,p-core pinned,performance,2,freq,30,-0.23965287642715835,calculado
+md,cpu,s04,e-core only,performance,2,freq,30,-0.2532546762341868,calculado
+md,cpu,s05,e-core pinned,performance,2,freq,30,0.07317169633796866,calculado
+md,cpu,s01,linux-scheduler,powersave,2,freq,30,-0.4948104356979935,calculado
+md,cpu,s02,p-core only,powersave,2,freq,30,-0.7069973976353434,calculado
+md,cpu,s03,p-core pinned,powersave,2,freq,30,-0.4597793134687804,calculado
+md,cpu,s04,e-core only,powersave,2,freq,30,-0.3068856063620094,calculado
+md,cpu,s05,e-core pinned,powersave,2,freq,30,-0.025855708438841832,calculado
+md,cpu,s01,linux-scheduler,performance,4,freq,30,-0.8647385984427144,calculado
+md,cpu,s02,p-core only,performance,4,freq,30,-0.7159862097926006,calculado
+md,cpu,s03,p-core pinned,performance,4,freq,30,-0.8776418242491657,calculado
+md,cpu,s04,e-core only,performance,4,freq,30,0.031299869129326044,calculado
+md,cpu,s05,e-core pinned,performance,4,freq,30,0.014512878303512299,calculado
+md,cpu,s01,linux-scheduler,powersave,4,freq,30,-0.2313283833555779,calculado
+md,cpu,s02,p-core only,powersave,4,freq,30,0.039736741754452846,calculado
+md,cpu,s03,p-core pinned,powersave,4,freq,30,-0.17461092026891123,calculado
+md,cpu,s04,e-core only,powersave,4,freq,30,0.24603948996045763,calculado
+md,cpu,s05,e-core pinned,powersave,4,freq,30,0.06756895041268478,calculado
+md,cpu,s01,linux-scheduler,performance,8,freq,30,-0.5737486095661848,calculado
+md,cpu,s02,p-core only,performance,8,freq,30,-0.6191323692992217,calculado
+md,cpu,s03,p-core pinned,performance,8,freq,30,-0.5501668520578422,calculado
+md,cpu,s04,e-core only,performance,8,freq,30,-0.9718544948334619,calculado
+md,cpu,s05,e-core pinned,performance,8,freq,30,-0.7805018597108804,calculado
+md,cpu,s01,linux-scheduler,powersave,8,freq,30,-0.855952673523457,calculado
+md,cpu,s02,p-core only,powersave,8,freq,30,-0.22053801113435026,calculado
+md,cpu,s03,p-core pinned,powersave,8,freq,30,-0.4339888170310242,calculado
+md,cpu,s04,e-core only,powersave,8,freq,30,-0.5200634630368065,calculado
+md,cpu,s05,e-core pinned,powersave,8,freq,30,0.09967661420652081,calculado
+md,cpu,s01,linux-scheduler,performance,1,migr,30,0.06172021767624406,calculado
+md,cpu,s02,p-core only,performance,1,migr,30,0.46872689525217837,calculado
+md,cpu,s03,p-core pinned,performance,1,migr,30,,metrica_constante
+md,cpu,s04,e-core only,performance,1,migr,30,-0.13386670452425758,calculado
+md,cpu,s05,e-core pinned,performance,1,migr,30,,metrica_constante
+md,cpu,s01,linux-scheduler,powersave,1,migr,30,-0.11497340188065672,calculado
+md,cpu,s02,p-core only,powersave,1,migr,30,0.1230744814521719,calculado
+md,cpu,s03,p-core pinned,powersave,1,migr,30,,metrica_constante
+md,cpu,s04,e-core only,powersave,1,migr,30,-0.0999305089691655,calculado
+md,cpu,s05,e-core pinned,powersave,1,migr,30,,metrica_constante
+md,cpu,s01,linux-scheduler,performance,2,migr,30,0.23219061277919803,calculado
+md,cpu,s02,p-core only,performance,2,migr,30,0.41834589123743177,calculado
+md,cpu,s03,p-core pinned,performance,2,migr,30,,metrica_constante
+md,cpu,s04,e-core only,performance,2,migr,30,0.08097164916966151,calculado
+md,cpu,s05,e-core pinned,performance,2,migr,30,,metrica_constante
+md,cpu,s01,linux-scheduler,powersave,2,migr,30,0.3083483631097039,calculado
+md,cpu,s02,p-core only,powersave,2,migr,30,0.4737694885770171,calculado
+md,cpu,s03,p-core pinned,powersave,2,migr,30,,metrica_constante
+md,cpu,s04,e-core only,powersave,2,migr,30,0.037870980996331,calculado
+md,cpu,s05,e-core pinned,powersave,2,migr,30,,metrica_constante
+md,cpu,s01,linux-scheduler,performance,4,migr,30,-0.6213570634037818,calculado
+md,cpu,s02,p-core only,performance,4,migr,30,-0.5461624026696328,calculado
+md,cpu,s03,p-core pinned,performance,4,migr,30,,metrica_constante
+md,cpu,s04,e-core only,performance,4,migr,30,0.035038092561574384,calculado
+md,cpu,s05,e-core pinned,performance,4,migr,30,,metrica_constante
+md,cpu,s01,linux-scheduler,powersave,4,migr,30,0.17483160400413106,calculado
+md,cpu,s02,p-core only,powersave,4,migr,30,-0.10259643441313128,calculado
+md,cpu,s03,p-core pinned,powersave,4,migr,30,,metrica_constante
+md,cpu,s04,e-core only,powersave,4,migr,30,0.10380475550349437,calculado
+md,cpu,s05,e-core pinned,powersave,4,migr,30,,metrica_constante
+md,cpu,s01,linux-scheduler,performance,8,migr,30,-0.5007786429365964,calculado
+md,cpu,s02,p-core only,performance,8,migr,30,-0.6631813125695216,calculado
+md,cpu,s03,p-core pinned,performance,8,migr,30,,metrica_constante
+md,cpu,s04,e-core only,performance,8,migr,30,0.2801167769391591,calculado
+md,cpu,s05,e-core pinned,performance,8,migr,30,,metrica_constante
+md,cpu,s01,linux-scheduler,powersave,8,migr,30,0.8335928809788655,calculado
+md,cpu,s02,p-core only,powersave,8,migr,30,0.6015355848673497,calculado
+md,cpu,s03,p-core pinned,powersave,8,migr,30,,metrica_constante
+md,cpu,s04,e-core only,powersave,8,migr,30,0.2093058698985082,calculado
+md,cpu,s05,e-core pinned,powersave,8,migr,30,,metrica_constante
+mandel,cpu,s01,linux-scheduler,performance,1,energia,30,0.2667408231368187,calculado
+mandel,cpu,s02,p-core only,performance,1,energia,30,0.6440489432703005,calculado
+mandel,cpu,s03,p-core pinned,performance,1,energia,30,0.2622914349276974,calculado
+mandel,cpu,s04,e-core only,performance,1,energia,30,-0.03492769744160177,calculado
+mandel,cpu,s05,e-core pinned,performance,1,energia,30,0.175083426028921,calculado
+mandel,cpu,s01,linux-scheduler,powersave,1,energia,30,0.3601779755283649,calculado
+mandel,cpu,s02,p-core only,powersave,1,energia,30,0.735706340378198,calculado
+mandel,cpu,s03,p-core pinned,powersave,1,energia,30,0.4300333704115687,calculado
+mandel,cpu,s04,e-core only,powersave,1,energia,30,0.771301446051168,calculado
+mandel,cpu,s05,e-core pinned,powersave,1,energia,30,-0.049165739710789746,calculado
+mandel,cpu,s01,linux-scheduler,performance,2,energia,30,0.4883203559510566,calculado
+mandel,cpu,s02,p-core only,performance,2,energia,30,0.5848720800889877,calculado
+mandel,cpu,s03,p-core pinned,performance,2,energia,30,0.18843159065628484,calculado
+mandel,cpu,s04,e-core only,performance,2,energia,30,0.07675194660734155,calculado
+mandel,cpu,s05,e-core pinned,performance,2,energia,30,0.08698553948832037,calculado
+mandel,cpu,s01,linux-scheduler,powersave,2,energia,30,-0.5288097886540603,calculado
+mandel,cpu,s02,p-core only,powersave,2,energia,30,-0.761067853170189,calculado
+mandel,cpu,s03,p-core pinned,powersave,2,energia,30,0.18887652947719688,calculado
+mandel,cpu,s04,e-core only,powersave,2,energia,30,0.0353726362625139,calculado
+mandel,cpu,s05,e-core pinned,powersave,2,energia,30,0.3561735261401558,calculado
+mandel,cpu,s01,linux-scheduler,performance,4,energia,30,0.3196885428253614,calculado
+mandel,cpu,s02,p-core only,performance,4,energia,30,0.4491657397107898,calculado
+mandel,cpu,s03,p-core pinned,performance,4,energia,30,-0.2894327030033371,calculado
+mandel,cpu,s04,e-core only,performance,4,energia,30,0.13948832035595107,calculado
+mandel,cpu,s05,e-core pinned,performance,4,energia,30,0.44160177975528375,calculado
+mandel,cpu,s01,linux-scheduler,powersave,4,energia,30,0.456729699666296,calculado
+mandel,cpu,s02,p-core only,powersave,4,energia,30,-0.24493882091212463,calculado
+mandel,cpu,s03,p-core pinned,powersave,4,energia,30,0.21334816462736375,calculado
+mandel,cpu,s04,e-core only,powersave,4,energia,30,0.17018909899888768,calculado
+mandel,cpu,s05,e-core pinned,powersave,4,energia,30,0.2218020022246941,calculado
+mandel,cpu,s01,linux-scheduler,performance,8,energia,30,0.3713014460511682,calculado
+mandel,cpu,s02,p-core only,performance,8,energia,30,0.12258064516129032,calculado
+mandel,cpu,s03,p-core pinned,performance,8,energia,30,-0.07052280311457179,calculado
+mandel,cpu,s04,e-core only,performance,8,energia,30,-0.21112347052280311,calculado
+mandel,cpu,s05,e-core pinned,performance,8,energia,30,0.1488320355951058,calculado
+mandel,cpu,s01,linux-scheduler,powersave,8,energia,30,0.23470522803114569,calculado
+mandel,cpu,s02,p-core only,powersave,8,energia,30,0.30011123470522816,calculado
+mandel,cpu,s03,p-core pinned,powersave,8,energia,30,0.2169076751946607,calculado
+mandel,cpu,s04,e-core only,powersave,8,energia,30,0.25472747497219145,calculado
+mandel,cpu,s05,e-core pinned,powersave,8,energia,30,-0.38687430478309237,calculado
+mandel,cpu,s01,linux-scheduler,performance,1,ipc_p,30,-0.1741935483870968,calculado
+mandel,cpu,s02,p-core only,performance,1,ipc_p,30,-0.31879866518353733,calculado
+mandel,cpu,s03,p-core pinned,performance,1,ipc_p,30,-0.6542825361512793,calculado
+mandel,cpu,s04,e-core only,performance,1,ipc_p,0,,pmu_nao_medida
+mandel,cpu,s05,e-core pinned,performance,1,ipc_p,0,,pmu_nao_medida
+mandel,cpu,s01,linux-scheduler,powersave,1,ipc_p,30,-0.15595105672969967,calculado
+mandel,cpu,s02,p-core only,powersave,1,ipc_p,30,-0.8278086763070077,calculado
+mandel,cpu,s03,p-core pinned,powersave,1,ipc_p,30,-0.6867630700778644,calculado
+mandel,cpu,s04,e-core only,powersave,1,ipc_p,0,,pmu_nao_medida
+mandel,cpu,s05,e-core pinned,powersave,1,ipc_p,0,,pmu_nao_medida
+mandel,cpu,s01,linux-scheduler,performance,2,ipc_p,30,-0.5047830923248052,calculado
+mandel,cpu,s02,p-core only,performance,2,ipc_p,30,-0.07853170189099001,calculado
+mandel,cpu,s03,p-core pinned,performance,2,ipc_p,30,-0.5132369299221357,calculado
+mandel,cpu,s04,e-core only,performance,2,ipc_p,0,,pmu_nao_medida
+mandel,cpu,s05,e-core pinned,performance,2,ipc_p,0,,pmu_nao_medida
+mandel,cpu,s01,linux-scheduler,powersave,2,ipc_p,30,-0.002447163515016645,calculado
+mandel,cpu,s02,p-core only,powersave,2,ipc_p,30,-0.1604004449388209,calculado
+mandel,cpu,s03,p-core pinned,powersave,2,ipc_p,30,0.19688542825361502,calculado
+mandel,cpu,s04,e-core only,powersave,2,ipc_p,0,,pmu_nao_medida
+mandel,cpu,s05,e-core pinned,powersave,2,ipc_p,0,,pmu_nao_medida
+mandel,cpu,s01,linux-scheduler,performance,4,ipc_p,30,-0.5755283648498332,calculado
+mandel,cpu,s02,p-core only,performance,4,ipc_p,30,0.07586206896551727,calculado
+mandel,cpu,s03,p-core pinned,performance,4,ipc_p,30,-0.3085650723025584,calculado
+mandel,cpu,s04,e-core only,performance,4,ipc_p,0,,pmu_nao_medida
+mandel,cpu,s05,e-core pinned,performance,4,ipc_p,0,,pmu_nao_medida
+mandel,cpu,s01,linux-scheduler,powersave,4,ipc_p,30,-0.15773081201334813,calculado
+mandel,cpu,s02,p-core only,powersave,4,ipc_p,30,0.41268075639599555,calculado
+mandel,cpu,s03,p-core pinned,powersave,4,ipc_p,30,-0.5866518353726363,calculado
+mandel,cpu,s04,e-core only,powersave,4,ipc_p,0,,pmu_nao_medida
+mandel,cpu,s05,e-core pinned,powersave,4,ipc_p,0,,pmu_nao_medida
+mandel,cpu,s01,linux-scheduler,performance,8,ipc_p,30,-0.22402669632925473,calculado
+mandel,cpu,s02,p-core only,performance,8,ipc_p,30,-0.10478309232480532,calculado
+mandel,cpu,s03,p-core pinned,performance,8,ipc_p,30,-0.4389321468298109,calculado
+mandel,cpu,s04,e-core only,performance,8,ipc_p,0,,pmu_nao_medida
+mandel,cpu,s05,e-core pinned,performance,8,ipc_p,0,,pmu_nao_medida
+mandel,cpu,s01,linux-scheduler,powersave,8,ipc_p,30,-0.18665183537263633,calculado
+mandel,cpu,s02,p-core only,powersave,8,ipc_p,30,-0.3619577308120134,calculado
+mandel,cpu,s03,p-core pinned,powersave,8,ipc_p,30,-0.33659621802002226,calculado
+mandel,cpu,s04,e-core only,powersave,8,ipc_p,0,,pmu_nao_medida
+mandel,cpu,s05,e-core pinned,powersave,8,ipc_p,0,,pmu_nao_medida
+mandel,cpu,s01,linux-scheduler,performance,1,ipc_e,30,-0.25650723025583977,calculado
+mandel,cpu,s02,p-core only,performance,1,ipc_e,0,,pmu_nao_medida
+mandel,cpu,s03,p-core pinned,performance,1,ipc_e,0,,pmu_nao_medida
+mandel,cpu,s04,e-core only,performance,1,ipc_e,30,-0.06162402669632923,calculado
+mandel,cpu,s05,e-core pinned,performance,1,ipc_e,30,-0.33748609566184656,calculado
+mandel,cpu,s01,linux-scheduler,powersave,1,ipc_e,30,-0.09677419354838707,calculado
+mandel,cpu,s02,p-core only,powersave,1,ipc_e,0,,pmu_nao_medida
+mandel,cpu,s03,p-core pinned,powersave,1,ipc_e,0,,pmu_nao_medida
+mandel,cpu,s04,e-core only,powersave,1,ipc_e,30,-0.8518353726362626,calculado
+mandel,cpu,s05,e-core pinned,powersave,1,ipc_e,30,-0.17285873192436033,calculado
+mandel,cpu,s01,linux-scheduler,performance,2,ipc_e,30,-0.15773081201334815,calculado
+mandel,cpu,s02,p-core only,performance,2,ipc_e,0,,pmu_nao_medida
+mandel,cpu,s03,p-core pinned,performance,2,ipc_e,0,,pmu_nao_medida
+mandel,cpu,s04,e-core only,performance,2,ipc_e,30,-0.45139043381535043,calculado
+mandel,cpu,s05,e-core pinned,performance,2,ipc_e,30,-0.2271412680756396,calculado
+mandel,cpu,s01,linux-scheduler,powersave,2,ipc_e,30,0.18175750834260293,calculado
+mandel,cpu,s02,p-core only,powersave,2,ipc_e,0,,pmu_nao_medida
+mandel,cpu,s03,p-core pinned,powersave,2,ipc_e,0,,pmu_nao_medida
+mandel,cpu,s04,e-core only,powersave,2,ipc_e,30,-0.3717463848720801,calculado
+mandel,cpu,s05,e-core pinned,powersave,2,ipc_e,30,-0.15016685205784208,calculado
+mandel,cpu,s01,linux-scheduler,performance,4,ipc_e,30,-0.1448275862068966,calculado
+mandel,cpu,s02,p-core only,performance,4,ipc_e,0,,pmu_nao_medida
+mandel,cpu,s03,p-core pinned,performance,4,ipc_e,0,,pmu_nao_medida
+mandel,cpu,s04,e-core only,performance,4,ipc_e,30,-0.5684093437152393,calculado
+mandel,cpu,s05,e-core pinned,performance,4,ipc_e,30,-0.364627363737486,calculado
+mandel,cpu,s01,linux-scheduler,powersave,4,ipc_e,30,0.010011123470522815,calculado
+mandel,cpu,s02,p-core only,powersave,4,ipc_e,0,,pmu_nao_medida
+mandel,cpu,s03,p-core pinned,powersave,4,ipc_e,0,,pmu_nao_medida
+mandel,cpu,s04,e-core only,powersave,4,ipc_e,30,-0.15372636262513908,calculado
+mandel,cpu,s05,e-core pinned,powersave,4,ipc_e,30,-0.17819799777530598,calculado
+mandel,cpu,s01,linux-scheduler,performance,8,ipc_e,30,0.08387096774193552,calculado
+mandel,cpu,s02,p-core only,performance,8,ipc_e,0,,pmu_nao_medida
+mandel,cpu,s03,p-core pinned,performance,8,ipc_e,0,,pmu_nao_medida
+mandel,cpu,s04,e-core only,performance,8,ipc_e,30,-0.08832035595105674,calculado
+mandel,cpu,s05,e-core pinned,performance,8,ipc_e,30,0.09410456062291439,calculado
+mandel,cpu,s01,linux-scheduler,powersave,8,ipc_e,30,0.1590656284760845,calculado
+mandel,cpu,s02,p-core only,powersave,8,ipc_e,0,,pmu_nao_medida
+mandel,cpu,s03,p-core pinned,powersave,8,ipc_e,0,,pmu_nao_medida
+mandel,cpu,s04,e-core only,powersave,8,ipc_e,30,0.06607341490545049,calculado
+mandel,cpu,s05,e-core pinned,powersave,8,ipc_e,30,0.17908787541713014,calculado
+mandel,cpu,s01,linux-scheduler,performance,1,miss_p,30,-0.018020022246941044,calculado
+mandel,cpu,s02,p-core only,performance,1,miss_p,30,0.06874304783092323,calculado
+mandel,cpu,s03,p-core pinned,performance,1,miss_p,30,0.03403781979977758,calculado
+mandel,cpu,s04,e-core only,performance,1,miss_p,0,,pmu_nao_medida
+mandel,cpu,s05,e-core pinned,performance,1,miss_p,0,,pmu_nao_medida
+mandel,cpu,s01,linux-scheduler,powersave,1,miss_p,30,-0.19688542825361513,calculado
+mandel,cpu,s02,p-core only,powersave,1,miss_p,30,-0.6,calculado
+mandel,cpu,s03,p-core pinned,powersave,1,miss_p,30,0.34638487208008917,calculado
+mandel,cpu,s04,e-core only,powersave,1,miss_p,0,,pmu_nao_medida
+mandel,cpu,s05,e-core pinned,powersave,1,miss_p,0,,pmu_nao_medida
+mandel,cpu,s01,linux-scheduler,performance,2,miss_p,30,-0.17196885428253608,calculado
+mandel,cpu,s02,p-core only,performance,2,miss_p,30,-0.16662958843159068,calculado
+mandel,cpu,s03,p-core pinned,performance,2,miss_p,30,0.22669632925472755,calculado
+mandel,cpu,s04,e-core only,performance,2,miss_p,0,,pmu_nao_medida
+mandel,cpu,s05,e-core pinned,performance,2,miss_p,0,,pmu_nao_medida
+mandel,cpu,s01,linux-scheduler,powersave,2,miss_p,30,0.513681868743048,calculado
+mandel,cpu,s02,p-core only,powersave,2,miss_p,30,0.7374860956618468,calculado
+mandel,cpu,s03,p-core pinned,powersave,2,miss_p,30,-0.10745272525027812,calculado
+mandel,cpu,s04,e-core only,powersave,2,miss_p,0,,pmu_nao_medida
+mandel,cpu,s05,e-core pinned,powersave,2,miss_p,0,,pmu_nao_medida
+mandel,cpu,s01,linux-scheduler,performance,4,miss_p,30,-0.43270300333704104,calculado
+mandel,cpu,s02,p-core only,performance,4,miss_p,30,-0.24538375973303675,calculado
+mandel,cpu,s03,p-core pinned,performance,4,miss_p,30,-0.005561735261401568,calculado
+mandel,cpu,s04,e-core only,performance,4,miss_p,0,,pmu_nao_medida
+mandel,cpu,s05,e-core pinned,performance,4,miss_p,0,,pmu_nao_medida
+mandel,cpu,s01,linux-scheduler,powersave,4,miss_p,30,0.30456062291434927,calculado
+mandel,cpu,s02,p-core only,powersave,4,miss_p,30,-0.1701890989988877,calculado
+mandel,cpu,s03,p-core pinned,powersave,4,miss_p,30,0.13014460511679646,calculado
+mandel,cpu,s04,e-core only,powersave,4,miss_p,0,,pmu_nao_medida
+mandel,cpu,s05,e-core pinned,powersave,4,miss_p,0,,pmu_nao_medida
+mandel,cpu,s01,linux-scheduler,performance,8,miss_p,30,0.21423804226918797,calculado
+mandel,cpu,s02,p-core only,performance,8,miss_p,30,0.20266963292547271,calculado
+mandel,cpu,s03,p-core pinned,performance,8,miss_p,30,-0.05361512791991104,calculado
+mandel,cpu,s04,e-core only,performance,8,miss_p,0,,pmu_nao_medida
+mandel,cpu,s05,e-core pinned,performance,8,miss_p,0,,pmu_nao_medida
+mandel,cpu,s01,linux-scheduler,powersave,8,miss_p,30,0.3050055617352614,calculado
+mandel,cpu,s02,p-core only,powersave,8,miss_p,30,0.27786429365962184,calculado
+mandel,cpu,s03,p-core pinned,powersave,8,miss_p,30,0.31345939933259176,calculado
+mandel,cpu,s04,e-core only,powersave,8,miss_p,0,,pmu_nao_medida
+mandel,cpu,s05,e-core pinned,powersave,8,miss_p,0,,pmu_nao_medida
+mandel,cpu,s01,linux-scheduler,performance,1,miss_e,30,0.08120133481646276,calculado
+mandel,cpu,s02,p-core only,performance,1,miss_e,0,,pmu_nao_medida
+mandel,cpu,s03,p-core pinned,performance,1,miss_e,0,,pmu_nao_medida
+mandel,cpu,s04,e-core only,performance,1,miss_e,30,0.03092324805339266,calculado
+mandel,cpu,s05,e-core pinned,performance,1,miss_e,30,0.34638487208008906,calculado
+mandel,cpu,s01,linux-scheduler,powersave,1,miss_e,30,-0.21957730812013354,calculado
+mandel,cpu,s02,p-core only,powersave,1,miss_e,0,,pmu_nao_medida
+mandel,cpu,s03,p-core pinned,powersave,1,miss_e,0,,pmu_nao_medida
+mandel,cpu,s04,e-core only,powersave,1,miss_e,30,0.1479421579532814,calculado
+mandel,cpu,s05,e-core pinned,powersave,1,miss_e,30,0.12880978865406006,calculado
+mandel,cpu,s01,linux-scheduler,performance,2,miss_e,30,-0.15506117908787542,calculado
+mandel,cpu,s02,p-core only,performance,2,miss_e,0,,pmu_nao_medida
+mandel,cpu,s03,p-core pinned,performance,2,miss_e,0,,pmu_nao_medida
+mandel,cpu,s04,e-core only,performance,2,miss_e,30,0.11190211345939938,calculado
+mandel,cpu,s05,e-core pinned,performance,2,miss_e,30,0.2956618464961068,calculado
+mandel,cpu,s01,linux-scheduler,powersave,2,miss_e,30,-0.17419354838709686,calculado
+mandel,cpu,s02,p-core only,powersave,2,miss_e,0,,pmu_nao_medida
+mandel,cpu,s03,p-core pinned,powersave,2,miss_e,0,,pmu_nao_medida
+mandel,cpu,s04,e-core only,powersave,2,miss_e,30,0.24894327030033372,calculado
+mandel,cpu,s05,e-core pinned,powersave,2,miss_e,30,0.01624026696329254,calculado
+mandel,cpu,s01,linux-scheduler,performance,4,miss_e,30,0.21646273637374874,calculado
+mandel,cpu,s02,p-core only,performance,4,miss_e,0,,pmu_nao_medida
+mandel,cpu,s03,p-core pinned,performance,4,miss_e,0,,pmu_nao_medida
+mandel,cpu,s04,e-core only,performance,4,miss_e,30,0.28765294771968863,calculado
+mandel,cpu,s05,e-core pinned,performance,4,miss_e,30,0.2791991101223582,calculado
+mandel,cpu,s01,linux-scheduler,powersave,4,miss_e,30,0.07497219132369302,calculado
+mandel,cpu,s02,p-core only,powersave,4,miss_e,0,,pmu_nao_medida
+mandel,cpu,s03,p-core pinned,powersave,4,miss_e,0,,pmu_nao_medida
+mandel,cpu,s04,e-core only,powersave,4,miss_e,30,-0.13681868743047834,calculado
+mandel,cpu,s05,e-core pinned,powersave,4,miss_e,30,0.06829810901001113,calculado
+mandel,cpu,s01,linux-scheduler,performance,8,miss_e,30,0.07007786429365964,calculado
+mandel,cpu,s02,p-core only,performance,8,miss_e,0,,pmu_nao_medida
+mandel,cpu,s03,p-core pinned,performance,8,miss_e,0,,pmu_nao_medida
+mandel,cpu,s04,e-core only,performance,8,miss_e,30,-0.364627363737486,calculado
+mandel,cpu,s05,e-core pinned,performance,8,miss_e,30,0.09410456062291438,calculado
+mandel,cpu,s01,linux-scheduler,powersave,8,miss_e,30,0.10745272525027807,calculado
+mandel,cpu,s02,p-core only,powersave,8,miss_e,0,,pmu_nao_medida
+mandel,cpu,s03,p-core pinned,powersave,8,miss_e,0,,pmu_nao_medida
+mandel,cpu,s04,e-core only,powersave,8,miss_e,30,-0.2765294771968855,calculado
+mandel,cpu,s05,e-core pinned,powersave,8,miss_e,30,-0.16173526140155728,calculado
+mandel,cpu,s01,linux-scheduler,performance,1,freq,30,-0.5741958773290775,calculado
+mandel,cpu,s02,p-core only,performance,1,freq,30,-0.8777122999322335,calculado
+mandel,cpu,s03,p-core pinned,performance,1,freq,30,-0.18648970148045552,calculado
+mandel,cpu,s04,e-core only,performance,1,freq,30,0.07060426839628557,calculado
+mandel,cpu,s05,e-core pinned,performance,1,freq,30,-0.28681931412202083,calculado
+mandel,cpu,s01,linux-scheduler,powersave,1,freq,30,-0.24212578717079664,calculado
+mandel,cpu,s02,p-core only,powersave,1,freq,30,-0.6523507875688708,calculado
+mandel,cpu,s03,p-core pinned,powersave,1,freq,30,0.03867571522719429,calculado
+mandel,cpu,s04,e-core only,powersave,1,freq,30,-0.292917622381119,calculado
+mandel,cpu,s05,e-core pinned,powersave,1,freq,30,-0.4089919397632819,calculado
+mandel,cpu,s01,linux-scheduler,performance,2,freq,30,-0.9122065713545195,calculado
+mandel,cpu,s02,p-core only,performance,2,freq,30,-0.8637223326335848,calculado
+mandel,cpu,s03,p-core pinned,performance,2,freq,30,-0.22439328697510452,calculado
+mandel,cpu,s04,e-core only,performance,2,freq,30,-0.11321339017999656,calculado
+mandel,cpu,s05,e-core pinned,performance,2,freq,30,-0.07323876353729553,calculado
+mandel,cpu,s01,linux-scheduler,powersave,2,freq,30,-0.9076538424528733,calculado
+mandel,cpu,s02,p-core only,powersave,2,freq,30,-0.8669712083440975,calculado
+mandel,cpu,s03,p-core pinned,powersave,2,freq,30,-0.6299921126080336,calculado
+mandel,cpu,s04,e-core only,powersave,2,freq,30,0.03928469352401786,calculado
+mandel,cpu,s05,e-core pinned,powersave,2,freq,30,0.35455080402499745,calculado
+mandel,cpu,s01,linux-scheduler,performance,4,freq,30,-0.9679644048943269,calculado
+mandel,cpu,s02,p-core only,performance,4,freq,30,-0.8768494881269856,calculado
+mandel,cpu,s03,p-core pinned,performance,4,freq,30,-0.3859844271412682,calculado
+mandel,cpu,s04,e-core only,performance,4,freq,30,-0.09731328655770173,calculado
+mandel,cpu,s05,e-core pinned,performance,4,freq,30,0.06409971701160684,calculado
+mandel,cpu,s01,linux-scheduler,powersave,4,freq,30,-0.14014882743603987,calculado
+mandel,cpu,s02,p-core only,powersave,4,freq,30,0.022263496188432833,calculado
+mandel,cpu,s03,p-core pinned,powersave,4,freq,30,-0.24671857619577314,calculado
+mandel,cpu,s04,e-core only,powersave,4,freq,30,-0.47736622659442696,calculado
+mandel,cpu,s05,e-core pinned,powersave,4,freq,30,0.17799532872407733,calculado
+mandel,cpu,s01,linux-scheduler,performance,8,freq,30,-0.8964289742866338,calculado
+mandel,cpu,s02,p-core only,performance,8,freq,30,-0.6831330832231902,calculado
+mandel,cpu,s03,p-core pinned,performance,8,freq,30,-0.03092324805339266,calculado
+mandel,cpu,s04,e-core only,performance,8,freq,30,0.00837414038627106,calculado
+mandel,cpu,s05,e-core pinned,performance,8,freq,30,-0.03144874848295603,calculado
+mandel,cpu,s01,linux-scheduler,powersave,8,freq,30,-0.21388654556919331,calculado
+mandel,cpu,s02,p-core only,powersave,8,freq,30,-0.2288108767269942,calculado
+mandel,cpu,s03,p-core pinned,powersave,8,freq,30,0.008231368186874352,calculado
+mandel,cpu,s04,e-core only,powersave,8,freq,30,-0.042023619664505574,calculado
+mandel,cpu,s05,e-core pinned,powersave,8,freq,30,-0.298351521546898,calculado
+mandel,cpu,s01,linux-scheduler,performance,1,migr,30,0.3202909039869226,calculado
+mandel,cpu,s02,p-core only,performance,1,migr,30,0.49978199190196243,calculado
+mandel,cpu,s03,p-core pinned,performance,1,migr,30,,metrica_constante
+mandel,cpu,s04,e-core only,performance,1,migr,30,-0.07336894948324689,calculado
+mandel,cpu,s05,e-core pinned,performance,1,migr,30,,metrica_constante
+mandel,cpu,s01,linux-scheduler,powersave,1,migr,30,0.6316852603326782,calculado
+mandel,cpu,s02,p-core only,powersave,1,migr,30,0.1730602888057939,calculado
+mandel,cpu,s03,p-core pinned,powersave,1,migr,30,,metrica_constante
+mandel,cpu,s04,e-core only,powersave,1,migr,30,-0.41154814334741097,calculado
+mandel,cpu,s05,e-core pinned,powersave,1,migr,30,,metrica_constante
+mandel,cpu,s01,linux-scheduler,performance,2,migr,30,0.23584769753933033,calculado
+mandel,cpu,s02,p-core only,performance,2,migr,30,0.2891768681072808,calculado
+mandel,cpu,s03,p-core pinned,performance,2,migr,30,,metrica_constante
+mandel,cpu,s04,e-core only,performance,2,migr,30,0.025870101335750316,calculado
+mandel,cpu,s05,e-core pinned,performance,2,migr,30,,metrica_constante
+mandel,cpu,s01,linux-scheduler,powersave,2,migr,30,0.43966635221637523,calculado
+mandel,cpu,s02,p-core only,powersave,2,migr,30,0.7457334366404301,calculado
+mandel,cpu,s03,p-core pinned,powersave,2,migr,30,,metrica_constante
+mandel,cpu,s04,e-core only,powersave,2,migr,30,0.14766433219553324,calculado
+mandel,cpu,s05,e-core pinned,powersave,2,migr,30,,metrica_constante
+mandel,cpu,s01,linux-scheduler,performance,4,migr,30,-0.2903017249423901,calculado
+mandel,cpu,s02,p-core only,performance,4,migr,30,0.33783628903971724,calculado
+mandel,cpu,s03,p-core pinned,performance,4,migr,30,,metrica_constante
+mandel,cpu,s04,e-core only,performance,4,migr,30,-0.22227679605791734,calculado
+mandel,cpu,s05,e-core pinned,performance,4,migr,30,,metrica_constante
+mandel,cpu,s01,linux-scheduler,powersave,4,migr,30,0.34295071642440283,calculado
+mandel,cpu,s02,p-core only,powersave,4,migr,30,-0.16776642763394722,calculado
+mandel,cpu,s03,p-core pinned,powersave,4,migr,30,,metrica_constante
+mandel,cpu,s04,e-core only,powersave,4,migr,30,0.025198444634634484,calculado
+mandel,cpu,s05,e-core pinned,powersave,4,migr,30,,metrica_constante
+mandel,cpu,s01,linux-scheduler,performance,8,migr,30,0.4696583789775837,calculado
+mandel,cpu,s02,p-core only,performance,8,migr,30,0.03216104966445414,calculado
+mandel,cpu,s03,p-core pinned,performance,8,migr,30,,metrica_constante
+mandel,cpu,s04,e-core only,performance,8,migr,30,-0.2757638454687149,calculado
+mandel,cpu,s05,e-core pinned,performance,8,migr,30,,metrica_constante
+mandel,cpu,s01,linux-scheduler,powersave,8,migr,30,0.18949992339942529,calculado
+mandel,cpu,s02,p-core only,powersave,8,migr,30,0.23797199090054916,calculado
+mandel,cpu,s03,p-core pinned,powersave,8,migr,30,,metrica_constante
+mandel,cpu,s04,e-core only,powersave,8,migr,30,-0.07477200842971159,calculado
+mandel,cpu,s05,e-core pinned,powersave,8,migr,30,,metrica_constante
+lu,cpu,s01,linux-scheduler,performance,1,energia,30,0.4473859844271413,calculado
+lu,cpu,s02,p-core only,performance,1,energia,30,0.4909899888765296,calculado
+lu,cpu,s03,p-core pinned,performance,1,energia,30,0.28453837597330367,calculado
+lu,cpu,s04,e-core only,performance,1,energia,30,0.72769744160178,calculado
+lu,cpu,s05,e-core pinned,performance,1,energia,30,0.49143492769744157,calculado
+lu,cpu,s01,linux-scheduler,powersave,1,energia,30,0.8874304783092325,calculado
+lu,cpu,s02,p-core only,powersave,1,energia,30,0.8936596218020025,calculado
+lu,cpu,s03,p-core pinned,powersave,1,energia,30,0.9061179087875417,calculado
+lu,cpu,s04,e-core only,powersave,1,energia,30,0.5288097886540603,calculado
+lu,cpu,s05,e-core pinned,powersave,1,energia,30,0.6560622914349277,calculado
+lu,cpu,s01,linux-scheduler,performance,2,energia,30,0.7735261401557286,calculado
+lu,cpu,s02,p-core only,performance,2,energia,30,0.2774193548387097,calculado
+lu,cpu,s03,p-core pinned,performance,2,energia,30,0.36106785317018913,calculado
+lu,cpu,s04,e-core only,performance,2,energia,30,0.7245828698553951,calculado
+lu,cpu,s05,e-core pinned,performance,2,energia,30,0.6266963292547276,calculado
+lu,cpu,s01,linux-scheduler,powersave,2,energia,30,0.8416017797552836,calculado
+lu,cpu,s02,p-core only,powersave,2,energia,30,0.8901001112347053,calculado
+lu,cpu,s03,p-core pinned,powersave,2,energia,30,0.8580645161290322,calculado
+lu,cpu,s04,e-core only,powersave,2,energia,30,0.7539488320355955,calculado
+lu,cpu,s05,e-core pinned,powersave,2,energia,30,0.21690767519466075,calculado
+lu,cpu,s01,linux-scheduler,performance,4,energia,30,0.29610678531701884,calculado
+lu,cpu,s02,p-core only,performance,4,energia,30,0.5559510567296997,calculado
+lu,cpu,s03,p-core pinned,performance,4,energia,30,0.5043381535038932,calculado
+lu,cpu,s04,e-core only,performance,4,energia,30,0.9105672969966631,calculado
+lu,cpu,s05,e-core pinned,performance,4,energia,30,0.8562847608453836,calculado
+lu,cpu,s01,linux-scheduler,powersave,4,energia,30,-0.09454949944382648,calculado
+lu,cpu,s02,p-core only,powersave,4,energia,30,0.9265850945494996,calculado
+lu,cpu,s03,p-core pinned,powersave,4,energia,30,0.944827586206897,calculado
+lu,cpu,s04,e-core only,powersave,4,energia,30,0.9381535038932147,calculado
+lu,cpu,s05,e-core pinned,powersave,4,energia,30,0.2809788654060066,calculado
+lu,cpu,s01,linux-scheduler,performance,8,energia,30,0.6062291434927697,calculado
+lu,cpu,s02,p-core only,performance,8,energia,30,0.9733036707452724,calculado
+lu,cpu,s03,p-core pinned,performance,8,energia,30,0.9239154616240267,calculado
+lu,cpu,s04,e-core only,performance,8,energia,30,0.3899888765294773,calculado
+lu,cpu,s05,e-core pinned,performance,8,energia,30,0.6907675194660737,calculado
+lu,cpu,s01,linux-scheduler,powersave,8,energia,30,-0.6556173526140157,calculado
+lu,cpu,s02,p-core only,powersave,8,energia,30,0.9541713014460514,calculado
+lu,cpu,s03,p-core pinned,powersave,8,energia,30,0.8611790878754174,calculado
+lu,cpu,s04,e-core only,powersave,8,energia,30,0.20934371523915454,calculado
+lu,cpu,s05,e-core pinned,powersave,8,energia,30,0.6048943270300334,calculado
+lu,cpu,s01,linux-scheduler,performance,1,ipc_p,30,-0.4981090100111236,calculado
+lu,cpu,s02,p-core only,performance,1,ipc_p,30,-0.48342602892102343,calculado
+lu,cpu,s03,p-core pinned,performance,1,ipc_p,30,-0.7793103448275862,calculado
+lu,cpu,s04,e-core only,performance,1,ipc_p,0,,pmu_nao_medida
+lu,cpu,s05,e-core pinned,performance,1,ipc_p,0,,pmu_nao_medida
+lu,cpu,s01,linux-scheduler,powersave,1,ipc_p,30,-0.9933259176863181,calculado
+lu,cpu,s02,p-core only,powersave,1,ipc_p,30,-0.9902113459399334,calculado
+lu,cpu,s03,p-core pinned,powersave,1,ipc_p,30,-0.9964404894327031,calculado
+lu,cpu,s04,e-core only,powersave,1,ipc_p,0,,pmu_nao_medida
+lu,cpu,s05,e-core pinned,powersave,1,ipc_p,0,,pmu_nao_medida
+lu,cpu,s01,linux-scheduler,performance,2,ipc_p,30,-0.6707452725250278,calculado
+lu,cpu,s02,p-core only,performance,2,ipc_p,30,-0.39132369299221365,calculado
+lu,cpu,s03,p-core pinned,performance,2,ipc_p,30,-0.3899888765294773,calculado
+lu,cpu,s04,e-core only,performance,2,ipc_p,0,,pmu_nao_medida
+lu,cpu,s05,e-core pinned,performance,2,ipc_p,0,,pmu_nao_medida
+lu,cpu,s01,linux-scheduler,powersave,2,ipc_p,30,-0.9937708565072303,calculado
+lu,cpu,s02,p-core only,powersave,2,ipc_p,30,-0.9968854282536153,calculado
+lu,cpu,s03,p-core pinned,powersave,2,ipc_p,30,-0.9924360400444936,calculado
+lu,cpu,s04,e-core only,powersave,2,ipc_p,0,,pmu_nao_medida
+lu,cpu,s05,e-core pinned,powersave,2,ipc_p,0,,pmu_nao_medida
+lu,cpu,s01,linux-scheduler,performance,4,ipc_p,30,-0.17552836484983314,calculado
+lu,cpu,s02,p-core only,performance,4,ipc_p,30,-0.5679644048943271,calculado
+lu,cpu,s03,p-core pinned,performance,4,ipc_p,30,-0.6498331479421576,calculado
+lu,cpu,s04,e-core only,performance,4,ipc_p,0,,pmu_nao_medida
+lu,cpu,s05,e-core pinned,performance,4,ipc_p,0,,pmu_nao_medida
+lu,cpu,s01,linux-scheduler,powersave,4,ipc_p,30,0.3223581757508343,calculado
+lu,cpu,s02,p-core only,powersave,4,ipc_p,30,-0.9977753058954393,calculado
+lu,cpu,s03,p-core pinned,powersave,4,ipc_p,30,-1.0,calculado
+lu,cpu,s04,e-core only,powersave,4,ipc_p,0,,pmu_nao_medida
+lu,cpu,s05,e-core pinned,powersave,4,ipc_p,0,,pmu_nao_medida
+lu,cpu,s01,linux-scheduler,performance,8,ipc_p,30,-0.5105672969966629,calculado
+lu,cpu,s02,p-core only,performance,8,ipc_p,30,-0.9007786429365963,calculado
+lu,cpu,s03,p-core pinned,performance,8,ipc_p,30,-0.764627363737486,calculado
+lu,cpu,s04,e-core only,performance,8,ipc_p,0,,pmu_nao_medida
+lu,cpu,s05,e-core pinned,performance,8,ipc_p,0,,pmu_nao_medida
+lu,cpu,s01,linux-scheduler,powersave,8,ipc_p,30,0.7294771968854281,calculado
+lu,cpu,s02,p-core only,powersave,8,ipc_p,30,-0.8060066740823136,calculado
+lu,cpu,s03,p-core pinned,powersave,8,ipc_p,30,-0.5897664071190214,calculado
+lu,cpu,s04,e-core only,powersave,8,ipc_p,0,,pmu_nao_medida
+lu,cpu,s05,e-core pinned,powersave,8,ipc_p,0,,pmu_nao_medida
+lu,cpu,s01,linux-scheduler,performance,1,ipc_e,30,-0.04249165739710795,calculado
+lu,cpu,s02,p-core only,performance,1,ipc_e,0,,pmu_nao_medida
+lu,cpu,s03,p-core pinned,performance,1,ipc_e,0,,pmu_nao_medida
+lu,cpu,s04,e-core only,performance,1,ipc_e,30,-0.9995550611790877,calculado
+lu,cpu,s05,e-core pinned,performance,1,ipc_e,30,-0.9968854282536149,calculado
+lu,cpu,s01,linux-scheduler,powersave,1,ipc_e,30,-0.1630700778642937,calculado
+lu,cpu,s02,p-core only,powersave,1,ipc_e,0,,pmu_nao_medida
+lu,cpu,s03,p-core pinned,powersave,1,ipc_e,0,,pmu_nao_medida
+lu,cpu,s04,e-core only,powersave,1,ipc_e,30,-0.9724137931034483,calculado
+lu,cpu,s05,e-core pinned,powersave,1,ipc_e,30,-0.981312569521691,calculado
+lu,cpu,s01,linux-scheduler,performance,2,ipc_e,30,-0.006896551724137937,calculado
+lu,cpu,s02,p-core only,performance,2,ipc_e,0,,pmu_nao_medida
+lu,cpu,s03,p-core pinned,performance,2,ipc_e,0,,pmu_nao_medida
+lu,cpu,s04,e-core only,performance,2,ipc_e,30,-0.9746384872080092,calculado
+lu,cpu,s05,e-core pinned,performance,2,ipc_e,30,-0.9902113459399331,calculado
+lu,cpu,s01,linux-scheduler,powersave,2,ipc_e,30,-0.040711902113459375,calculado
+lu,cpu,s02,p-core only,powersave,2,ipc_e,0,,pmu_nao_medida
+lu,cpu,s03,p-core pinned,powersave,2,ipc_e,0,,pmu_nao_medida
+lu,cpu,s04,e-core only,powersave,2,ipc_e,30,-0.8812013348164629,calculado
+lu,cpu,s05,e-core pinned,powersave,2,ipc_e,30,-0.9292547274749724,calculado
+lu,cpu,s01,linux-scheduler,performance,4,ipc_e,30,-0.030478309232480523,calculado
+lu,cpu,s02,p-core only,performance,4,ipc_e,0,,pmu_nao_medida
+lu,cpu,s03,p-core pinned,performance,4,ipc_e,0,,pmu_nao_medida
+lu,cpu,s04,e-core only,performance,4,ipc_e,30,-0.9590656284760846,calculado
+lu,cpu,s05,e-core pinned,performance,4,ipc_e,30,-0.9946607341490543,calculado
+lu,cpu,s01,linux-scheduler,powersave,4,ipc_e,30,-0.37441601779755296,calculado
+lu,cpu,s02,p-core only,powersave,4,ipc_e,0,,pmu_nao_medida
+lu,cpu,s03,p-core pinned,powersave,4,ipc_e,0,,pmu_nao_medida
+lu,cpu,s04,e-core only,powersave,4,ipc_e,30,-0.9630700778642938,calculado
+lu,cpu,s05,e-core pinned,powersave,4,ipc_e,30,-0.9181312569521694,calculado
+lu,cpu,s01,linux-scheduler,performance,8,ipc_e,30,-0.21423804226918802,calculado
+lu,cpu,s02,p-core only,performance,8,ipc_e,0,,pmu_nao_medida
+lu,cpu,s03,p-core pinned,performance,8,ipc_e,0,,pmu_nao_medida
+lu,cpu,s04,e-core only,performance,8,ipc_e,30,0.31301446051167964,calculado
+lu,cpu,s05,e-core pinned,performance,8,ipc_e,30,-0.99154616240267,calculado
+lu,cpu,s01,linux-scheduler,powersave,8,ipc_e,30,0.6226918798665182,calculado
+lu,cpu,s02,p-core only,powersave,8,ipc_e,0,,pmu_nao_medida
+lu,cpu,s03,p-core pinned,powersave,8,ipc_e,0,,pmu_nao_medida
+lu,cpu,s04,e-core only,powersave,8,ipc_e,30,0.22447163515016683,calculado
+lu,cpu,s05,e-core pinned,powersave,8,ipc_e,30,-0.9870967741935487,calculado
+lu,cpu,s01,linux-scheduler,performance,1,miss_p,30,0.5875417130144605,calculado
+lu,cpu,s02,p-core only,performance,1,miss_p,30,0.6146829810901001,calculado
+lu,cpu,s03,p-core pinned,performance,1,miss_p,30,0.5893214682981093,calculado
+lu,cpu,s04,e-core only,performance,1,miss_p,0,,pmu_nao_medida
+lu,cpu,s05,e-core pinned,performance,1,miss_p,0,,pmu_nao_medida
+lu,cpu,s01,linux-scheduler,powersave,1,miss_p,30,0.8246941045606226,calculado
+lu,cpu,s02,p-core only,powersave,1,miss_p,30,0.8767519466073415,calculado
+lu,cpu,s03,p-core pinned,powersave,1,miss_p,30,0.8487208008898777,calculado
+lu,cpu,s04,e-core only,powersave,1,miss_p,0,,pmu_nao_medida
+lu,cpu,s05,e-core pinned,powersave,1,miss_p,0,,pmu_nao_medida
+lu,cpu,s01,linux-scheduler,performance,2,miss_p,30,0.6734149054505005,calculado
+lu,cpu,s02,p-core only,performance,2,miss_p,30,0.3450500556173526,calculado
+lu,cpu,s03,p-core pinned,performance,2,miss_p,30,0.324582869855395,calculado
+lu,cpu,s04,e-core only,performance,2,miss_p,0,,pmu_nao_medida
+lu,cpu,s05,e-core pinned,performance,2,miss_p,0,,pmu_nao_medida
+lu,cpu,s01,linux-scheduler,powersave,2,miss_p,30,0.9452725250278086,calculado
+lu,cpu,s02,p-core only,powersave,2,miss_p,30,0.9528364849833147,calculado
+lu,cpu,s03,p-core pinned,powersave,2,miss_p,30,0.9497219132369301,calculado
+lu,cpu,s04,e-core only,powersave,2,miss_p,0,,pmu_nao_medida
+lu,cpu,s05,e-core pinned,powersave,2,miss_p,0,,pmu_nao_medida
+lu,cpu,s01,linux-scheduler,performance,4,miss_p,30,0.25383759733036715,calculado
+lu,cpu,s02,p-core only,performance,4,miss_p,30,0.5848720800889876,calculado
+lu,cpu,s03,p-core pinned,performance,4,miss_p,30,0.7592880978865406,calculado
+lu,cpu,s04,e-core only,performance,4,miss_p,0,,pmu_nao_medida
+lu,cpu,s05,e-core pinned,performance,4,miss_p,0,,pmu_nao_medida
+lu,cpu,s01,linux-scheduler,powersave,4,miss_p,30,0.05984427141268075,calculado
+lu,cpu,s02,p-core only,powersave,4,miss_p,30,0.9870967741935484,calculado
+lu,cpu,s03,p-core pinned,powersave,4,miss_p,30,0.9946607341490543,calculado
+lu,cpu,s04,e-core only,powersave,4,miss_p,0,,pmu_nao_medida
+lu,cpu,s05,e-core pinned,powersave,4,miss_p,0,,pmu_nao_medida
+lu,cpu,s01,linux-scheduler,performance,8,miss_p,30,0.546162402669633,calculado
+lu,cpu,s02,p-core only,performance,8,miss_p,30,0.971968854282536,calculado
+lu,cpu,s03,p-core pinned,performance,8,miss_p,30,0.8825361512791996,calculado
+lu,cpu,s04,e-core only,performance,8,miss_p,0,,pmu_nao_medida
+lu,cpu,s05,e-core pinned,performance,8,miss_p,0,,pmu_nao_medida
+lu,cpu,s01,linux-scheduler,powersave,8,miss_p,30,-0.4669632925472747,calculado
+lu,cpu,s02,p-core only,powersave,8,miss_p,30,0.9652947719688546,calculado
+lu,cpu,s03,p-core pinned,powersave,8,miss_p,30,0.7365962180200225,calculado
+lu,cpu,s04,e-core only,powersave,8,miss_p,0,,pmu_nao_medida
+lu,cpu,s05,e-core pinned,powersave,8,miss_p,0,,pmu_nao_medida
+lu,cpu,s01,linux-scheduler,performance,1,miss_e,30,0.17374860956618465,calculado
+lu,cpu,s02,p-core only,performance,1,miss_e,0,,pmu_nao_medida
+lu,cpu,s03,p-core pinned,performance,1,miss_e,0,,pmu_nao_medida
+lu,cpu,s04,e-core only,performance,1,miss_e,30,-0.1848720800889878,calculado
+lu,cpu,s05,e-core pinned,performance,1,miss_e,30,0.582202447163515,calculado
+lu,cpu,s01,linux-scheduler,powersave,1,miss_e,30,-0.018909899888765267,calculado
+lu,cpu,s02,p-core only,powersave,1,miss_e,0,,pmu_nao_medida
+lu,cpu,s03,p-core pinned,powersave,1,miss_e,0,,pmu_nao_medida
+lu,cpu,s04,e-core only,powersave,1,miss_e,30,-0.5038932146829812,calculado
+lu,cpu,s05,e-core pinned,powersave,1,miss_e,30,0.303225806451613,calculado
+lu,cpu,s01,linux-scheduler,performance,2,miss_e,30,0.06963292547274752,calculado
+lu,cpu,s02,p-core only,performance,2,miss_e,0,,pmu_nao_medida
+lu,cpu,s03,p-core pinned,performance,2,miss_e,0,,pmu_nao_medida
+lu,cpu,s04,e-core only,performance,2,miss_e,30,0.5274749721913238,calculado
+lu,cpu,s05,e-core pinned,performance,2,miss_e,30,0.31523915461624036,calculado
+lu,cpu,s01,linux-scheduler,powersave,2,miss_e,30,0.20889877641824253,calculado
+lu,cpu,s02,p-core only,powersave,2,miss_e,0,,pmu_nao_medida
+lu,cpu,s03,p-core pinned,powersave,2,miss_e,0,,pmu_nao_medida
+lu,cpu,s04,e-core only,powersave,2,miss_e,30,0.37753058954393776,calculado
+lu,cpu,s05,e-core pinned,powersave,2,miss_e,30,0.20266963292547283,calculado
+lu,cpu,s01,linux-scheduler,performance,4,miss_e,30,0.05850945494994442,calculado
+lu,cpu,s02,p-core only,performance,4,miss_e,0,,pmu_nao_medida
+lu,cpu,s03,p-core pinned,performance,4,miss_e,0,,pmu_nao_medida
+lu,cpu,s04,e-core only,performance,4,miss_e,30,0.9626251390433817,calculado
+lu,cpu,s05,e-core pinned,performance,4,miss_e,30,0.39933259176863184,calculado
+lu,cpu,s01,linux-scheduler,powersave,4,miss_e,30,-0.2694104560622916,calculado
+lu,cpu,s02,p-core only,powersave,4,miss_e,0,,pmu_nao_medida
+lu,cpu,s03,p-core pinned,powersave,4,miss_e,0,,pmu_nao_medida
+lu,cpu,s04,e-core only,powersave,4,miss_e,30,0.9750834260289212,calculado
+lu,cpu,s05,e-core pinned,powersave,4,miss_e,30,0.5288097886540601,calculado
+lu,cpu,s01,linux-scheduler,performance,8,miss_e,30,-0.01134593993325917,calculado
+lu,cpu,s02,p-core only,performance,8,miss_e,0,,pmu_nao_medida
+lu,cpu,s03,p-core pinned,performance,8,miss_e,0,,pmu_nao_medida
+lu,cpu,s04,e-core only,performance,8,miss_e,30,-0.014015572858731923,calculado
+lu,cpu,s05,e-core pinned,performance,8,miss_e,30,0.3966629588431591,calculado
+lu,cpu,s01,linux-scheduler,powersave,8,miss_e,30,-0.5808676307007785,calculado
+lu,cpu,s02,p-core only,powersave,8,miss_e,0,,pmu_nao_medida
+lu,cpu,s03,p-core pinned,powersave,8,miss_e,0,,pmu_nao_medida
+lu,cpu,s04,e-core only,powersave,8,miss_e,30,-0.12791991101223577,calculado
+lu,cpu,s05,e-core pinned,powersave,8,miss_e,30,0.4607341490545051,calculado
+lu,cpu,s01,linux-scheduler,performance,1,freq,30,-0.6790521790823546,calculado
+lu,cpu,s02,p-core only,performance,1,freq,30,-0.7797552836484982,calculado
+lu,cpu,s03,p-core pinned,performance,1,freq,30,-0.6234718302151895,calculado
+lu,cpu,s04,e-core only,performance,1,freq,30,-0.14629176643392175,calculado
+lu,cpu,s05,e-core pinned,performance,1,freq,30,-0.01054678648821674,calculado
+lu,cpu,s01,linux-scheduler,powersave,1,freq,30,0.46362444472189857,calculado
+lu,cpu,s02,p-core only,powersave,1,freq,30,0.2010065604028384,calculado
+lu,cpu,s03,p-core pinned,powersave,1,freq,30,0.04630944911470547,calculado
+lu,cpu,s04,e-core only,powersave,1,freq,30,-0.8234116404029573,calculado
+lu,cpu,s05,e-core pinned,powersave,1,freq,30,-0.30522478256269914,calculado
+lu,cpu,s01,linux-scheduler,performance,2,freq,30,-0.45050055617352613,calculado
+lu,cpu,s02,p-core only,performance,2,freq,30,-0.46011792475173985,calculado
+lu,cpu,s03,p-core pinned,performance,2,freq,30,-0.554125828077112,calculado
+lu,cpu,s04,e-core only,performance,2,freq,30,-0.5340340499966191,calculado
+lu,cpu,s05,e-core pinned,performance,2,freq,30,-0.3725231086401326,calculado
+lu,cpu,s01,linux-scheduler,powersave,2,freq,30,-0.7284900973871765,calculado
+lu,cpu,s02,p-core only,powersave,2,freq,30,-0.305701377139577,calculado
+lu,cpu,s03,p-core pinned,powersave,2,freq,30,-0.10867764487216627,calculado
+lu,cpu,s04,e-core only,powersave,2,freq,30,-0.3967512336765304,calculado
+lu,cpu,s05,e-core pinned,powersave,2,freq,30,-0.6182424916573971,calculado
+lu,cpu,s01,linux-scheduler,performance,4,freq,30,-0.6476084538375975,calculado
+lu,cpu,s02,p-core only,performance,4,freq,30,-0.2823136818687431,calculado
+lu,cpu,s03,p-core pinned,performance,4,freq,30,-0.5909444913639365,calculado
+lu,cpu,s04,e-core only,performance,4,freq,30,-0.8678516336679546,calculado
+lu,cpu,s05,e-core pinned,performance,4,freq,30,-0.08949245094653653,calculado
+lu,cpu,s01,linux-scheduler,powersave,4,freq,30,-0.3170894604537609,calculado
+lu,cpu,s02,p-core only,powersave,4,freq,30,-0.4776851045697478,calculado
+lu,cpu,s03,p-core pinned,powersave,4,freq,30,-0.17340013814530925,calculado
+lu,cpu,s04,e-core only,powersave,4,freq,30,-0.8794215795328143,calculado
+lu,cpu,s05,e-core pinned,powersave,4,freq,30,0.6124582869855396,calculado
+lu,cpu,s01,linux-scheduler,performance,8,freq,30,-0.09899888765294776,calculado
+lu,cpu,s02,p-core only,performance,8,freq,30,0.4091667619044726,calculado
+lu,cpu,s03,p-core pinned,performance,8,freq,30,0.6100789892017747,calculado
+lu,cpu,s04,e-core only,performance,8,freq,30,-0.5898976559038039,calculado
+lu,cpu,s05,e-core pinned,performance,8,freq,30,0.03777817196068069,calculado
+lu,cpu,s01,linux-scheduler,powersave,8,freq,30,-0.8981090100111234,calculado
+lu,cpu,s02,p-core only,powersave,8,freq,30,-0.4908221189566431,calculado
+lu,cpu,s03,p-core pinned,powersave,8,freq,30,-0.4820296251656233,calculado
+lu,cpu,s04,e-core only,powersave,8,freq,30,-0.24271412680756402,calculado
+lu,cpu,s05,e-core pinned,powersave,8,freq,30,0.9127919911012233,calculado
+lu,cpu,s01,linux-scheduler,performance,1,migr,30,0.0882294377016477,calculado
+lu,cpu,s02,p-core only,performance,1,migr,30,0.061436869365051376,calculado
+lu,cpu,s03,p-core pinned,performance,1,migr,30,,metrica_constante
+lu,cpu,s04,e-core only,performance,1,migr,30,-0.01116101890218523,calculado
+lu,cpu,s05,e-core pinned,performance,1,migr,30,,metrica_constante
+lu,cpu,s01,linux-scheduler,powersave,1,migr,30,0.13291743830960456,calculado
+lu,cpu,s02,p-core only,powersave,1,migr,30,0.09764364831807287,calculado
+lu,cpu,s03,p-core pinned,powersave,1,migr,30,,metrica_constante
+lu,cpu,s04,e-core only,powersave,1,migr,30,0.030685408394430132,calculado
+lu,cpu,s05,e-core pinned,powersave,1,migr,30,,metrica_constante
+lu,cpu,s01,linux-scheduler,performance,2,migr,30,0.33478024104049425,calculado
+lu,cpu,s02,p-core only,performance,2,migr,30,0.012687814986242099,calculado
+lu,cpu,s03,p-core pinned,performance,2,migr,30,,metrica_constante
+lu,cpu,s04,e-core only,performance,2,migr,30,0.5579628547018248,calculado
+lu,cpu,s05,e-core pinned,performance,2,migr,30,,metrica_constante
+lu,cpu,s01,linux-scheduler,powersave,2,migr,30,0.01992383605104402,calculado
+lu,cpu,s02,p-core only,powersave,2,migr,30,-0.049295340909090296,calculado
+lu,cpu,s03,p-core pinned,powersave,2,migr,30,,metrica_constante
+lu,cpu,s04,e-core only,powersave,2,migr,30,0.10194047966499391,calculado
+lu,cpu,s05,e-core pinned,powersave,2,migr,30,,metrica_constante
+lu,cpu,s01,linux-scheduler,performance,4,migr,30,-0.356618464961068,calculado
+lu,cpu,s02,p-core only,performance,4,migr,30,-0.5230255839822023,calculado
+lu,cpu,s03,p-core pinned,performance,4,migr,30,,metrica_constante
+lu,cpu,s04,e-core only,performance,4,migr,30,0.7194316491539466,calculado
+lu,cpu,s05,e-core pinned,performance,4,migr,30,,metrica_constante
+lu,cpu,s01,linux-scheduler,powersave,4,migr,30,0.4087076480657722,calculado
+lu,cpu,s02,p-core only,powersave,4,migr,30,0.0721632953716361,calculado
+lu,cpu,s03,p-core pinned,powersave,4,migr,30,,metrica_constante
+lu,cpu,s04,e-core only,powersave,4,migr,30,0.626719050242537,calculado
+lu,cpu,s05,e-core pinned,powersave,4,migr,30,,metrica_constante
+lu,cpu,s01,linux-scheduler,performance,8,migr,30,0.034482758620689676,calculado
+lu,cpu,s02,p-core only,performance,8,migr,30,-0.0660734149054505,calculado
+lu,cpu,s03,p-core pinned,performance,8,migr,30,,metrica_constante
+lu,cpu,s04,e-core only,performance,8,migr,30,0.22296486271581947,calculado
+lu,cpu,s05,e-core pinned,performance,8,migr,30,,metrica_constante
+lu,cpu,s01,linux-scheduler,powersave,8,migr,30,-0.28838451982320995,calculado
+lu,cpu,s02,p-core only,powersave,8,migr,30,0.5349354827584852,calculado
+lu,cpu,s03,p-core pinned,powersave,8,migr,30,,metrica_constante
+lu,cpu,s04,e-core only,powersave,8,migr,30,0.20994015984718814,calculado
+lu,cpu,s05,e-core pinned,powersave,8,migr,30,,metrica_constante
+spmv,mem,s01,linux-scheduler,performance,1,energia,30,0.5773081201334817,calculado
+spmv,mem,s02,p-core only,performance,1,energia,30,0.6854282536151279,calculado
+spmv,mem,s03,p-core pinned,performance,1,energia,30,0.19288097886540606,calculado
+spmv,mem,s04,e-core only,performance,1,energia,30,-0.1421579532814238,calculado
+spmv,mem,s05,e-core pinned,performance,1,energia,30,0.007786429365962194,calculado
+spmv,mem,s01,linux-scheduler,powersave,1,energia,30,0.7041156840934373,calculado
+spmv,mem,s02,p-core only,powersave,1,energia,30,0.6885428253615127,calculado
+spmv,mem,s03,p-core pinned,powersave,1,energia,30,0.48253615127919935,calculado
+spmv,mem,s04,e-core only,powersave,1,energia,30,0.18976640711902115,calculado
+spmv,mem,s05,e-core pinned,powersave,1,energia,30,0.14571746384872078,calculado
+spmv,mem,s01,linux-scheduler,performance,2,energia,30,0.5021134593993328,calculado
+spmv,mem,s02,p-core only,performance,2,energia,30,0.6364849833147943,calculado
+spmv,mem,s03,p-core pinned,performance,2,energia,30,0.18353726362625153,calculado
+spmv,mem,s04,e-core only,performance,2,energia,30,0.8513904338153503,calculado
+spmv,mem,s05,e-core pinned,performance,2,energia,30,0.4091212458286986,calculado
+spmv,mem,s01,linux-scheduler,powersave,2,energia,30,0.8051167964404897,calculado
+spmv,mem,s02,p-core only,powersave,2,energia,30,0.595995550611791,calculado
+spmv,mem,s03,p-core pinned,powersave,2,energia,30,0.5862068965517242,calculado
+spmv,mem,s04,e-core only,powersave,2,energia,30,0.20800889877641826,calculado
+spmv,mem,s05,e-core pinned,powersave,2,energia,30,0.33259176863181306,calculado
+spmv,mem,s01,linux-scheduler,performance,4,energia,30,0.7664071190211347,calculado
+spmv,mem,s02,p-core only,performance,4,energia,30,0.5248053392658509,calculado
+spmv,mem,s03,p-core pinned,performance,4,energia,30,0.16351501668520585,calculado
+spmv,mem,s04,e-core only,performance,4,energia,30,0.46340378197997767,calculado
+spmv,mem,s05,e-core pinned,performance,4,energia,30,0.34505005561735264,calculado
+spmv,mem,s01,linux-scheduler,powersave,4,energia,30,0.5626251390433817,calculado
+spmv,mem,s02,p-core only,powersave,4,energia,30,0.5261401557285874,calculado
+spmv,mem,s03,p-core pinned,powersave,4,energia,30,0.7615127919911014,calculado
+spmv,mem,s04,e-core only,powersave,4,energia,30,-0.39710789766407106,calculado
+spmv,mem,s05,e-core pinned,powersave,4,energia,30,-0.5377085650723026,calculado
+spmv,mem,s01,linux-scheduler,performance,8,energia,30,0.6026696329254729,calculado
+spmv,mem,s02,p-core only,performance,8,energia,30,0.7770856507230258,calculado
+spmv,mem,s03,p-core pinned,performance,8,energia,30,0.631590656284761,calculado
+spmv,mem,s04,e-core only,performance,8,energia,30,0.4869855394883203,calculado
+spmv,mem,s05,e-core pinned,performance,8,energia,30,0.29833147942157956,calculado
+spmv,mem,s01,linux-scheduler,powersave,8,energia,30,0.8780867630700778,calculado
+spmv,mem,s02,p-core only,powersave,8,energia,30,0.9394883203559513,calculado
+spmv,mem,s03,p-core pinned,powersave,8,energia,30,0.8553948832035598,calculado
+spmv,mem,s04,e-core only,powersave,8,energia,30,0.8540600667408228,calculado
+spmv,mem,s05,e-core pinned,powersave,8,energia,30,-0.2631813125695217,calculado
+spmv,mem,s01,linux-scheduler,performance,1,ipc_p,30,-0.8932146829810901,calculado
+spmv,mem,s02,p-core only,performance,1,ipc_p,30,-0.5377085650723026,calculado
+spmv,mem,s03,p-core pinned,performance,1,ipc_p,30,-0.9790878754171303,calculado
+spmv,mem,s04,e-core only,performance,1,ipc_p,0,,pmu_nao_medida
+spmv,mem,s05,e-core pinned,performance,1,ipc_p,0,,pmu_nao_medida
+spmv,mem,s01,linux-scheduler,powersave,1,ipc_p,30,-0.9412680756395998,calculado
+spmv,mem,s02,p-core only,powersave,1,ipc_p,30,-0.9986651835372635,calculado
+spmv,mem,s03,p-core pinned,powersave,1,ipc_p,30,-0.9986651835372636,calculado
+spmv,mem,s04,e-core only,powersave,1,ipc_p,0,,pmu_nao_medida
+spmv,mem,s05,e-core pinned,powersave,1,ipc_p,0,,pmu_nao_medida
+spmv,mem,s01,linux-scheduler,performance,2,ipc_p,30,-0.4491657397107897,calculado
+spmv,mem,s02,p-core only,performance,2,ipc_p,30,-0.7219132369299224,calculado
+spmv,mem,s03,p-core pinned,performance,2,ipc_p,30,-0.28142380422691887,calculado
+spmv,mem,s04,e-core only,performance,2,ipc_p,0,,pmu_nao_medida
+spmv,mem,s05,e-core pinned,performance,2,ipc_p,0,,pmu_nao_medida
+spmv,mem,s01,linux-scheduler,powersave,2,ipc_p,30,0.4803114571746385,calculado
+spmv,mem,s02,p-core only,powersave,2,ipc_p,30,0.5185761957730812,calculado
+spmv,mem,s03,p-core pinned,powersave,2,ipc_p,30,-0.967519466073415,calculado
+spmv,mem,s04,e-core only,powersave,2,ipc_p,0,,pmu_nao_medida
+spmv,mem,s05,e-core pinned,powersave,2,ipc_p,0,,pmu_nao_medida
+spmv,mem,s01,linux-scheduler,performance,4,ipc_p,30,-0.5755283648498334,calculado
+spmv,mem,s02,p-core only,performance,4,ipc_p,30,-0.32502780867630693,calculado
+spmv,mem,s03,p-core pinned,performance,4,ipc_p,30,0.07897664071190207,calculado
+spmv,mem,s04,e-core only,performance,4,ipc_p,0,,pmu_nao_medida
+spmv,mem,s05,e-core pinned,performance,4,ipc_p,0,,pmu_nao_medida
+spmv,mem,s01,linux-scheduler,powersave,4,ipc_p,30,0.3779755283648498,calculado
+spmv,mem,s02,p-core only,powersave,4,ipc_p,30,-0.19911012235817577,calculado
+spmv,mem,s03,p-core pinned,powersave,4,ipc_p,30,-0.8442714126807566,calculado
+spmv,mem,s04,e-core only,powersave,4,ipc_p,0,,pmu_nao_medida
+spmv,mem,s05,e-core pinned,powersave,4,ipc_p,0,,pmu_nao_medida
+spmv,mem,s01,linux-scheduler,performance,8,ipc_p,30,-0.22002224694104558,calculado
+spmv,mem,s02,p-core only,performance,8,ipc_p,30,-0.6938820912124584,calculado
+spmv,mem,s03,p-core pinned,performance,8,ipc_p,30,-0.5034482758620691,calculado
+spmv,mem,s04,e-core only,performance,8,ipc_p,0,,pmu_nao_medida
+spmv,mem,s05,e-core pinned,performance,8,ipc_p,0,,pmu_nao_medida
+spmv,mem,s01,linux-scheduler,powersave,8,ipc_p,30,-0.5577308120133481,calculado
+spmv,mem,s02,p-core only,powersave,8,ipc_p,30,-0.4117908787541714,calculado
+spmv,mem,s03,p-core pinned,powersave,8,ipc_p,30,-0.5212458286985541,calculado
+spmv,mem,s04,e-core only,powersave,8,ipc_p,0,,pmu_nao_medida
+spmv,mem,s05,e-core pinned,powersave,8,ipc_p,0,,pmu_nao_medida
+spmv,mem,s01,linux-scheduler,performance,1,ipc_e,30,0.1675194660734149,calculado
+spmv,mem,s02,p-core only,performance,1,ipc_e,0,,pmu_nao_medida
+spmv,mem,s03,p-core pinned,performance,1,ipc_e,0,,pmu_nao_medida
+spmv,mem,s04,e-core only,performance,1,ipc_e,30,-0.9999999999999998,calculado
+spmv,mem,s05,e-core pinned,performance,1,ipc_e,30,-0.9986651835372635,calculado
+spmv,mem,s01,linux-scheduler,powersave,1,ipc_e,30,-0.12614015572858733,calculado
+spmv,mem,s02,p-core only,powersave,1,ipc_e,0,,pmu_nao_medida
+spmv,mem,s03,p-core pinned,powersave,1,ipc_e,0,,pmu_nao_medida
+spmv,mem,s04,e-core only,powersave,1,ipc_e,30,-0.9835372636262515,calculado
+spmv,mem,s05,e-core pinned,powersave,1,ipc_e,30,-0.9857619577308122,calculado
+spmv,mem,s01,linux-scheduler,performance,2,ipc_e,30,-0.4286985539488321,calculado
+spmv,mem,s02,p-core only,performance,2,ipc_e,0,,pmu_nao_medida
+spmv,mem,s03,p-core pinned,performance,2,ipc_e,0,,pmu_nao_medida
+spmv,mem,s04,e-core only,performance,2,ipc_e,30,-0.9919911012235817,calculado
+spmv,mem,s05,e-core pinned,performance,2,ipc_e,30,-0.9581757508342603,calculado
+spmv,mem,s01,linux-scheduler,powersave,2,ipc_e,30,-0.18309232480533935,calculado
+spmv,mem,s02,p-core only,powersave,2,ipc_e,0,,pmu_nao_medida
+spmv,mem,s03,p-core pinned,powersave,2,ipc_e,0,,pmu_nao_medida
+spmv,mem,s04,e-core only,powersave,2,ipc_e,30,-0.9933259176863184,calculado
+spmv,mem,s05,e-core pinned,powersave,2,ipc_e,30,-0.9537263626251391,calculado
+spmv,mem,s01,linux-scheduler,performance,4,ipc_e,30,-0.4389321468298109,calculado
+spmv,mem,s02,p-core only,performance,4,ipc_e,0,,pmu_nao_medida
+spmv,mem,s03,p-core pinned,performance,4,ipc_e,0,,pmu_nao_medida
+spmv,mem,s04,e-core only,performance,4,ipc_e,30,-0.9172413793103448,calculado
+spmv,mem,s05,e-core pinned,performance,4,ipc_e,30,-0.9181312569521694,calculado
+spmv,mem,s01,linux-scheduler,powersave,4,ipc_e,30,-0.014905450500556208,calculado
+spmv,mem,s02,p-core only,powersave,4,ipc_e,0,,pmu_nao_medida
+spmv,mem,s03,p-core pinned,powersave,4,ipc_e,0,,pmu_nao_medida
+spmv,mem,s04,e-core only,powersave,4,ipc_e,30,-0.9679644048943269,calculado
+spmv,mem,s05,e-core pinned,powersave,4,ipc_e,30,0.5292547274749722,calculado
+spmv,mem,s01,linux-scheduler,performance,8,ipc_e,30,-0.6102335928809789,calculado
+spmv,mem,s02,p-core only,performance,8,ipc_e,0,,pmu_nao_medida
+spmv,mem,s03,p-core pinned,performance,8,ipc_e,0,,pmu_nao_medida
+spmv,mem,s04,e-core only,performance,8,ipc_e,30,-0.20667408231368187,calculado
+spmv,mem,s05,e-core pinned,performance,8,ipc_e,30,-0.6066740823136818,calculado
+spmv,mem,s01,linux-scheduler,powersave,8,ipc_e,30,-0.8340378197997776,calculado
+spmv,mem,s02,p-core only,powersave,8,ipc_e,0,,pmu_nao_medida
+spmv,mem,s03,p-core pinned,powersave,8,ipc_e,0,,pmu_nao_medida
+spmv,mem,s04,e-core only,powersave,8,ipc_e,30,-0.7125695216907676,calculado
+spmv,mem,s05,e-core pinned,powersave,8,ipc_e,30,-0.20667408231368184,calculado
+spmv,mem,s01,linux-scheduler,performance,1,miss_p,30,-0.1305895439377086,calculado
+spmv,mem,s02,p-core only,performance,1,miss_p,30,0.5951056729699666,calculado
+spmv,mem,s03,p-core pinned,performance,1,miss_p,30,-0.14660734149054508,calculado
+spmv,mem,s04,e-core only,performance,1,miss_p,0,,pmu_nao_medida
+spmv,mem,s05,e-core pinned,performance,1,miss_p,0,,pmu_nao_medida
+spmv,mem,s01,linux-scheduler,powersave,1,miss_p,30,0.3290322580645162,calculado
+spmv,mem,s02,p-core only,powersave,1,miss_p,30,0.12658509454949948,calculado
+spmv,mem,s03,p-core pinned,powersave,1,miss_p,30,-0.019354838709677406,calculado
+spmv,mem,s04,e-core only,powersave,1,miss_p,0,,pmu_nao_medida
+spmv,mem,s05,e-core pinned,powersave,1,miss_p,0,,pmu_nao_medida
+spmv,mem,s01,linux-scheduler,performance,2,miss_p,30,0.6106785317018909,calculado
+spmv,mem,s02,p-core only,performance,2,miss_p,30,0.6676307007786431,calculado
+spmv,mem,s03,p-core pinned,performance,2,miss_p,30,0.3988876529477198,calculado
+spmv,mem,s04,e-core only,performance,2,miss_p,0,,pmu_nao_medida
+spmv,mem,s05,e-core pinned,performance,2,miss_p,0,,pmu_nao_medida
+spmv,mem,s01,linux-scheduler,powersave,2,miss_p,30,0.6845383759733038,calculado
+spmv,mem,s02,p-core only,powersave,2,miss_p,30,0.15862068965517237,calculado
+spmv,mem,s03,p-core pinned,powersave,2,miss_p,30,0.5652947719688544,calculado
+spmv,mem,s04,e-core only,powersave,2,miss_p,0,,pmu_nao_medida
+spmv,mem,s05,e-core pinned,powersave,2,miss_p,0,,pmu_nao_medida
+spmv,mem,s01,linux-scheduler,performance,4,miss_p,30,0.5595105672969967,calculado
+spmv,mem,s02,p-core only,performance,4,miss_p,30,0.6453837597330367,calculado
+spmv,mem,s03,p-core pinned,performance,4,miss_p,30,0.37619577308120133,calculado
+spmv,mem,s04,e-core only,performance,4,miss_p,0,,pmu_nao_medida
+spmv,mem,s05,e-core pinned,performance,4,miss_p,0,,pmu_nao_medida
+spmv,mem,s01,linux-scheduler,powersave,4,miss_p,30,0.1688542825361513,calculado
+spmv,mem,s02,p-core only,powersave,4,miss_p,30,-0.08431590656284761,calculado
+spmv,mem,s03,p-core pinned,powersave,4,miss_p,30,0.599110122358176,calculado
+spmv,mem,s04,e-core only,powersave,4,miss_p,0,,pmu_nao_medida
+spmv,mem,s05,e-core pinned,powersave,4,miss_p,0,,pmu_nao_medida
+spmv,mem,s01,linux-scheduler,performance,8,miss_p,30,0.18309232480533927,calculado
+spmv,mem,s02,p-core only,performance,8,miss_p,30,0.674304783092325,calculado
+spmv,mem,s03,p-core pinned,performance,8,miss_p,30,0.5973303670745274,calculado
+spmv,mem,s04,e-core only,performance,8,miss_p,0,,pmu_nao_medida
+spmv,mem,s05,e-core pinned,performance,8,miss_p,0,,pmu_nao_medida
+spmv,mem,s01,linux-scheduler,powersave,8,miss_p,30,0.5385984427141266,calculado
+spmv,mem,s02,p-core only,powersave,8,miss_p,30,0.46963292547274754,calculado
+spmv,mem,s03,p-core pinned,powersave,8,miss_p,30,0.5110122358175752,calculado
+spmv,mem,s04,e-core only,powersave,8,miss_p,0,,pmu_nao_medida
+spmv,mem,s05,e-core pinned,powersave,8,miss_p,0,,pmu_nao_medida
+spmv,mem,s01,linux-scheduler,performance,1,miss_e,30,-0.07764182424916578,calculado
+spmv,mem,s02,p-core only,performance,1,miss_e,0,,pmu_nao_medida
+spmv,mem,s03,p-core pinned,performance,1,miss_e,0,,pmu_nao_medida
+spmv,mem,s04,e-core only,performance,1,miss_e,30,-0.015795328142380435,calculado
+spmv,mem,s05,e-core pinned,performance,1,miss_e,30,0.517686318131257,calculado
+spmv,mem,s01,linux-scheduler,powersave,1,miss_e,30,-0.12480533926585098,calculado
+spmv,mem,s02,p-core only,powersave,1,miss_e,0,,pmu_nao_medida
+spmv,mem,s03,p-core pinned,powersave,1,miss_e,0,,pmu_nao_medida
+spmv,mem,s04,e-core only,powersave,1,miss_e,30,0.5216907675194662,calculado
+spmv,mem,s05,e-core pinned,powersave,1,miss_e,30,0.8638487208008901,calculado
+spmv,mem,s01,linux-scheduler,performance,2,miss_e,30,-0.08431590656284763,calculado
+spmv,mem,s02,p-core only,performance,2,miss_e,0,,pmu_nao_medida
+spmv,mem,s03,p-core pinned,performance,2,miss_e,0,,pmu_nao_medida
+spmv,mem,s04,e-core only,performance,2,miss_e,30,0.9532814238042269,calculado
+spmv,mem,s05,e-core pinned,performance,2,miss_e,30,0.37174638487208,calculado
+spmv,mem,s01,linux-scheduler,powersave,2,miss_e,30,0.05806451612903226,calculado
+spmv,mem,s02,p-core only,powersave,2,miss_e,0,,pmu_nao_medida
+spmv,mem,s03,p-core pinned,powersave,2,miss_e,0,,pmu_nao_medida
+spmv,mem,s04,e-core only,powersave,2,miss_e,30,0.9439377085650726,calculado
+spmv,mem,s05,e-core pinned,powersave,2,miss_e,30,0.6898776418242489,calculado
+spmv,mem,s01,linux-scheduler,performance,4,miss_e,30,0.4122358175750833,calculado
+spmv,mem,s02,p-core only,performance,4,miss_e,0,,pmu_nao_medida
+spmv,mem,s03,p-core pinned,performance,4,miss_e,0,,pmu_nao_medida
+spmv,mem,s04,e-core only,performance,4,miss_e,30,0.7824249165739712,calculado
+spmv,mem,s05,e-core pinned,performance,4,miss_e,30,0.26941045606229136,calculado
+spmv,mem,s01,linux-scheduler,powersave,4,miss_e,30,-0.021579532814238023,calculado
+spmv,mem,s02,p-core only,powersave,4,miss_e,0,,pmu_nao_medida
+spmv,mem,s03,p-core pinned,powersave,4,miss_e,0,,pmu_nao_medida
+spmv,mem,s04,e-core only,powersave,4,miss_e,30,0.9457174638487208,calculado
+spmv,mem,s05,e-core pinned,powersave,4,miss_e,30,0.707675194660734,calculado
+spmv,mem,s01,linux-scheduler,performance,8,miss_e,30,0.5328142380422695,calculado
+spmv,mem,s02,p-core only,performance,8,miss_e,0,,pmu_nao_medida
+spmv,mem,s03,p-core pinned,performance,8,miss_e,0,,pmu_nao_medida
+spmv,mem,s04,e-core only,performance,8,miss_e,30,-0.02736373748609566,calculado
+spmv,mem,s05,e-core pinned,performance,8,miss_e,30,0.5021134593993326,calculado
+spmv,mem,s01,linux-scheduler,powersave,8,miss_e,30,0.8020022246941049,calculado
+spmv,mem,s02,p-core only,powersave,8,miss_e,0,,pmu_nao_medida
+spmv,mem,s03,p-core pinned,powersave,8,miss_e,0,,pmu_nao_medida
+spmv,mem,s04,e-core only,powersave,8,miss_e,30,0.3450500556173527,calculado
+spmv,mem,s05,e-core pinned,powersave,8,miss_e,30,0.8220244716351502,calculado
+spmv,mem,s01,linux-scheduler,performance,1,freq,30,-0.4608366825261326,calculado
+spmv,mem,s02,p-core only,performance,1,freq,30,-0.4655613923575641,calculado
+spmv,mem,s03,p-core pinned,performance,1,freq,30,-0.3078211930923447,calculado
+spmv,mem,s04,e-core only,performance,1,freq,30,-0.05225233392922918,calculado
+spmv,mem,s05,e-core pinned,performance,1,freq,30,-0.07047025373478394,calculado
+spmv,mem,s01,linux-scheduler,powersave,1,freq,30,-0.2029298102619,calculado
+spmv,mem,s02,p-core only,powersave,1,freq,30,-0.22062303951747797,calculado
+spmv,mem,s03,p-core pinned,powersave,1,freq,30,0.07896289480832995,calculado
+spmv,mem,s04,e-core only,powersave,1,freq,30,-0.9612903225806452,calculado
+spmv,mem,s05,e-core pinned,powersave,1,freq,30,-0.8758620689655172,calculado
+spmv,mem,s01,linux-scheduler,performance,2,freq,30,-0.3457944010843119,calculado
+spmv,mem,s02,p-core only,performance,2,freq,30,-0.21693180688246924,calculado
+spmv,mem,s03,p-core pinned,performance,2,freq,30,-0.4444238363950733,calculado
+spmv,mem,s04,e-core only,performance,2,freq,30,-0.3021663761362404,calculado
+spmv,mem,s05,e-core pinned,performance,2,freq,30,-0.08229190891635542,calculado
+spmv,mem,s01,linux-scheduler,powersave,2,freq,30,-0.9195683670207642,calculado
+spmv,mem,s02,p-core only,powersave,2,freq,30,-0.9323692992213575,calculado
+spmv,mem,s03,p-core pinned,powersave,2,freq,30,-0.2861111100022145,calculado
+spmv,mem,s04,e-core only,powersave,2,freq,30,-0.9844271412680757,calculado
+spmv,mem,s05,e-core pinned,powersave,2,freq,30,-0.7475242432739281,calculado
+spmv,mem,s01,linux-scheduler,performance,4,freq,30,-0.019354838709677434,calculado
+spmv,mem,s02,p-core only,performance,4,freq,30,-0.4874304783092326,calculado
+spmv,mem,s03,p-core pinned,performance,4,freq,30,-0.7708565072302559,calculado
+spmv,mem,s04,e-core only,performance,4,freq,30,-0.009956184547046798,calculado
+spmv,mem,s05,e-core pinned,performance,4,freq,30,-0.1491540849108942,calculado
+spmv,mem,s01,linux-scheduler,powersave,4,freq,30,-0.8085437807291208,calculado
+spmv,mem,s02,p-core only,powersave,4,freq,30,-0.7070864433563969,calculado
+spmv,mem,s03,p-core pinned,powersave,4,freq,30,-0.26596958203956395,calculado
+spmv,mem,s04,e-core only,powersave,4,freq,30,-0.953726362625139,calculado
+spmv,mem,s05,e-core pinned,powersave,4,freq,30,-0.8180200222469411,calculado
+spmv,mem,s01,linux-scheduler,performance,8,freq,30,-0.31238180191075554,calculado
+spmv,mem,s02,p-core only,performance,8,freq,30,0.3926585094549499,calculado
+spmv,mem,s03,p-core pinned,performance,8,freq,30,-0.18442714126807566,calculado
+spmv,mem,s04,e-core only,performance,8,freq,30,-0.6142380422691882,calculado
+spmv,mem,s05,e-core pinned,performance,8,freq,30,-0.16954551674994459,calculado
+spmv,mem,s01,linux-scheduler,powersave,8,freq,30,-0.8909351608771117,calculado
+spmv,mem,s02,p-core only,powersave,8,freq,30,-0.830009664489483,calculado
+spmv,mem,s03,p-core pinned,powersave,8,freq,30,-0.8288921147767112,calculado
+spmv,mem,s04,e-core only,powersave,8,freq,30,-0.7810901001112346,calculado
+spmv,mem,s05,e-core pinned,powersave,8,freq,30,-0.5309301422053848,calculado
+spmv,mem,s01,linux-scheduler,performance,1,migr,30,-0.17252897881484028,calculado
+spmv,mem,s02,p-core only,performance,1,migr,30,0.021649482860942384,calculado
+spmv,mem,s03,p-core pinned,performance,1,migr,30,,metrica_constante
+spmv,mem,s04,e-core only,performance,1,migr,30,0.20013994251617107,calculado
+spmv,mem,s05,e-core pinned,performance,1,migr,30,,metrica_constante
+spmv,mem,s01,linux-scheduler,powersave,1,migr,30,0.24908184157201668,calculado
+spmv,mem,s02,p-core only,powersave,1,migr,30,0.008473654623968978,calculado
+spmv,mem,s03,p-core pinned,powersave,1,migr,30,,metrica_constante
+spmv,mem,s04,e-core only,powersave,1,migr,30,0.23724094027596798,calculado
+spmv,mem,s05,e-core pinned,powersave,1,migr,30,,metrica_constante
+spmv,mem,s01,linux-scheduler,performance,2,migr,30,-0.12683578418150443,calculado
+spmv,mem,s02,p-core only,performance,2,migr,30,0.21950138465991287,calculado
+spmv,mem,s03,p-core pinned,performance,2,migr,30,,metrica_constante
+spmv,mem,s04,e-core only,performance,2,migr,30,-0.4768908801943752,calculado
+spmv,mem,s05,e-core pinned,performance,2,migr,30,,metrica_constante
+spmv,mem,s01,linux-scheduler,powersave,2,migr,30,0.0623469407840459,calculado
+spmv,mem,s02,p-core only,powersave,2,migr,30,-0.3256759381182978,calculado
+spmv,mem,s03,p-core pinned,powersave,2,migr,30,,metrica_constante
+spmv,mem,s04,e-core only,powersave,2,migr,30,-0.5791585463546549,calculado
+spmv,mem,s05,e-core pinned,powersave,2,migr,30,,metrica_constante
+spmv,mem,s01,linux-scheduler,performance,4,migr,30,-0.4295884315906563,calculado
+spmv,mem,s02,p-core only,performance,4,migr,30,-0.1332591768631813,calculado
+spmv,mem,s03,p-core pinned,performance,4,migr,30,,metrica_constante
+spmv,mem,s04,e-core only,performance,4,migr,30,-0.09192077474233898,calculado
+spmv,mem,s05,e-core pinned,performance,4,migr,30,,metrica_constante
+spmv,mem,s01,linux-scheduler,powersave,4,migr,30,-0.10091343387013667,calculado
+spmv,mem,s02,p-core only,powersave,4,migr,30,-0.5063524874445984,calculado
+spmv,mem,s03,p-core pinned,powersave,4,migr,30,,metrica_constante
+spmv,mem,s04,e-core only,powersave,4,migr,30,-0.02805299749649623,calculado
+spmv,mem,s05,e-core pinned,powersave,4,migr,30,,metrica_constante
+spmv,mem,s01,linux-scheduler,performance,8,migr,30,-0.3334816462736374,calculado
+spmv,mem,s02,p-core only,performance,8,migr,30,-0.15016685205784205,calculado
+spmv,mem,s03,p-core pinned,performance,8,migr,30,,metrica_constante
+spmv,mem,s04,e-core only,performance,8,migr,30,0.2040498492884904,calculado
+spmv,mem,s05,e-core pinned,performance,8,migr,30,,metrica_constante
+spmv,mem,s01,linux-scheduler,powersave,8,migr,30,0.7484703572847448,calculado
+spmv,mem,s02,p-core only,powersave,8,migr,30,0.8379130099685937,calculado
+spmv,mem,s03,p-core pinned,powersave,8,migr,30,,metrica_constante
+spmv,mem,s04,e-core only,powersave,8,migr,30,0.368795941278585,calculado
+spmv,mem,s05,e-core pinned,powersave,8,migr,30,,metrica_constante
+jacobi,mem,s01,linux-scheduler,performance,1,energia,30,0.42958843159065624,calculado
+jacobi,mem,s02,p-core only,performance,1,energia,30,-0.11946607341490544,calculado
+jacobi,mem,s03,p-core pinned,performance,1,energia,30,0.3130144605116797,calculado
+jacobi,mem,s04,e-core only,performance,1,energia,30,0.3770856507230257,calculado
+jacobi,mem,s05,e-core pinned,performance,1,energia,30,-0.22892102335928807,calculado
+jacobi,mem,s01,linux-scheduler,powersave,1,energia,30,0.27919911012235815,calculado
+jacobi,mem,s02,p-core only,powersave,1,energia,30,0.046496106785317,calculado
+jacobi,mem,s03,p-core pinned,powersave,1,energia,30,0.72769744160178,calculado
+jacobi,mem,s04,e-core only,powersave,1,energia,30,-0.0073414905450500546,calculado
+jacobi,mem,s05,e-core pinned,powersave,1,energia,30,-0.3334816462736374,calculado
+jacobi,mem,s01,linux-scheduler,performance,2,energia,30,-0.7454949944382648,calculado
+jacobi,mem,s02,p-core only,performance,2,energia,30,-0.7615127919911012,calculado
+jacobi,mem,s03,p-core pinned,performance,2,energia,30,-0.11546162402669637,calculado
+jacobi,mem,s04,e-core only,performance,2,energia,30,0.47497219132369317,calculado
+jacobi,mem,s05,e-core pinned,performance,2,energia,30,0.4865406006674084,calculado
+jacobi,mem,s01,linux-scheduler,powersave,2,energia,30,0.07141268075639602,calculado
+jacobi,mem,s02,p-core only,powersave,2,energia,30,-0.0803114571746385,calculado
+jacobi,mem,s03,p-core pinned,powersave,2,energia,30,-0.021134593993325956,calculado
+jacobi,mem,s04,e-core only,powersave,2,energia,30,-0.18175750834260293,calculado
+jacobi,mem,s05,e-core pinned,powersave,2,energia,30,-0.7739710789766409,calculado
+jacobi,mem,s01,linux-scheduler,performance,4,energia,30,0.07808676307007789,calculado
+jacobi,mem,s02,p-core only,performance,4,energia,30,-0.1483870967741936,calculado
+jacobi,mem,s03,p-core pinned,performance,4,energia,30,0.022469410456062332,calculado
+jacobi,mem,s04,e-core only,performance,4,energia,30,0.8812013348164629,calculado
+jacobi,mem,s05,e-core pinned,performance,4,energia,30,0.8353726362625143,calculado
+jacobi,mem,s01,linux-scheduler,powersave,4,energia,30,0.228476084538376,calculado
+jacobi,mem,s02,p-core only,powersave,4,energia,30,0.5092324805339267,calculado
+jacobi,mem,s03,p-core pinned,powersave,4,energia,30,0.3530589543937709,calculado
+jacobi,mem,s04,e-core only,powersave,4,energia,30,0.8122358175750835,calculado
+jacobi,mem,s05,e-core pinned,powersave,4,energia,30,-0.514571746384872,calculado
+jacobi,mem,s01,linux-scheduler,performance,8,energia,30,0.13058954393770858,calculado
+jacobi,mem,s02,p-core only,performance,8,energia,30,0.022024471635150134,calculado
+jacobi,mem,s03,p-core pinned,performance,8,energia,30,0.18442714126807566,calculado
+jacobi,mem,s04,e-core only,performance,8,energia,30,0.08342602892102335,calculado
+jacobi,mem,s05,e-core pinned,performance,8,energia,30,0.2573971078976642,calculado
+jacobi,mem,s01,linux-scheduler,powersave,8,energia,30,0.9679644048943271,calculado
+jacobi,mem,s02,p-core only,powersave,8,energia,30,0.8242491657397111,calculado
+jacobi,mem,s03,p-core pinned,powersave,8,energia,30,0.9670745272525034,calculado
+jacobi,mem,s04,e-core only,powersave,8,energia,30,0.6747497219132368,calculado
+jacobi,mem,s05,e-core pinned,powersave,8,energia,30,0.6191323692992216,calculado
+jacobi,mem,s01,linux-scheduler,performance,1,ipc_p,30,0.6204671857619577,calculado
+jacobi,mem,s02,p-core only,performance,1,ipc_p,30,0.4460511679644051,calculado
+jacobi,mem,s03,p-core pinned,performance,1,ipc_p,30,0.18754171301446057,calculado
+jacobi,mem,s04,e-core only,performance,1,ipc_p,0,,pmu_nao_medida
+jacobi,mem,s05,e-core pinned,performance,1,ipc_p,0,,pmu_nao_medida
+jacobi,mem,s01,linux-scheduler,powersave,1,ipc_p,30,-0.9412680756395996,calculado
+jacobi,mem,s02,p-core only,powersave,1,ipc_p,30,-0.9519466073414907,calculado
+jacobi,mem,s03,p-core pinned,powersave,1,ipc_p,30,-0.9768631813125693,calculado
+jacobi,mem,s04,e-core only,powersave,1,ipc_p,0,,pmu_nao_medida
+jacobi,mem,s05,e-core pinned,powersave,1,ipc_p,0,,pmu_nao_medida
+jacobi,mem,s01,linux-scheduler,performance,2,ipc_p,30,0.5608453837597329,calculado
+jacobi,mem,s02,p-core only,performance,2,ipc_p,30,0.3210233592880979,calculado
+jacobi,mem,s03,p-core pinned,performance,2,ipc_p,30,0.44338153503893213,calculado
+jacobi,mem,s04,e-core only,performance,2,ipc_p,0,,pmu_nao_medida
+jacobi,mem,s05,e-core pinned,performance,2,ipc_p,0,,pmu_nao_medida
+jacobi,mem,s01,linux-scheduler,powersave,2,ipc_p,30,-0.8834260289210234,calculado
+jacobi,mem,s02,p-core only,powersave,2,ipc_p,30,-0.9145717463848718,calculado
+jacobi,mem,s03,p-core pinned,powersave,2,ipc_p,30,-0.9572858731924362,calculado
+jacobi,mem,s04,e-core only,powersave,2,ipc_p,0,,pmu_nao_medida
+jacobi,mem,s05,e-core pinned,powersave,2,ipc_p,0,,pmu_nao_medida
+jacobi,mem,s01,linux-scheduler,performance,4,ipc_p,30,0.0647385984427141,calculado
+jacobi,mem,s02,p-core only,performance,4,ipc_p,30,0.10344827586206899,calculado
+jacobi,mem,s03,p-core pinned,performance,4,ipc_p,30,-0.18620689655172415,calculado
+jacobi,mem,s04,e-core only,performance,4,ipc_p,0,,pmu_nao_medida
+jacobi,mem,s05,e-core pinned,performance,4,ipc_p,0,,pmu_nao_medida
+jacobi,mem,s01,linux-scheduler,powersave,4,ipc_p,30,0.6395995550611793,calculado
+jacobi,mem,s02,p-core only,powersave,4,ipc_p,30,0.7637374860956618,calculado
+jacobi,mem,s03,p-core pinned,powersave,4,ipc_p,30,-0.9692992213570634,calculado
+jacobi,mem,s04,e-core only,powersave,4,ipc_p,0,,pmu_nao_medida
+jacobi,mem,s05,e-core pinned,powersave,4,ipc_p,0,,pmu_nao_medida
+jacobi,mem,s01,linux-scheduler,performance,8,ipc_p,30,0.14393770856507232,calculado
+jacobi,mem,s02,p-core only,performance,8,ipc_p,30,-0.25383759733036715,calculado
+jacobi,mem,s03,p-core pinned,performance,8,ipc_p,30,-0.06918798665183537,calculado
+jacobi,mem,s04,e-core only,performance,8,ipc_p,0,,pmu_nao_medida
+jacobi,mem,s05,e-core pinned,performance,8,ipc_p,0,,pmu_nao_medida
+jacobi,mem,s01,linux-scheduler,powersave,8,ipc_p,30,0.08164627363737485,calculado
+jacobi,mem,s02,p-core only,powersave,8,ipc_p,30,0.20444938820912126,calculado
+jacobi,mem,s03,p-core pinned,powersave,8,ipc_p,30,-0.006896551724137908,calculado
+jacobi,mem,s04,e-core only,powersave,8,ipc_p,0,,pmu_nao_medida
+jacobi,mem,s05,e-core pinned,powersave,8,ipc_p,0,,pmu_nao_medida
+jacobi,mem,s01,linux-scheduler,performance,1,ipc_e,30,0.14215795328142383,calculado
+jacobi,mem,s02,p-core only,performance,1,ipc_e,0,,pmu_nao_medida
+jacobi,mem,s03,p-core pinned,performance,1,ipc_e,0,,pmu_nao_medida
+jacobi,mem,s04,e-core only,performance,1,ipc_e,30,-0.9915461624026698,calculado
+jacobi,mem,s05,e-core pinned,performance,1,ipc_e,30,-0.9982202447163514,calculado
+jacobi,mem,s01,linux-scheduler,powersave,1,ipc_e,30,0.1790878754171302,calculado
+jacobi,mem,s02,p-core only,powersave,1,ipc_e,0,,pmu_nao_medida
+jacobi,mem,s03,p-core pinned,powersave,1,ipc_e,0,,pmu_nao_medida
+jacobi,mem,s04,e-core only,powersave,1,ipc_e,30,-0.9283648498331478,calculado
+jacobi,mem,s05,e-core pinned,powersave,1,ipc_e,30,-0.7615127919911016,calculado
+jacobi,mem,s01,linux-scheduler,performance,2,ipc_e,30,0.3802002224694106,calculado
+jacobi,mem,s02,p-core only,performance,2,ipc_e,0,,pmu_nao_medida
+jacobi,mem,s03,p-core pinned,performance,2,ipc_e,0,,pmu_nao_medida
+jacobi,mem,s04,e-core only,performance,2,ipc_e,30,-0.6698553948832037,calculado
+jacobi,mem,s05,e-core pinned,performance,2,ipc_e,30,-0.9466073414905449,calculado
+jacobi,mem,s01,linux-scheduler,powersave,2,ipc_e,30,-0.10255839822024475,calculado
+jacobi,mem,s02,p-core only,powersave,2,ipc_e,0,,pmu_nao_medida
+jacobi,mem,s03,p-core pinned,powersave,2,ipc_e,0,,pmu_nao_medida
+jacobi,mem,s04,e-core only,powersave,2,ipc_e,30,-0.8638487208008901,calculado
+jacobi,mem,s05,e-core pinned,powersave,2,ipc_e,30,-0.9190211345939934,calculado
+jacobi,mem,s01,linux-scheduler,performance,4,ipc_e,30,0.04204671857619575,calculado
+jacobi,mem,s02,p-core only,performance,4,ipc_e,0,,pmu_nao_medida
+jacobi,mem,s03,p-core pinned,performance,4,ipc_e,0,,pmu_nao_medida
+jacobi,mem,s04,e-core only,performance,4,ipc_e,30,-0.9701890989988876,calculado
+jacobi,mem,s05,e-core pinned,performance,4,ipc_e,30,-0.5381535038932148,calculado
+jacobi,mem,s01,linux-scheduler,powersave,4,ipc_e,30,0.012235817575083418,calculado
+jacobi,mem,s02,p-core only,powersave,4,ipc_e,0,,pmu_nao_medida
+jacobi,mem,s03,p-core pinned,powersave,4,ipc_e,0,,pmu_nao_medida
+jacobi,mem,s04,e-core only,powersave,4,ipc_e,30,-0.9839822024471638,calculado
+jacobi,mem,s05,e-core pinned,powersave,4,ipc_e,30,0.17864293659621797,calculado
+jacobi,mem,s01,linux-scheduler,performance,8,ipc_e,30,0.17330367074527256,calculado
+jacobi,mem,s02,p-core only,performance,8,ipc_e,0,,pmu_nao_medida
+jacobi,mem,s03,p-core pinned,performance,8,ipc_e,0,,pmu_nao_medida
+jacobi,mem,s04,e-core only,performance,8,ipc_e,30,0.3072302558398221,calculado
+jacobi,mem,s05,e-core pinned,performance,8,ipc_e,30,-0.2689655172413794,calculado
+jacobi,mem,s01,linux-scheduler,powersave,8,ipc_e,30,-0.7882091212458286,calculado
+jacobi,mem,s02,p-core only,powersave,8,ipc_e,0,,pmu_nao_medida
+jacobi,mem,s03,p-core pinned,powersave,8,ipc_e,0,,pmu_nao_medida
+jacobi,mem,s04,e-core only,powersave,8,ipc_e,30,-0.5523915461624027,calculado
+jacobi,mem,s05,e-core pinned,powersave,8,ipc_e,30,-0.8669632925472749,calculado
+jacobi,mem,s01,linux-scheduler,performance,1,miss_p,30,-0.8936596218020025,calculado
+jacobi,mem,s02,p-core only,performance,1,miss_p,30,-0.7468298109010012,calculado
+jacobi,mem,s03,p-core pinned,performance,1,miss_p,30,-0.6938820912124583,calculado
+jacobi,mem,s04,e-core only,performance,1,miss_p,0,,pmu_nao_medida
+jacobi,mem,s05,e-core pinned,performance,1,miss_p,0,,pmu_nao_medida
+jacobi,mem,s01,linux-scheduler,powersave,1,miss_p,30,0.5167964404894326,calculado
+jacobi,mem,s02,p-core only,powersave,1,miss_p,30,0.5439377085650725,calculado
+jacobi,mem,s03,p-core pinned,powersave,1,miss_p,30,-0.03448275862068968,calculado
+jacobi,mem,s04,e-core only,powersave,1,miss_p,0,,pmu_nao_medida
+jacobi,mem,s05,e-core pinned,powersave,1,miss_p,0,,pmu_nao_medida
+jacobi,mem,s01,linux-scheduler,performance,2,miss_p,30,-0.8909899888765298,calculado
+jacobi,mem,s02,p-core only,performance,2,miss_p,30,-0.8122358175750838,calculado
+jacobi,mem,s03,p-core pinned,performance,2,miss_p,30,-0.7850945494994438,calculado
+jacobi,mem,s04,e-core only,performance,2,miss_p,0,,pmu_nao_medida
+jacobi,mem,s05,e-core pinned,performance,2,miss_p,0,,pmu_nao_medida
+jacobi,mem,s01,linux-scheduler,powersave,2,miss_p,30,0.8727474972191327,calculado
+jacobi,mem,s02,p-core only,powersave,2,miss_p,30,0.8153503893214683,calculado
+jacobi,mem,s03,p-core pinned,powersave,2,miss_p,30,0.7908787541713014,calculado
+jacobi,mem,s04,e-core only,powersave,2,miss_p,0,,pmu_nao_medida
+jacobi,mem,s05,e-core pinned,powersave,2,miss_p,0,,pmu_nao_medida
+jacobi,mem,s01,linux-scheduler,performance,4,miss_p,30,-0.3646273637374861,calculado
+jacobi,mem,s02,p-core only,performance,4,miss_p,30,-0.3619577308120135,calculado
+jacobi,mem,s03,p-core pinned,performance,4,miss_p,30,-0.624471635150167,calculado
+jacobi,mem,s04,e-core only,performance,4,miss_p,0,,pmu_nao_medida
+jacobi,mem,s05,e-core pinned,performance,4,miss_p,0,,pmu_nao_medida
+jacobi,mem,s01,linux-scheduler,powersave,4,miss_p,30,-0.5483870967741938,calculado
+jacobi,mem,s02,p-core only,powersave,4,miss_p,30,-0.6173526140155728,calculado
+jacobi,mem,s03,p-core pinned,powersave,4,miss_p,30,0.37753058954393776,calculado
+jacobi,mem,s04,e-core only,powersave,4,miss_p,0,,pmu_nao_medida
+jacobi,mem,s05,e-core pinned,powersave,4,miss_p,0,,pmu_nao_medida
+jacobi,mem,s01,linux-scheduler,performance,8,miss_p,30,-0.3250278086763072,calculado
+jacobi,mem,s02,p-core only,performance,8,miss_p,30,-0.3317018909899889,calculado
+jacobi,mem,s03,p-core pinned,performance,8,miss_p,30,-0.17641824249165744,calculado
+jacobi,mem,s04,e-core only,performance,8,miss_p,0,,pmu_nao_medida
+jacobi,mem,s05,e-core pinned,performance,8,miss_p,0,,pmu_nao_medida
+jacobi,mem,s01,linux-scheduler,powersave,8,miss_p,30,0.22224694104560624,calculado
+jacobi,mem,s02,p-core only,powersave,8,miss_p,30,0.2614015572858732,calculado
+jacobi,mem,s03,p-core pinned,powersave,8,miss_p,30,0.3802002224694105,calculado
+jacobi,mem,s04,e-core only,powersave,8,miss_p,0,,pmu_nao_medida
+jacobi,mem,s05,e-core pinned,powersave,8,miss_p,0,,pmu_nao_medida
+jacobi,mem,s01,linux-scheduler,performance,1,miss_e,30,-0.1919911012235818,calculado
+jacobi,mem,s02,p-core only,performance,1,miss_e,0,,pmu_nao_medida
+jacobi,mem,s03,p-core pinned,performance,1,miss_e,0,,pmu_nao_medida
+jacobi,mem,s04,e-core only,performance,1,miss_e,30,-0.4607341490545051,calculado
+jacobi,mem,s05,e-core pinned,performance,1,miss_e,30,-0.3632925472747498,calculado
+jacobi,mem,s01,linux-scheduler,powersave,1,miss_e,30,-0.24582869855394893,calculado
+jacobi,mem,s02,p-core only,powersave,1,miss_e,0,,pmu_nao_medida
+jacobi,mem,s03,p-core pinned,powersave,1,miss_e,0,,pmu_nao_medida
+jacobi,mem,s04,e-core only,powersave,1,miss_e,30,-0.8731924360400445,calculado
+jacobi,mem,s05,e-core pinned,powersave,1,miss_e,30,-0.31835372636262516,calculado
+jacobi,mem,s01,linux-scheduler,performance,2,miss_e,30,0.020689655172413796,calculado
+jacobi,mem,s02,p-core only,performance,2,miss_e,0,,pmu_nao_medida
+jacobi,mem,s03,p-core pinned,performance,2,miss_e,0,,pmu_nao_medida
+jacobi,mem,s04,e-core only,performance,2,miss_e,30,-0.0011123470522803522,calculado
+jacobi,mem,s05,e-core pinned,performance,2,miss_e,30,0.6760845383759733,calculado
+jacobi,mem,s01,linux-scheduler,powersave,2,miss_e,30,0.04738598442714128,calculado
+jacobi,mem,s02,p-core only,powersave,2,miss_e,0,,pmu_nao_medida
+jacobi,mem,s03,p-core pinned,powersave,2,miss_e,0,,pmu_nao_medida
+jacobi,mem,s04,e-core only,powersave,2,miss_e,30,-0.34994438264738603,calculado
+jacobi,mem,s05,e-core pinned,powersave,2,miss_e,30,0.499888765294772,calculado
+jacobi,mem,s01,linux-scheduler,performance,4,miss_e,30,0.13726362625139044,calculado
+jacobi,mem,s02,p-core only,performance,4,miss_e,0,,pmu_nao_medida
+jacobi,mem,s03,p-core pinned,performance,4,miss_e,0,,pmu_nao_medida
+jacobi,mem,s04,e-core only,performance,4,miss_e,30,0.971968854282536,calculado
+jacobi,mem,s05,e-core pinned,performance,4,miss_e,30,-0.04427141268075642,calculado
+jacobi,mem,s01,linux-scheduler,powersave,4,miss_e,30,-0.053615127919911,calculado
+jacobi,mem,s02,p-core only,powersave,4,miss_e,0,,pmu_nao_medida
+jacobi,mem,s03,p-core pinned,powersave,4,miss_e,0,,pmu_nao_medida
+jacobi,mem,s04,e-core only,powersave,4,miss_e,30,0.9893214682981093,calculado
+jacobi,mem,s05,e-core pinned,powersave,4,miss_e,30,-0.47808676307007764,calculado
+jacobi,mem,s01,linux-scheduler,performance,8,miss_e,30,-0.23959955506117914,calculado
+jacobi,mem,s02,p-core only,performance,8,miss_e,0,,pmu_nao_medida
+jacobi,mem,s03,p-core pinned,performance,8,miss_e,0,,pmu_nao_medida
+jacobi,mem,s04,e-core only,performance,8,miss_e,30,-0.6262513904338154,calculado
+jacobi,mem,s05,e-core pinned,performance,8,miss_e,30,-0.6160177975528365,calculado
+jacobi,mem,s01,linux-scheduler,powersave,8,miss_e,30,0.7441601779755282,calculado
+jacobi,mem,s02,p-core only,powersave,8,miss_e,0,,pmu_nao_medida
+jacobi,mem,s03,p-core pinned,powersave,8,miss_e,0,,pmu_nao_medida
+jacobi,mem,s04,e-core only,powersave,8,miss_e,30,-0.5790878754171301,calculado
+jacobi,mem,s05,e-core pinned,powersave,8,miss_e,30,-0.3931034482758621,calculado
+jacobi,mem,s01,linux-scheduler,performance,1,freq,30,-0.9519466073414907,calculado
+jacobi,mem,s02,p-core only,performance,1,freq,30,-0.9626251390433817,calculado
+jacobi,mem,s03,p-core pinned,performance,1,freq,30,-0.9496885466117528,calculado
+jacobi,mem,s04,e-core only,performance,1,freq,30,-0.09658728242791277,calculado
+jacobi,mem,s05,e-core pinned,performance,1,freq,30,0.24672298943585974,calculado
+jacobi,mem,s01,linux-scheduler,powersave,1,freq,30,0.08305503183017543,calculado
+jacobi,mem,s02,p-core only,powersave,1,freq,30,0.08952236985892746,calculado
+jacobi,mem,s03,p-core pinned,powersave,1,freq,30,-0.2886070387428267,calculado
+jacobi,mem,s04,e-core only,powersave,1,freq,30,-0.7846496106785317,calculado
+jacobi,mem,s05,e-core pinned,powersave,1,freq,30,0.17734757893448938,calculado
+jacobi,mem,s01,linux-scheduler,performance,2,freq,30,-0.9567248918919156,calculado
+jacobi,mem,s02,p-core only,performance,2,freq,30,-0.9553899269264852,calculado
+jacobi,mem,s03,p-core pinned,performance,2,freq,30,-0.9224435809379081,calculado
+jacobi,mem,s04,e-core only,performance,2,freq,30,-0.33583931158042335,calculado
+jacobi,mem,s05,e-core pinned,performance,2,freq,30,-0.3110855084191277,calculado
+jacobi,mem,s01,linux-scheduler,powersave,2,freq,30,-0.43275114296041295,calculado
+jacobi,mem,s02,p-core only,powersave,2,freq,30,-0.34661628388994364,calculado
+jacobi,mem,s03,p-core pinned,powersave,2,freq,30,-0.5524384288757782,calculado
+jacobi,mem,s04,e-core only,powersave,2,freq,30,-0.801868955901968,calculado
+jacobi,mem,s05,e-core pinned,powersave,2,freq,30,-0.7527815050632095,calculado
+jacobi,mem,s01,linux-scheduler,performance,4,freq,30,-0.6476084538375976,calculado
+jacobi,mem,s02,p-core only,performance,4,freq,30,-0.5830923248053393,calculado
+jacobi,mem,s03,p-core pinned,performance,4,freq,30,-0.6845383759733038,calculado
+jacobi,mem,s04,e-core only,performance,4,freq,30,-0.8127605636304363,calculado
+jacobi,mem,s05,e-core pinned,performance,4,freq,30,,metrica_constante
+jacobi,mem,s01,linux-scheduler,powersave,4,freq,30,-0.8242491657397111,calculado
+jacobi,mem,s02,p-core only,powersave,4,freq,30,-0.8843159065628478,calculado
+jacobi,mem,s03,p-core pinned,powersave,4,freq,30,-0.6061966398984627,calculado
+jacobi,mem,s04,e-core only,powersave,4,freq,30,-0.9759733036707455,calculado
+jacobi,mem,s05,e-core pinned,powersave,4,freq,30,-0.7711647616970647,calculado
+jacobi,mem,s01,linux-scheduler,performance,8,freq,30,-0.5746384872080089,calculado
+jacobi,mem,s02,p-core only,performance,8,freq,30,-0.5453331883783918,calculado
+jacobi,mem,s03,p-core pinned,performance,8,freq,30,-0.5328142380422695,calculado
+jacobi,mem,s04,e-core only,performance,8,freq,30,-0.8613176370602552,calculado
+jacobi,mem,s05,e-core pinned,performance,8,freq,30,0.15931934100801762,calculado
+jacobi,mem,s01,linux-scheduler,powersave,8,freq,30,-0.9168432038934241,calculado
+jacobi,mem,s02,p-core only,powersave,8,freq,30,-0.6788380108477539,calculado
+jacobi,mem,s03,p-core pinned,powersave,8,freq,30,-0.8899277949999311,calculado
+jacobi,mem,s04,e-core only,powersave,8,freq,30,0.3672969966629589,calculado
+jacobi,mem,s05,e-core pinned,powersave,8,freq,30,0.8774897562456382,calculado
+jacobi,mem,s01,linux-scheduler,performance,1,migr,30,0.12487491024796378,calculado
+jacobi,mem,s02,p-core only,performance,1,migr,30,0.02006021654378157,calculado
+jacobi,mem,s03,p-core pinned,performance,1,migr,30,,metrica_constante
+jacobi,mem,s04,e-core only,performance,1,migr,30,0.12082084997135645,calculado
+jacobi,mem,s05,e-core pinned,performance,1,migr,30,,metrica_constante
+jacobi,mem,s01,linux-scheduler,powersave,1,migr,30,0.18279127290620717,calculado
+jacobi,mem,s02,p-core only,powersave,1,migr,30,0.2470210117401037,calculado
+jacobi,mem,s03,p-core pinned,powersave,1,migr,30,,metrica_constante
+jacobi,mem,s04,e-core only,powersave,1,migr,30,0.21440008934224405,calculado
+jacobi,mem,s05,e-core pinned,powersave,1,migr,30,,metrica_constante
+jacobi,mem,s01,linux-scheduler,performance,2,migr,30,0.10728994426962651,calculado
+jacobi,mem,s02,p-core only,performance,2,migr,30,0.37167371963818396,calculado
+jacobi,mem,s03,p-core pinned,performance,2,migr,30,,metrica_constante
+jacobi,mem,s04,e-core only,performance,2,migr,30,0.22974983663671691,calculado
+jacobi,mem,s05,e-core pinned,performance,2,migr,30,,metrica_constante
+jacobi,mem,s01,linux-scheduler,powersave,2,migr,30,0.19908596610268622,calculado
+jacobi,mem,s02,p-core only,powersave,2,migr,30,0.34347548548852713,calculado
+jacobi,mem,s03,p-core pinned,powersave,2,migr,30,,metrica_constante
+jacobi,mem,s04,e-core only,powersave,2,migr,30,-0.09557023202835431,calculado
+jacobi,mem,s05,e-core pinned,powersave,2,migr,30,,metrica_constante
+jacobi,mem,s01,linux-scheduler,performance,4,migr,30,-0.007341490545050075,calculado
+jacobi,mem,s02,p-core only,performance,4,migr,30,-0.01713014460511675,calculado
+jacobi,mem,s03,p-core pinned,performance,4,migr,30,,metrica_constante
+jacobi,mem,s04,e-core only,performance,4,migr,30,0.653114034140221,calculado
+jacobi,mem,s05,e-core pinned,performance,4,migr,30,,metrica_constante
+jacobi,mem,s01,linux-scheduler,powersave,4,migr,30,-0.24464832055953442,calculado
+jacobi,mem,s02,p-core only,powersave,4,migr,30,-0.03276502035484334,calculado
+jacobi,mem,s03,p-core pinned,powersave,4,migr,30,,metrica_constante
+jacobi,mem,s04,e-core only,powersave,4,migr,30,0.7397110434046429,calculado
+jacobi,mem,s05,e-core pinned,powersave,4,migr,30,,metrica_constante
+jacobi,mem,s01,linux-scheduler,performance,8,migr,30,-0.0002225189196166716,calculado
+jacobi,mem,s02,p-core only,performance,8,migr,30,-0.41624026696329275,calculado
+jacobi,mem,s03,p-core pinned,performance,8,migr,30,,metrica_constante
+jacobi,mem,s04,e-core only,performance,8,migr,30,0.15456725318218786,calculado
+jacobi,mem,s05,e-core pinned,performance,8,migr,30,,metrica_constante
+jacobi,mem,s01,linux-scheduler,powersave,8,migr,30,0.7569251353991385,calculado
+jacobi,mem,s02,p-core only,powersave,8,migr,30,0.5967293395474688,calculado
+jacobi,mem,s03,p-core pinned,powersave,8,migr,30,,metrica_constante
+jacobi,mem,s04,e-core only,powersave,8,migr,30,0.1747777653935006,calculado
+jacobi,mem,s05,e-core pinned,powersave,8,migr,30,,metrica_constante
+bfs,mem,s01,linux-scheduler,performance,1,energia,30,0.13859844271412683,calculado
+bfs,mem,s02,p-core only,performance,1,energia,30,0.5323692992213571,calculado
+bfs,mem,s03,p-core pinned,performance,1,energia,30,0.5461624026696329,calculado
+bfs,mem,s04,e-core only,performance,1,energia,30,0.6476084538375974,calculado
+bfs,mem,s05,e-core pinned,performance,1,energia,30,0.7032258064516131,calculado
+bfs,mem,s01,linux-scheduler,powersave,1,energia,30,0.5194660734149055,calculado
+bfs,mem,s02,p-core only,powersave,1,energia,30,0.6947719688542824,calculado
+bfs,mem,s03,p-core pinned,powersave,1,energia,30,0.6360400444938821,calculado
+bfs,mem,s04,e-core only,powersave,1,energia,30,0.5875417130144605,calculado
+bfs,mem,s05,e-core pinned,powersave,1,energia,30,0.41312569521690756,calculado
+bfs,mem,s01,linux-scheduler,performance,2,energia,30,0.817575083426029,calculado
+bfs,mem,s02,p-core only,performance,2,energia,30,0.9016685205784205,calculado
+bfs,mem,s03,p-core pinned,performance,2,energia,30,0.8189098998887655,calculado
+bfs,mem,s04,e-core only,performance,2,energia,30,0.3988876529477197,calculado
+bfs,mem,s05,e-core pinned,performance,2,energia,30,0.6026696329254726,calculado
+bfs,mem,s01,linux-scheduler,powersave,2,energia,30,0.5697441601779757,calculado
+bfs,mem,s02,p-core only,powersave,2,energia,30,0.7321468298109011,calculado
+bfs,mem,s03,p-core pinned,powersave,2,energia,30,0.677864293659622,calculado
+bfs,mem,s04,e-core only,powersave,2,energia,30,0.8607341490545048,calculado
+bfs,mem,s05,e-core pinned,powersave,2,energia,30,0.8327030033370415,calculado
+bfs,mem,s01,linux-scheduler,performance,4,energia,30,0.8513904338153505,calculado
+bfs,mem,s02,p-core only,performance,4,energia,30,0.9813125695216908,calculado
+bfs,mem,s03,p-core pinned,performance,4,energia,30,0.9021134593993326,calculado
+bfs,mem,s04,e-core only,performance,4,energia,30,0.960845383759733,calculado
+bfs,mem,s05,e-core pinned,performance,4,energia,30,0.8918798665183536,calculado
+bfs,mem,s01,linux-scheduler,powersave,4,energia,30,0.9003337041156841,calculado
+bfs,mem,s02,p-core only,powersave,4,energia,30,0.9706340378197995,calculado
+bfs,mem,s03,p-core pinned,powersave,4,energia,30,0.916351501668521,calculado
+bfs,mem,s04,e-core only,powersave,4,energia,30,0.9563959955506116,calculado
+bfs,mem,s05,e-core pinned,powersave,4,energia,30,0.9559510567296996,calculado
+bfs,mem,s01,linux-scheduler,performance,8,energia,30,0.9528364849833142,calculado
+bfs,mem,s02,p-core only,performance,8,energia,30,0.9523915461624028,calculado
+bfs,mem,s03,p-core pinned,performance,8,energia,30,0.9862068965517243,calculado
+bfs,mem,s04,e-core only,performance,8,energia,30,0.12169076751946606,calculado
+bfs,mem,s05,e-core pinned,performance,8,energia,30,0.9808676307007786,calculado
+bfs,mem,s01,linux-scheduler,powersave,8,energia,30,0.8932146829810903,calculado
+bfs,mem,s02,p-core only,powersave,8,energia,30,0.9764182424916579,calculado
+bfs,mem,s03,p-core pinned,powersave,8,energia,30,0.9679644048943272,calculado
+bfs,mem,s04,e-core only,powersave,8,energia,30,0.8051167964404898,calculado
+bfs,mem,s05,e-core pinned,powersave,8,energia,30,0.9902113459399331,calculado
+bfs,mem,s01,linux-scheduler,performance,1,ipc_p,30,-0.499888765294772,calculado
+bfs,mem,s02,p-core only,performance,1,ipc_p,30,-0.7232480533926587,calculado
+bfs,mem,s03,p-core pinned,performance,1,ipc_p,30,-0.609788654060067,calculado
+bfs,mem,s04,e-core only,performance,1,ipc_p,0,,pmu_nao_medida
+bfs,mem,s05,e-core pinned,performance,1,ipc_p,0,,pmu_nao_medida
+bfs,mem,s01,linux-scheduler,powersave,1,ipc_p,30,-0.983092324805339,calculado
+bfs,mem,s02,p-core only,powersave,1,ipc_p,30,-0.9888765294771968,calculado
+bfs,mem,s03,p-core pinned,powersave,1,ipc_p,30,-0.999110122358176,calculado
+bfs,mem,s04,e-core only,powersave,1,ipc_p,0,,pmu_nao_medida
+bfs,mem,s05,e-core pinned,powersave,1,ipc_p,0,,pmu_nao_medida
+bfs,mem,s01,linux-scheduler,performance,2,ipc_p,30,-0.9599555061179088,calculado
+bfs,mem,s02,p-core only,performance,2,ipc_p,30,-0.9830923248053393,calculado
+bfs,mem,s03,p-core pinned,performance,2,ipc_p,30,-0.9537263626251391,calculado
+bfs,mem,s04,e-core only,performance,2,ipc_p,0,,pmu_nao_medida
+bfs,mem,s05,e-core pinned,performance,2,ipc_p,0,,pmu_nao_medida
+bfs,mem,s01,linux-scheduler,powersave,2,ipc_p,30,-0.9937708565072305,calculado
+bfs,mem,s02,p-core only,powersave,2,ipc_p,30,-0.9959955506117907,calculado
+bfs,mem,s03,p-core pinned,powersave,2,ipc_p,30,-0.9946607341490545,calculado
+bfs,mem,s04,e-core only,powersave,2,ipc_p,0,,pmu_nao_medida
+bfs,mem,s05,e-core pinned,powersave,2,ipc_p,0,,pmu_nao_medida
+bfs,mem,s01,linux-scheduler,performance,4,ipc_p,30,-0.9750834260289213,calculado
+bfs,mem,s02,p-core only,performance,4,ipc_p,30,-0.9728587319243606,calculado
+bfs,mem,s03,p-core pinned,performance,4,ipc_p,30,-0.8033370411568409,calculado
+bfs,mem,s04,e-core only,performance,4,ipc_p,0,,pmu_nao_medida
+bfs,mem,s05,e-core pinned,performance,4,ipc_p,0,,pmu_nao_medida
+bfs,mem,s01,linux-scheduler,powersave,4,ipc_p,30,-0.9919911012235821,calculado
+bfs,mem,s02,p-core only,powersave,4,ipc_p,30,-0.9982202447163516,calculado
+bfs,mem,s03,p-core pinned,powersave,4,ipc_p,30,-0.9982202447163516,calculado
+bfs,mem,s04,e-core only,powersave,4,ipc_p,0,,pmu_nao_medida
+bfs,mem,s05,e-core pinned,powersave,4,ipc_p,0,,pmu_nao_medida
+bfs,mem,s01,linux-scheduler,performance,8,ipc_p,30,-0.9813125695216907,calculado
+bfs,mem,s02,p-core only,performance,8,ipc_p,30,-0.9937708565072303,calculado
+bfs,mem,s03,p-core pinned,performance,8,ipc_p,30,-0.9786429365962184,calculado
+bfs,mem,s04,e-core only,performance,8,ipc_p,0,,pmu_nao_medida
+bfs,mem,s05,e-core pinned,performance,8,ipc_p,0,,pmu_nao_medida
+bfs,mem,s01,linux-scheduler,powersave,8,ipc_p,30,-0.988876529477197,calculado
+bfs,mem,s02,p-core only,powersave,8,ipc_p,30,-0.9884315906562848,calculado
+bfs,mem,s03,p-core pinned,powersave,8,ipc_p,30,-0.9101223581757509,calculado
+bfs,mem,s04,e-core only,powersave,8,ipc_p,0,,pmu_nao_medida
+bfs,mem,s05,e-core pinned,powersave,8,ipc_p,0,,pmu_nao_medida
+bfs,mem,s01,linux-scheduler,performance,1,ipc_e,30,-0.17374860956618465,calculado
+bfs,mem,s02,p-core only,performance,1,ipc_e,0,,pmu_nao_medida
+bfs,mem,s03,p-core pinned,performance,1,ipc_e,0,,pmu_nao_medida
+bfs,mem,s04,e-core only,performance,1,ipc_e,30,-0.9982202447163516,calculado
+bfs,mem,s05,e-core pinned,performance,1,ipc_e,30,-0.9875417130144607,calculado
+bfs,mem,s01,linux-scheduler,powersave,1,ipc_e,30,-0.21245828698553954,calculado
+bfs,mem,s02,p-core only,powersave,1,ipc_e,0,,pmu_nao_medida
+bfs,mem,s03,p-core pinned,powersave,1,ipc_e,0,,pmu_nao_medida
+bfs,mem,s04,e-core only,powersave,1,ipc_e,30,-0.9977753058954393,calculado
+bfs,mem,s05,e-core pinned,powersave,1,ipc_e,30,-0.977308120133482,calculado
+bfs,mem,s01,linux-scheduler,performance,2,ipc_e,30,-0.08565072302558396,calculado
+bfs,mem,s02,p-core only,performance,2,ipc_e,0,,pmu_nao_medida
+bfs,mem,s03,p-core pinned,performance,2,ipc_e,0,,pmu_nao_medida
+bfs,mem,s04,e-core only,performance,2,ipc_e,30,-0.9942157953281424,calculado
+bfs,mem,s05,e-core pinned,performance,2,ipc_e,30,-0.9991101223581758,calculado
+bfs,mem,s01,linux-scheduler,powersave,2,ipc_e,30,0.06918798665183537,calculado
+bfs,mem,s02,p-core only,powersave,2,ipc_e,0,,pmu_nao_medida
+bfs,mem,s03,p-core pinned,powersave,2,ipc_e,0,,pmu_nao_medida
+bfs,mem,s04,e-core only,powersave,2,ipc_e,30,-0.9986651835372635,calculado
+bfs,mem,s05,e-core pinned,powersave,2,ipc_e,30,-0.9986651835372639,calculado
+bfs,mem,s01,linux-scheduler,performance,4,ipc_e,30,-0.06651835372636268,calculado
+bfs,mem,s02,p-core only,performance,4,ipc_e,0,,pmu_nao_medida
+bfs,mem,s03,p-core pinned,performance,4,ipc_e,0,,pmu_nao_medida
+bfs,mem,s04,e-core only,performance,4,ipc_e,30,-0.9977753058954395,calculado
+bfs,mem,s05,e-core pinned,performance,4,ipc_e,30,-0.996885428253615,calculado
+bfs,mem,s01,linux-scheduler,powersave,4,ipc_e,30,-0.2173526140155729,calculado
+bfs,mem,s02,p-core only,powersave,4,ipc_e,0,,pmu_nao_medida
+bfs,mem,s03,p-core pinned,powersave,4,ipc_e,0,,pmu_nao_medida
+bfs,mem,s04,e-core only,powersave,4,ipc_e,30,-0.9986651835372636,calculado
+bfs,mem,s05,e-core pinned,powersave,4,ipc_e,30,-0.997330367074527,calculado
+bfs,mem,s01,linux-scheduler,performance,8,ipc_e,30,-0.1154616240266963,calculado
+bfs,mem,s02,p-core only,performance,8,ipc_e,0,,pmu_nao_medida
+bfs,mem,s03,p-core pinned,performance,8,ipc_e,0,,pmu_nao_medida
+bfs,mem,s04,e-core only,performance,8,ipc_e,30,-0.9951056729699669,calculado
+bfs,mem,s05,e-core pinned,performance,8,ipc_e,30,-0.9893214682981093,calculado
+bfs,mem,s01,linux-scheduler,powersave,8,ipc_e,30,-0.5733036707452728,calculado
+bfs,mem,s02,p-core only,powersave,8,ipc_e,0,,pmu_nao_medida
+bfs,mem,s03,p-core pinned,powersave,8,ipc_e,0,,pmu_nao_medida
+bfs,mem,s04,e-core only,powersave,8,ipc_e,30,-0.9973303670745275,calculado
+bfs,mem,s05,e-core pinned,powersave,8,ipc_e,30,-0.9973303670745274,calculado
+bfs,mem,s01,linux-scheduler,performance,1,miss_p,30,0.1483870967741935,calculado
+bfs,mem,s02,p-core only,performance,1,miss_p,30,0.4002224694104562,calculado
+bfs,mem,s03,p-core pinned,performance,1,miss_p,30,0.4776418242491658,calculado
+bfs,mem,s04,e-core only,performance,1,miss_p,0,,pmu_nao_medida
+bfs,mem,s05,e-core pinned,performance,1,miss_p,0,,pmu_nao_medida
+bfs,mem,s01,linux-scheduler,powersave,1,miss_p,30,0.7979977753058956,calculado
+bfs,mem,s02,p-core only,powersave,1,miss_p,30,0.9101223581757507,calculado
+bfs,mem,s03,p-core pinned,powersave,1,miss_p,30,0.6631813125695217,calculado
+bfs,mem,s04,e-core only,powersave,1,miss_p,0,,pmu_nao_medida
+bfs,mem,s05,e-core pinned,powersave,1,miss_p,0,,pmu_nao_medida
+bfs,mem,s01,linux-scheduler,performance,2,miss_p,30,0.3735261401557287,calculado
+bfs,mem,s02,p-core only,performance,2,miss_p,30,-0.07853170189099,calculado
+bfs,mem,s03,p-core pinned,performance,2,miss_p,30,0.19021134593993325,calculado
+bfs,mem,s04,e-core only,performance,2,miss_p,0,,pmu_nao_medida
+bfs,mem,s05,e-core pinned,performance,2,miss_p,0,,pmu_nao_medida
+bfs,mem,s01,linux-scheduler,powersave,2,miss_p,30,-0.2173526140155729,calculado
+bfs,mem,s02,p-core only,powersave,2,miss_p,30,0.21334816462736378,calculado
+bfs,mem,s03,p-core pinned,powersave,2,miss_p,30,0.17864293659621797,calculado
+bfs,mem,s04,e-core only,powersave,2,miss_p,0,,pmu_nao_medida
+bfs,mem,s05,e-core pinned,powersave,2,miss_p,0,,pmu_nao_medida
+bfs,mem,s01,linux-scheduler,performance,4,miss_p,30,0.3192436040044494,calculado
+bfs,mem,s02,p-core only,performance,4,miss_p,30,0.15283648498331479,calculado
+bfs,mem,s03,p-core pinned,performance,4,miss_p,30,0.5167964404894327,calculado
+bfs,mem,s04,e-core only,performance,4,miss_p,0,,pmu_nao_medida
+bfs,mem,s05,e-core pinned,performance,4,miss_p,0,,pmu_nao_medida
+bfs,mem,s01,linux-scheduler,powersave,4,miss_p,30,0.1265850945494995,calculado
+bfs,mem,s02,p-core only,powersave,4,miss_p,30,0.4540600667408233,calculado
+bfs,mem,s03,p-core pinned,powersave,4,miss_p,30,0.49143492769744174,calculado
+bfs,mem,s04,e-core only,powersave,4,miss_p,0,,pmu_nao_medida
+bfs,mem,s05,e-core pinned,powersave,4,miss_p,0,,pmu_nao_medida
+bfs,mem,s01,linux-scheduler,performance,8,miss_p,30,0.3988876529477198,calculado
+bfs,mem,s02,p-core only,performance,8,miss_p,30,0.17419354838709683,calculado
+bfs,mem,s03,p-core pinned,performance,8,miss_p,30,0.2947719688542826,calculado
+bfs,mem,s04,e-core only,performance,8,miss_p,0,,pmu_nao_medida
+bfs,mem,s05,e-core pinned,performance,8,miss_p,0,,pmu_nao_medida
+bfs,mem,s01,linux-scheduler,powersave,8,miss_p,30,0.35350389321468306,calculado
+bfs,mem,s02,p-core only,powersave,8,miss_p,30,0.32102335928809794,calculado
+bfs,mem,s03,p-core pinned,powersave,8,miss_p,30,0.2480533926585095,calculado
+bfs,mem,s04,e-core only,powersave,8,miss_p,0,,pmu_nao_medida
+bfs,mem,s05,e-core pinned,powersave,8,miss_p,0,,pmu_nao_medida
+bfs,mem,s01,linux-scheduler,performance,1,miss_e,30,-0.23381535038932158,calculado
+bfs,mem,s02,p-core only,performance,1,miss_e,0,,pmu_nao_medida
+bfs,mem,s03,p-core pinned,performance,1,miss_e,0,,pmu_nao_medida
+bfs,mem,s04,e-core only,performance,1,miss_e,30,0.10522803114571742,calculado
+bfs,mem,s05,e-core pinned,performance,1,miss_e,30,0.1305895439377086,calculado
+bfs,mem,s01,linux-scheduler,powersave,1,miss_e,30,0.03092324805339264,calculado
+bfs,mem,s02,p-core only,powersave,1,miss_e,0,,pmu_nao_medida
+bfs,mem,s03,p-core pinned,powersave,1,miss_e,0,,pmu_nao_medida
+bfs,mem,s04,e-core only,powersave,1,miss_e,30,-0.4371523915461625,calculado
+bfs,mem,s05,e-core pinned,powersave,1,miss_e,30,-0.457174638487208,calculado
+bfs,mem,s01,linux-scheduler,performance,2,miss_e,30,0.006006674082313681,calculado
+bfs,mem,s02,p-core only,performance,2,miss_e,0,,pmu_nao_medida
+bfs,mem,s03,p-core pinned,performance,2,miss_e,0,,pmu_nao_medida
+bfs,mem,s04,e-core only,performance,2,miss_e,30,-0.27652947719688536,calculado
+bfs,mem,s05,e-core pinned,performance,2,miss_e,30,-0.28542825361512786,calculado
+bfs,mem,s01,linux-scheduler,powersave,2,miss_e,30,-0.22447163515016683,calculado
+bfs,mem,s02,p-core only,powersave,2,miss_e,0,,pmu_nao_medida
+bfs,mem,s03,p-core pinned,powersave,2,miss_e,0,,pmu_nao_medida
+bfs,mem,s04,e-core only,powersave,2,miss_e,30,-0.2849833147942158,calculado
+bfs,mem,s05,e-core pinned,powersave,2,miss_e,30,-0.5862068965517243,calculado
+bfs,mem,s01,linux-scheduler,performance,4,miss_e,30,0.43314794215795327,calculado
+bfs,mem,s02,p-core only,performance,4,miss_e,0,,pmu_nao_medida
+bfs,mem,s03,p-core pinned,performance,4,miss_e,0,,pmu_nao_medida
+bfs,mem,s04,e-core only,performance,4,miss_e,30,-0.15150166852057845,calculado
+bfs,mem,s05,e-core pinned,performance,4,miss_e,30,-0.6409343715239155,calculado
+bfs,mem,s01,linux-scheduler,powersave,4,miss_e,30,0.015350389321468294,calculado
+bfs,mem,s02,p-core only,powersave,4,miss_e,0,,pmu_nao_medida
+bfs,mem,s03,p-core pinned,powersave,4,miss_e,0,,pmu_nao_medida
+bfs,mem,s04,e-core only,powersave,4,miss_e,30,0.10433815350389324,calculado
+bfs,mem,s05,e-core pinned,powersave,4,miss_e,30,-0.17018909899888765,calculado
+bfs,mem,s01,linux-scheduler,performance,8,miss_e,30,0.09276974416017798,calculado
+bfs,mem,s02,p-core only,performance,8,miss_e,0,,pmu_nao_medida
+bfs,mem,s03,p-core pinned,performance,8,miss_e,0,,pmu_nao_medida
+bfs,mem,s04,e-core only,performance,8,miss_e,30,0.0011123470522802846,calculado
+bfs,mem,s05,e-core pinned,performance,8,miss_e,30,-0.7530589543937711,calculado
+bfs,mem,s01,linux-scheduler,powersave,8,miss_e,30,0.20400444938820914,calculado
+bfs,mem,s02,p-core only,powersave,8,miss_e,0,,pmu_nao_medida
+bfs,mem,s03,p-core pinned,powersave,8,miss_e,0,,pmu_nao_medida
+bfs,mem,s04,e-core only,powersave,8,miss_e,30,-0.4878754171301447,calculado
+bfs,mem,s05,e-core pinned,powersave,8,miss_e,30,-0.903003337041157,calculado
+bfs,mem,s01,linux-scheduler,performance,1,freq,30,-0.6705974009679612,calculado
+bfs,mem,s02,p-core only,performance,1,freq,30,-0.46628092756707057,calculado
+bfs,mem,s03,p-core pinned,performance,1,freq,30,-0.494407303573954,calculado
+bfs,mem,s04,e-core only,performance,1,freq,30,-0.18613852577202564,calculado
+bfs,mem,s05,e-core pinned,performance,1,freq,30,,metrica_constante
+bfs,mem,s01,linux-scheduler,powersave,1,freq,30,-0.6684771122770763,calculado
+bfs,mem,s02,p-core only,powersave,1,freq,30,-0.6377373537355492,calculado
+bfs,mem,s03,p-core pinned,powersave,1,freq,30,-0.4165332224991994,calculado
+bfs,mem,s04,e-core only,powersave,1,freq,30,0.4491504208034894,calculado
+bfs,mem,s05,e-core pinned,powersave,1,freq,30,-0.48769473331510055,calculado
+bfs,mem,s01,linux-scheduler,performance,2,freq,30,-0.07230255839822027,calculado
+bfs,mem,s02,p-core only,performance,2,freq,30,-0.0015574591263356721,calculado
+bfs,mem,s03,p-core pinned,performance,2,freq,30,-0.08031145717463847,calculado
+bfs,mem,s04,e-core only,performance,2,freq,30,0.10805502677253294,calculado
+bfs,mem,s05,e-core pinned,performance,2,freq,30,0.029830816982178845,calculado
+bfs,mem,s01,linux-scheduler,powersave,2,freq,30,0.15665331941013877,calculado
+bfs,mem,s02,p-core only,powersave,2,freq,30,0.4593633529910238,calculado
+bfs,mem,s03,p-core pinned,powersave,2,freq,30,0.08521526362665201,calculado
+bfs,mem,s04,e-core only,powersave,2,freq,30,0.7954503153180337,calculado
+bfs,mem,s05,e-core pinned,powersave,2,freq,30,0.03140313751118993,calculado
+bfs,mem,s01,linux-scheduler,performance,4,freq,30,-0.17152391546162413,calculado
+bfs,mem,s02,p-core only,performance,4,freq,30,-0.13637374860956622,calculado
+bfs,mem,s03,p-core pinned,performance,4,freq,30,-0.14438264738598444,calculado
+bfs,mem,s04,e-core only,performance,4,freq,30,-0.4354361160769098,calculado
+bfs,mem,s05,e-core pinned,performance,4,freq,30,-0.3170474834352915,calculado
+bfs,mem,s01,linux-scheduler,powersave,4,freq,30,0.7841566727291607,calculado
+bfs,mem,s02,p-core only,powersave,4,freq,30,0.8806960331900364,calculado
+bfs,mem,s03,p-core pinned,powersave,4,freq,30,0.5128035879487777,calculado
+bfs,mem,s04,e-core only,powersave,4,freq,30,0.8299732380302263,calculado
+bfs,mem,s05,e-core pinned,powersave,4,freq,30,0.1179875597056327,calculado
+bfs,mem,s01,linux-scheduler,performance,8,freq,30,0.1288097886540601,calculado
+bfs,mem,s02,p-core only,performance,8,freq,30,-0.1741935483870968,calculado
+bfs,mem,s03,p-core pinned,performance,8,freq,30,-0.11258204541797882,calculado
+bfs,mem,s04,e-core only,performance,8,freq,30,0.4867314119764737,calculado
+bfs,mem,s05,e-core pinned,performance,8,freq,30,0.3073841264214096,calculado
+bfs,mem,s01,linux-scheduler,powersave,8,freq,30,0.05631609107928528,calculado
+bfs,mem,s02,p-core only,powersave,8,freq,30,0.6334785909728179,calculado
+bfs,mem,s03,p-core pinned,powersave,8,freq,30,0.21752205201648273,calculado
+bfs,mem,s04,e-core only,powersave,8,freq,30,0.821697211531128,calculado
+bfs,mem,s05,e-core pinned,powersave,8,freq,30,0.5193767140148581,calculado
+bfs,mem,s01,linux-scheduler,performance,1,migr,30,0.018724959663562673,calculado
+bfs,mem,s02,p-core only,performance,1,migr,30,-0.07025508683519613,calculado
+bfs,mem,s03,p-core pinned,performance,1,migr,30,,metrica_constante
+bfs,mem,s04,e-core only,performance,1,migr,30,-0.09273086370206168,calculado
+bfs,mem,s05,e-core pinned,performance,1,migr,30,,metrica_constante
+bfs,mem,s01,linux-scheduler,powersave,1,migr,30,0.07802938022329275,calculado
+bfs,mem,s02,p-core only,powersave,1,migr,30,0.12652071240133708,calculado
+bfs,mem,s03,p-core pinned,powersave,1,migr,30,,metrica_constante
+bfs,mem,s04,e-core only,powersave,1,migr,30,-0.30425531785506965,calculado
+bfs,mem,s05,e-core pinned,powersave,1,migr,30,,metrica_constante
+bfs,mem,s01,linux-scheduler,performance,2,migr,30,0.4856507230255839,calculado
+bfs,mem,s02,p-core only,performance,2,migr,30,0.6183112731552636,calculado
+bfs,mem,s03,p-core pinned,performance,2,migr,30,,metrica_constante
+bfs,mem,s04,e-core only,performance,2,migr,30,0.1713586386784533,calculado
+bfs,mem,s05,e-core pinned,performance,2,migr,30,,metrica_constante
+bfs,mem,s01,linux-scheduler,powersave,2,migr,30,0.15910102752592212,calculado
+bfs,mem,s02,p-core only,powersave,2,migr,30,-0.01935699199874341,calculado
+bfs,mem,s03,p-core pinned,powersave,2,migr,30,,metrica_constante
+bfs,mem,s04,e-core only,powersave,2,migr,30,0.46121320441217034,calculado
+bfs,mem,s05,e-core pinned,powersave,2,migr,30,,metrica_constante
+bfs,mem,s01,linux-scheduler,performance,4,migr,30,0.14082313681868744,calculado
+bfs,mem,s02,p-core only,performance,4,migr,30,0.32814238042269195,calculado
+bfs,mem,s03,p-core pinned,performance,4,migr,30,,metrica_constante
+bfs,mem,s04,e-core only,performance,4,migr,30,0.6574702454745605,calculado
+bfs,mem,s05,e-core pinned,performance,4,migr,30,,metrica_constante
+bfs,mem,s01,linux-scheduler,powersave,4,migr,30,0.46795728795386626,calculado
+bfs,mem,s02,p-core only,powersave,4,migr,30,0.3353360118623283,calculado
+bfs,mem,s03,p-core pinned,powersave,4,migr,30,,metrica_constante
+bfs,mem,s04,e-core only,powersave,4,migr,30,0.649755245280689,calculado
+bfs,mem,s05,e-core pinned,powersave,4,migr,30,,metrica_constante
+bfs,mem,s01,linux-scheduler,performance,8,migr,30,0.3632925472747498,calculado
+bfs,mem,s02,p-core only,performance,8,migr,30,0.5617352614015575,calculado
+bfs,mem,s03,p-core pinned,performance,8,migr,30,,metrica_constante
+bfs,mem,s04,e-core only,performance,8,migr,30,0.210678531701891,calculado
+bfs,mem,s05,e-core pinned,performance,8,migr,30,,metrica_constante
+bfs,mem,s01,linux-scheduler,powersave,8,migr,30,0.33685615961031623,calculado
+bfs,mem,s02,p-core only,powersave,8,migr,30,0.288987764182425,calculado
+bfs,mem,s03,p-core pinned,powersave,8,migr,30,,metrica_constante
+bfs,mem,s04,e-core only,powersave,8,migr,30,0.5194660734149055,calculado
+bfs,mem,s05,e-core pinned,powersave,8,migr,30,,metrica_constante
+merge,io,s01,linux-scheduler,performance,1,energia,30,0.04338153503893214,calculado
+merge,io,s02,p-core only,performance,1,energia,30,-0.19999999999999998,calculado
+merge,io,s03,p-core pinned,performance,1,energia,30,0.0789766407119021,calculado
+merge,io,s04,e-core only,performance,1,energia,30,-0.1345939933259177,calculado
+merge,io,s05,e-core pinned,performance,1,energia,30,0.2347052280311456,calculado
+merge,io,s01,linux-scheduler,powersave,1,energia,30,0.09810901001112352,calculado
+merge,io,s02,p-core only,powersave,1,energia,30,0.0353726362625139,calculado
+merge,io,s03,p-core pinned,powersave,1,energia,30,-0.02380422691879863,calculado
+merge,io,s04,e-core only,powersave,1,energia,30,0.2031145717463849,calculado
+merge,io,s05,e-core pinned,powersave,1,energia,30,0.03314794215795327,calculado
+merge,io,s01,linux-scheduler,performance,2,energia,30,0.2502780867630701,calculado
+merge,io,s02,p-core only,performance,2,energia,30,0.574638487208009,calculado
+merge,io,s03,p-core pinned,performance,2,energia,30,0.45139043381535054,calculado
+merge,io,s04,e-core only,performance,2,energia,30,0.6302558398220246,calculado
+merge,io,s05,e-core pinned,performance,2,energia,30,0.5452725250278087,calculado
+merge,io,s01,linux-scheduler,powersave,2,energia,30,0.7161290322580645,calculado
+merge,io,s02,p-core only,powersave,2,energia,30,0.8464961067853171,calculado
+merge,io,s03,p-core pinned,powersave,2,energia,30,0.7583982202447165,calculado
+merge,io,s04,e-core only,powersave,2,energia,30,0.16440489432703007,calculado
+merge,io,s05,e-core pinned,powersave,2,energia,30,0.5372636262513907,calculado
+merge,io,s01,linux-scheduler,performance,4,energia,30,0.7236929922135706,calculado
+merge,io,s02,p-core only,performance,4,energia,30,0.5434927697441603,calculado
+merge,io,s03,p-core pinned,performance,4,energia,30,0.2969966629588431,calculado
+merge,io,s04,e-core only,performance,4,energia,30,0.5110122358175753,calculado
+merge,io,s05,e-core pinned,performance,4,energia,30,0.23781979977753065,calculado
+merge,io,s01,linux-scheduler,powersave,4,energia,30,0.10611790878754175,calculado
+merge,io,s02,p-core only,powersave,4,energia,30,-0.09010011123470527,calculado
+merge,io,s03,p-core pinned,powersave,4,energia,30,0.19822024471635152,calculado
+merge,io,s04,e-core only,powersave,4,energia,30,0.1305895439377086,calculado
+merge,io,s05,e-core pinned,powersave,4,energia,30,-0.08164627363737487,calculado
+merge,io,s01,linux-scheduler,performance,8,energia,30,0.6498331479421582,calculado
+merge,io,s02,p-core only,performance,8,energia,30,0.28320355951056725,calculado
+merge,io,s03,p-core pinned,performance,8,energia,30,0.41090100111234706,calculado
+merge,io,s04,e-core only,performance,8,energia,30,0.19644048943270292,calculado
+merge,io,s05,e-core pinned,performance,8,energia,30,0.21468298109010003,calculado
+merge,io,s01,linux-scheduler,powersave,8,energia,30,0.5194660734149055,calculado
+merge,io,s02,p-core only,powersave,8,energia,30,-0.10522803114571747,calculado
+merge,io,s03,p-core pinned,powersave,8,energia,30,0.2876529477196885,calculado
+merge,io,s04,e-core only,powersave,8,energia,30,0.6498331479421579,calculado
+merge,io,s05,e-core pinned,powersave,8,energia,30,0.8131256952169079,calculado
+merge,io,s01,linux-scheduler,performance,1,ipc_p,30,0.20578420467185762,calculado
+merge,io,s02,p-core only,performance,1,ipc_p,30,0.11991101223581759,calculado
+merge,io,s03,p-core pinned,performance,1,ipc_p,30,0.21868743047830927,calculado
+merge,io,s04,e-core only,performance,1,ipc_p,0,,pmu_nao_medida
+merge,io,s05,e-core pinned,performance,1,ipc_p,0,,pmu_nao_medida
+merge,io,s01,linux-scheduler,powersave,1,ipc_p,30,-0.04204671857619579,calculado
+merge,io,s02,p-core only,powersave,1,ipc_p,30,0.03848720800889871,calculado
+merge,io,s03,p-core pinned,powersave,1,ipc_p,30,-0.2449388209121246,calculado
+merge,io,s04,e-core only,powersave,1,ipc_p,0,,pmu_nao_medida
+merge,io,s05,e-core pinned,powersave,1,ipc_p,0,,pmu_nao_medida
+merge,io,s01,linux-scheduler,performance,2,ipc_p,30,-0.3517241379310344,calculado
+merge,io,s02,p-core only,performance,2,ipc_p,30,-0.14304783092324802,calculado
+merge,io,s03,p-core pinned,performance,2,ipc_p,30,-0.44249165739710805,calculado
+merge,io,s04,e-core only,performance,2,ipc_p,0,,pmu_nao_medida
+merge,io,s05,e-core pinned,performance,2,ipc_p,0,,pmu_nao_medida
+merge,io,s01,linux-scheduler,powersave,2,ipc_p,30,-0.1630700778642937,calculado
+merge,io,s02,p-core only,powersave,2,ipc_p,30,0.16929922135706343,calculado
+merge,io,s03,p-core pinned,powersave,2,ipc_p,30,-0.004226918798665151,calculado
+merge,io,s04,e-core only,powersave,2,ipc_p,0,,pmu_nao_medida
+merge,io,s05,e-core pinned,powersave,2,ipc_p,0,,pmu_nao_medida
+merge,io,s01,linux-scheduler,performance,4,ipc_p,30,0.10433815350389324,calculado
+merge,io,s02,p-core only,performance,4,ipc_p,30,-0.13103448275862067,calculado
+merge,io,s03,p-core pinned,performance,4,ipc_p,30,-0.10745272525027809,calculado
+merge,io,s04,e-core only,performance,4,ipc_p,0,,pmu_nao_medida
+merge,io,s05,e-core pinned,performance,4,ipc_p,0,,pmu_nao_medida
+merge,io,s01,linux-scheduler,powersave,4,ipc_p,30,-0.288987764182425,calculado
+merge,io,s02,p-core only,powersave,4,ipc_p,30,0.28498331479421585,calculado
+merge,io,s03,p-core pinned,powersave,4,ipc_p,30,-0.08965517241379312,calculado
+merge,io,s04,e-core only,powersave,4,ipc_p,0,,pmu_nao_medida
+merge,io,s05,e-core pinned,powersave,4,ipc_p,0,,pmu_nao_medida
+merge,io,s01,linux-scheduler,performance,8,ipc_p,30,0.584872080088988,calculado
+merge,io,s02,p-core only,performance,8,ipc_p,30,0.3988876529477196,calculado
+merge,io,s03,p-core pinned,performance,8,ipc_p,30,0.04694104560622915,calculado
+merge,io,s04,e-core only,performance,8,ipc_p,0,,pmu_nao_medida
+merge,io,s05,e-core pinned,performance,8,ipc_p,0,,pmu_nao_medida
+merge,io,s01,linux-scheduler,powersave,8,ipc_p,30,0.14260289210233593,calculado
+merge,io,s02,p-core only,powersave,8,ipc_p,30,0.18709677419354848,calculado
+merge,io,s03,p-core pinned,powersave,8,ipc_p,30,0.26362625139043394,calculado
+merge,io,s04,e-core only,powersave,8,ipc_p,0,,pmu_nao_medida
+merge,io,s05,e-core pinned,powersave,8,ipc_p,0,,pmu_nao_medida
+merge,io,s01,linux-scheduler,performance,1,ipc_e,30,0.07452725250278085,calculado
+merge,io,s02,p-core only,performance,1,ipc_e,0,,pmu_nao_medida
+merge,io,s03,p-core pinned,performance,1,ipc_e,0,,pmu_nao_medida
+merge,io,s04,e-core only,performance,1,ipc_e,30,-0.33214682981090105,calculado
+merge,io,s05,e-core pinned,performance,1,ipc_e,30,-0.3668520578420467,calculado
+merge,io,s01,linux-scheduler,powersave,1,ipc_e,30,-0.04961067853170192,calculado
+merge,io,s02,p-core only,powersave,1,ipc_e,0,,pmu_nao_medida
+merge,io,s03,p-core pinned,powersave,1,ipc_e,0,,pmu_nao_medida
+merge,io,s04,e-core only,powersave,1,ipc_e,30,-0.11813125695216906,calculado
+merge,io,s05,e-core pinned,powersave,1,ipc_e,30,0.08342602892102337,calculado
+merge,io,s01,linux-scheduler,performance,2,ipc_e,30,0.2093437152391546,calculado
+merge,io,s02,p-core only,performance,2,ipc_e,0,,pmu_nao_medida
+merge,io,s03,p-core pinned,performance,2,ipc_e,0,,pmu_nao_medida
+merge,io,s04,e-core only,performance,2,ipc_e,30,0.23559510567297004,calculado
+merge,io,s05,e-core pinned,performance,2,ipc_e,30,0.4131256952169077,calculado
+merge,io,s01,linux-scheduler,powersave,2,ipc_e,30,0.6302558398220245,calculado
+merge,io,s02,p-core only,powersave,2,ipc_e,0,,pmu_nao_medida
+merge,io,s03,p-core pinned,powersave,2,ipc_e,0,,pmu_nao_medida
+merge,io,s04,e-core only,powersave,2,ipc_e,30,0.24048943270300335,calculado
+merge,io,s05,e-core pinned,powersave,2,ipc_e,30,0.14082313681868744,calculado
+merge,io,s01,linux-scheduler,performance,4,ipc_e,30,0.5563959955506119,calculado
+merge,io,s02,p-core only,performance,4,ipc_e,0,,pmu_nao_medida
+merge,io,s03,p-core pinned,performance,4,ipc_e,0,,pmu_nao_medida
+merge,io,s04,e-core only,performance,4,ipc_e,30,0.07319243604004448,calculado
+merge,io,s05,e-core pinned,performance,4,ipc_e,30,-0.8291434927697441,calculado
+merge,io,s01,linux-scheduler,powersave,4,ipc_e,30,0.6186874304783093,calculado
+merge,io,s02,p-core only,powersave,4,ipc_e,0,,pmu_nao_medida
+merge,io,s03,p-core pinned,powersave,4,ipc_e,0,,pmu_nao_medida
+merge,io,s04,e-core only,powersave,4,ipc_e,30,0.22936596218020022,calculado
+merge,io,s05,e-core pinned,powersave,4,ipc_e,30,-0.20667408231368187,calculado
+merge,io,s01,linux-scheduler,performance,8,ipc_e,30,-0.1626251390433816,calculado
+merge,io,s02,p-core only,performance,8,ipc_e,0,,pmu_nao_medida
+merge,io,s03,p-core pinned,performance,8,ipc_e,0,,pmu_nao_medida
+merge,io,s04,e-core only,performance,8,ipc_e,30,0.27919911012235815,calculado
+merge,io,s05,e-core pinned,performance,8,ipc_e,30,-0.03670745272525027,calculado
+merge,io,s01,linux-scheduler,powersave,8,ipc_e,30,0.2929922135706341,calculado
+merge,io,s02,p-core only,powersave,8,ipc_e,0,,pmu_nao_medida
+merge,io,s03,p-core pinned,powersave,8,ipc_e,0,,pmu_nao_medida
+merge,io,s04,e-core only,powersave,8,ipc_e,30,-0.04115684093437157,calculado
+merge,io,s05,e-core pinned,powersave,8,ipc_e,30,0.11991101223581757,calculado
+merge,io,s01,linux-scheduler,performance,1,miss_p,30,-0.08209121245828699,calculado
+merge,io,s02,p-core only,performance,1,miss_p,30,-0.34327030033370415,calculado
+merge,io,s03,p-core pinned,performance,1,miss_p,30,-0.1835372636262514,calculado
+merge,io,s04,e-core only,performance,1,miss_p,0,,pmu_nao_medida
+merge,io,s05,e-core pinned,performance,1,miss_p,0,,pmu_nao_medida
+merge,io,s01,linux-scheduler,powersave,1,miss_p,30,0.2253615127919911,calculado
+merge,io,s02,p-core only,powersave,1,miss_p,30,-0.0473859844271413,calculado
+merge,io,s03,p-core pinned,powersave,1,miss_p,30,-0.08387096774193552,calculado
+merge,io,s04,e-core only,powersave,1,miss_p,0,,pmu_nao_medida
+merge,io,s05,e-core pinned,powersave,1,miss_p,0,,pmu_nao_medida
+merge,io,s01,linux-scheduler,performance,2,miss_p,30,0.39532814238042285,calculado
+merge,io,s02,p-core only,performance,2,miss_p,30,0.1381535038932147,calculado
+merge,io,s03,p-core pinned,performance,2,miss_p,30,0.2614015572858733,calculado
+merge,io,s04,e-core only,performance,2,miss_p,0,,pmu_nao_medida
+merge,io,s05,e-core pinned,performance,2,miss_p,0,,pmu_nao_medida
+merge,io,s01,linux-scheduler,powersave,2,miss_p,30,0.06918798665183537,calculado
+merge,io,s02,p-core only,powersave,2,miss_p,30,0.14349276974416023,calculado
+merge,io,s03,p-core pinned,powersave,2,miss_p,30,-0.2160177975528366,calculado
+merge,io,s04,e-core only,powersave,2,miss_p,0,,pmu_nao_medida
+merge,io,s05,e-core pinned,powersave,2,miss_p,0,,pmu_nao_medida
+merge,io,s01,linux-scheduler,performance,4,miss_p,30,-0.45628476084538394,calculado
+merge,io,s02,p-core only,performance,4,miss_p,30,-0.02825361512791991,calculado
+merge,io,s03,p-core pinned,performance,4,miss_p,30,-0.5190211345939933,calculado
+merge,io,s04,e-core only,performance,4,miss_p,0,,pmu_nao_medida
+merge,io,s05,e-core pinned,performance,4,miss_p,0,,pmu_nao_medida
+merge,io,s01,linux-scheduler,powersave,4,miss_p,30,-0.32013348164627364,calculado
+merge,io,s02,p-core only,powersave,4,miss_p,30,0.01890989988876532,calculado
+merge,io,s03,p-core pinned,powersave,4,miss_p,30,0.5555061179087873,calculado
+merge,io,s04,e-core only,powersave,4,miss_p,0,,pmu_nao_medida
+merge,io,s05,e-core pinned,powersave,4,miss_p,0,,pmu_nao_medida
+merge,io,s01,linux-scheduler,performance,8,miss_p,30,-0.4375973303670747,calculado
+merge,io,s02,p-core only,performance,8,miss_p,30,-0.41890989988876537,calculado
+merge,io,s03,p-core pinned,performance,8,miss_p,30,-0.31167964404894327,calculado
+merge,io,s04,e-core only,performance,8,miss_p,0,,pmu_nao_medida
+merge,io,s05,e-core pinned,performance,8,miss_p,0,,pmu_nao_medida
+merge,io,s01,linux-scheduler,powersave,8,miss_p,30,-0.23248053392658516,calculado
+merge,io,s02,p-core only,powersave,8,miss_p,30,-0.27208008898776415,calculado
+merge,io,s03,p-core pinned,powersave,8,miss_p,30,-0.5296996662958842,calculado
+merge,io,s04,e-core only,powersave,8,miss_p,0,,pmu_nao_medida
+merge,io,s05,e-core pinned,powersave,8,miss_p,0,,pmu_nao_medida
+merge,io,s01,linux-scheduler,performance,1,miss_e,30,0.010901001112347103,calculado
+merge,io,s02,p-core only,performance,1,miss_e,0,,pmu_nao_medida
+merge,io,s03,p-core pinned,performance,1,miss_e,0,,pmu_nao_medida
+merge,io,s04,e-core only,performance,1,miss_e,30,0.13681868743047837,calculado
+merge,io,s05,e-core pinned,performance,1,miss_e,30,0.0389321468298109,calculado
+merge,io,s01,linux-scheduler,powersave,1,miss_e,30,0.04026696329254728,calculado
+merge,io,s02,p-core only,powersave,1,miss_e,0,,pmu_nao_medida
+merge,io,s03,p-core pinned,powersave,1,miss_e,0,,pmu_nao_medida
+merge,io,s04,e-core only,powersave,1,miss_e,30,-0.1185761957730812,calculado
+merge,io,s05,e-core pinned,powersave,1,miss_e,30,-0.07052280311457171,calculado
+merge,io,s01,linux-scheduler,performance,2,miss_e,30,-0.2969966629588432,calculado
+merge,io,s02,p-core only,performance,2,miss_e,0,,pmu_nao_medida
+merge,io,s03,p-core pinned,performance,2,miss_e,0,,pmu_nao_medida
+merge,io,s04,e-core only,performance,2,miss_e,30,-0.31256952169076757,calculado
+merge,io,s05,e-core pinned,performance,2,miss_e,30,-0.29521690767519465,calculado
+merge,io,s01,linux-scheduler,powersave,2,miss_e,30,-0.660511679644049,calculado
+merge,io,s02,p-core only,powersave,2,miss_e,0,,pmu_nao_medida
+merge,io,s03,p-core pinned,powersave,2,miss_e,0,,pmu_nao_medida
+merge,io,s04,e-core only,powersave,2,miss_e,30,-0.19110122358175763,calculado
+merge,io,s05,e-core pinned,powersave,2,miss_e,30,0.27786429365962173,calculado
+merge,io,s01,linux-scheduler,performance,4,miss_e,30,-0.5301446051167965,calculado
+merge,io,s02,p-core only,performance,4,miss_e,0,,pmu_nao_medida
+merge,io,s03,p-core pinned,performance,4,miss_e,0,,pmu_nao_medida
+merge,io,s04,e-core only,performance,4,miss_e,30,0.4562847608453839,calculado
+merge,io,s05,e-core pinned,performance,4,miss_e,30,0.6427141268075638,calculado
+merge,io,s01,linux-scheduler,powersave,4,miss_e,30,-0.5719688542825363,calculado
+merge,io,s02,p-core only,powersave,4,miss_e,0,,pmu_nao_medida
+merge,io,s03,p-core pinned,powersave,4,miss_e,0,,pmu_nao_medida
+merge,io,s04,e-core only,powersave,4,miss_e,30,0.43581757508342617,calculado
+merge,io,s05,e-core pinned,powersave,4,miss_e,30,0.09143492769744162,calculado
+merge,io,s01,linux-scheduler,performance,8,miss_e,30,0.02914349276974421,calculado
+merge,io,s02,p-core only,performance,8,miss_e,0,,pmu_nao_medida
+merge,io,s03,p-core pinned,performance,8,miss_e,0,,pmu_nao_medida
+merge,io,s04,e-core only,performance,8,miss_e,30,-0.18665183537263627,calculado
+merge,io,s05,e-core pinned,performance,8,miss_e,30,-0.0638487208008899,calculado
+merge,io,s01,linux-scheduler,powersave,8,miss_e,30,-0.253392658509455,calculado
+merge,io,s02,p-core only,powersave,8,miss_e,0,,pmu_nao_medida
+merge,io,s03,p-core pinned,powersave,8,miss_e,0,,pmu_nao_medida
+merge,io,s04,e-core only,powersave,8,miss_e,30,0.13325917686318128,calculado
+merge,io,s05,e-core pinned,powersave,8,miss_e,30,-0.018909899888765305,calculado
+merge,io,s01,linux-scheduler,performance,1,freq,30,-0.07342307309868189,calculado
+merge,io,s02,p-core only,performance,1,freq,30,-0.5061179087875418,calculado
+merge,io,s03,p-core pinned,performance,1,freq,30,-0.7011571157121411,calculado
+merge,io,s04,e-core only,performance,1,freq,30,0.0011517089057680825,calculado
+merge,io,s05,e-core pinned,performance,1,freq,30,-0.17196885428253617,calculado
+merge,io,s01,linux-scheduler,powersave,1,freq,30,0.10080315791265307,calculado
+merge,io,s02,p-core only,powersave,1,freq,30,-0.03964809746594993,calculado
+merge,io,s03,p-core pinned,powersave,1,freq,30,-0.5284236321496043,calculado
+merge,io,s04,e-core only,powersave,1,freq,30,-0.21984869258127432,calculado
+merge,io,s05,e-core pinned,powersave,1,freq,30,-0.4874304783092326,calculado
+merge,io,s01,linux-scheduler,performance,2,freq,30,-0.2712203821433126,calculado
+merge,io,s02,p-core only,performance,2,freq,30,0.0042273890571968235,calculado
+merge,io,s03,p-core pinned,performance,2,freq,30,-0.599555061179088,calculado
+merge,io,s04,e-core only,performance,2,freq,30,0.20939130849466722,calculado
+merge,io,s05,e-core pinned,performance,2,freq,30,-0.6751946607341491,calculado
+merge,io,s01,linux-scheduler,powersave,2,freq,30,-0.1508974066682238,calculado
+merge,io,s02,p-core only,powersave,2,freq,30,-0.0004452856745475433,calculado
+merge,io,s03,p-core pinned,powersave,2,freq,30,-0.8242491657397111,calculado
+merge,io,s04,e-core only,powersave,2,freq,30,-0.3582155990572055,calculado
+merge,io,s05,e-core pinned,powersave,2,freq,30,-0.9190211345939933,calculado
+merge,io,s01,linux-scheduler,performance,4,freq,30,0.12682167171590503,calculado
+merge,io,s02,p-core only,performance,4,freq,30,0.4318131256952171,calculado
+merge,io,s03,p-core pinned,performance,4,freq,30,-0.5826473859844272,calculado
+merge,io,s04,e-core only,performance,4,freq,30,-0.14923729132980887,calculado
+merge,io,s05,e-core pinned,performance,4,freq,30,-0.3490545050055617,calculado
+merge,io,s01,linux-scheduler,powersave,4,freq,30,0.10871027754663722,calculado
+merge,io,s02,p-core only,powersave,4,freq,30,0.07948349290673934,calculado
+merge,io,s03,p-core pinned,powersave,4,freq,30,-0.6476084538375974,calculado
+merge,io,s04,e-core only,powersave,4,freq,30,-0.289432703003337,calculado
+merge,io,s05,e-core pinned,powersave,4,freq,30,-0.8202447163515016,calculado
+merge,io,s01,linux-scheduler,performance,8,freq,30,0.5310344827586206,calculado
+merge,io,s02,p-core only,performance,8,freq,30,0.2324805339265851,calculado
+merge,io,s03,p-core pinned,performance,8,freq,30,-0.19779730904463086,calculado
+merge,io,s04,e-core only,performance,8,freq,30,0.1628432632927169,calculado
+merge,io,s05,e-core pinned,performance,8,freq,30,-0.27430478309232487,calculado
+merge,io,s01,linux-scheduler,powersave,8,freq,30,-0.30303704715274166,calculado
+merge,io,s02,p-core only,powersave,8,freq,30,0.05629728666301859,calculado
+merge,io,s03,p-core pinned,powersave,8,freq,30,-0.43670745272525,calculado
+merge,io,s04,e-core only,powersave,8,freq,30,-0.21784602230472416,calculado
+merge,io,s05,e-core pinned,powersave,8,freq,30,-0.6924018287366606,calculado
+merge,io,s01,linux-scheduler,performance,1,migr,30,-0.13715473919531337,calculado
+merge,io,s02,p-core only,performance,1,migr,30,0.1644914316341701,calculado
+merge,io,s03,p-core pinned,performance,1,migr,30,,metrica_constante
+merge,io,s04,e-core only,performance,1,migr,30,-0.09153436654288255,calculado
+merge,io,s05,e-core pinned,performance,1,migr,30,,metrica_constante
+merge,io,s01,linux-scheduler,powersave,1,migr,30,-0.1000000620037184,calculado
+merge,io,s02,p-core only,powersave,1,migr,30,0.10017811673119756,calculado
+merge,io,s03,p-core pinned,powersave,1,migr,30,,metrica_constante
+merge,io,s04,e-core only,powersave,1,migr,30,-0.039705696565107564,calculado
+merge,io,s05,e-core pinned,powersave,1,migr,30,,metrica_constante
+merge,io,s01,linux-scheduler,performance,2,migr,30,-0.2223219384236068,calculado
+merge,io,s02,p-core only,performance,2,migr,30,0.17737691747609463,calculado
+merge,io,s03,p-core pinned,performance,2,migr,30,,metrica_constante
+merge,io,s04,e-core only,performance,2,migr,30,0.3331129207402767,calculado
+merge,io,s05,e-core pinned,performance,2,migr,30,,metrica_constante
+merge,io,s01,linux-scheduler,powersave,2,migr,30,0.7368309349290021,calculado
+merge,io,s02,p-core only,powersave,2,migr,30,0.7709262627558606,calculado
+merge,io,s03,p-core pinned,powersave,2,migr,30,,metrica_constante
+merge,io,s04,e-core only,powersave,2,migr,30,0.3535482056863257,calculado
+merge,io,s05,e-core pinned,powersave,2,migr,30,-0.07508960548047902,calculado
+merge,io,s01,linux-scheduler,performance,4,migr,30,0.5510339328340311,calculado
+merge,io,s02,p-core only,performance,4,migr,30,0.1861350157032719,calculado
+merge,io,s03,p-core pinned,performance,4,migr,30,,metrica_constante
+merge,io,s04,e-core only,performance,4,migr,30,0.30014841774723905,calculado
+merge,io,s05,e-core pinned,performance,4,migr,30,-0.01072708649721129,calculado
+merge,io,s01,linux-scheduler,powersave,4,migr,30,0.3007353989507383,calculado
+merge,io,s02,p-core only,powersave,4,migr,30,0.13940548142211093,calculado
+merge,io,s03,p-core pinned,powersave,4,migr,30,,metrica_constante
+merge,io,s04,e-core only,powersave,4,migr,30,-0.020107419762994565,calculado
+merge,io,s05,e-core pinned,powersave,4,migr,30,0.032181259491633876,calculado
+merge,io,s01,linux-scheduler,performance,8,migr,30,0.05841709057980508,calculado
+merge,io,s02,p-core only,performance,8,migr,30,-0.030107137872141976,calculado
+merge,io,s03,p-core pinned,performance,8,migr,30,,metrica_constante
+merge,io,s04,e-core only,performance,8,migr,30,-0.14030833224411599,calculado
+merge,io,s05,e-core pinned,performance,8,migr,30,-0.182360470452592,calculado
+merge,io,s01,linux-scheduler,powersave,8,migr,30,-0.12740849298046833,calculado
+merge,io,s02,p-core only,powersave,8,migr,30,-0.09801746336172211,calculado
+merge,io,s03,p-core pinned,powersave,8,migr,30,,metrica_constante
+merge,io,s04,e-core only,powersave,8,migr,30,0.074016440668952,calculado
+merge,io,s05,e-core pinned,powersave,8,migr,30,,metrica_constante
+grep,io,s01,linux-scheduler,performance,1,energia,30,0.4028921023359288,calculado
+grep,io,s02,p-core only,performance,1,energia,30,0.5523915461624028,calculado
+grep,io,s03,p-core pinned,performance,1,energia,30,0.5319243604004451,calculado
+grep,io,s04,e-core only,performance,1,energia,30,0.625361512791991,calculado
+grep,io,s05,e-core pinned,performance,1,energia,30,-0.30456062291434927,calculado
+grep,io,s01,linux-scheduler,powersave,1,energia,30,-0.12436040044493882,calculado
+grep,io,s02,p-core only,powersave,1,energia,30,0.004226918798665205,calculado
+grep,io,s03,p-core pinned,powersave,1,energia,30,0.047830923248053374,calculado
+grep,io,s04,e-core only,powersave,1,energia,30,0.0469410456062292,calculado
+grep,io,s05,e-core pinned,powersave,1,energia,30,-0.41579532814238057,calculado
+grep,io,s01,linux-scheduler,performance,2,energia,30,0.15150166852057842,calculado
+grep,io,s02,p-core only,performance,2,energia,30,0.08921023359288094,calculado
+grep,io,s03,p-core pinned,performance,2,energia,30,0.2654060066740823,calculado
+grep,io,s04,e-core only,performance,2,energia,30,0.6293659621802004,calculado
+grep,io,s05,e-core pinned,performance,2,energia,30,0.24849833147942163,calculado
+grep,io,s01,linux-scheduler,powersave,2,energia,30,0.5421579532814238,calculado
+grep,io,s02,p-core only,powersave,2,energia,30,0.11101223581757504,calculado
+grep,io,s03,p-core pinned,powersave,2,energia,30,-0.2218020022246941,calculado
+grep,io,s04,e-core only,powersave,2,energia,30,0.795773081201335,calculado
+grep,io,s05,e-core pinned,powersave,2,energia,30,0.11768631813125695,calculado
+grep,io,s01,linux-scheduler,performance,4,energia,30,0.17597330367074523,calculado
+grep,io,s02,p-core only,performance,4,energia,30,-0.1590656284760845,calculado
+grep,io,s03,p-core pinned,performance,4,energia,30,0.14126807563959956,calculado
+grep,io,s04,e-core only,performance,4,energia,30,0.8718576195773085,calculado
+grep,io,s05,e-core pinned,performance,4,energia,30,0.05050055617352615,calculado
+grep,io,s01,linux-scheduler,powersave,4,energia,30,-0.28053392658509474,calculado
+grep,io,s02,p-core only,powersave,4,energia,30,0.20934371523915468,calculado
+grep,io,s03,p-core pinned,powersave,4,energia,30,0.08743047830923246,calculado
+grep,io,s04,e-core only,powersave,4,energia,30,0.6035595105672968,calculado
+grep,io,s05,e-core pinned,powersave,4,energia,30,-0.20444938820912137,calculado
+grep,io,s01,linux-scheduler,performance,8,energia,30,-0.03715239154616241,calculado
+grep,io,s02,p-core only,performance,8,energia,30,0.4642936596218021,calculado
+grep,io,s03,p-core pinned,performance,8,energia,30,0.8558398220244717,calculado
+grep,io,s04,e-core only,performance,8,energia,30,0.33125695216907686,calculado
+grep,io,s05,e-core pinned,performance,8,energia,30,0.07185761957730814,calculado
+grep,io,s01,linux-scheduler,powersave,8,energia,30,0.6885428253615131,calculado
+grep,io,s02,p-core only,powersave,8,energia,30,0.5946607341490546,calculado
+grep,io,s03,p-core pinned,powersave,8,energia,30,0.753058954393771,calculado
+grep,io,s04,e-core only,powersave,8,energia,30,0.8545050055617354,calculado
+grep,io,s05,e-core pinned,powersave,8,energia,30,-0.6952169076751948,calculado
+grep,io,s01,linux-scheduler,performance,1,ipc_p,30,-0.7535038932146831,calculado
+grep,io,s02,p-core only,performance,1,ipc_p,30,-0.7646273637374862,calculado
+grep,io,s03,p-core pinned,performance,1,ipc_p,30,-0.9239154616240264,calculado
+grep,io,s04,e-core only,performance,1,ipc_p,0,,pmu_nao_medida
+grep,io,s05,e-core pinned,performance,1,ipc_p,0,,pmu_nao_medida
+grep,io,s01,linux-scheduler,powersave,1,ipc_p,30,-0.5697441601779755,calculado
+grep,io,s02,p-core only,powersave,1,ipc_p,30,-0.5946607341490545,calculado
+grep,io,s03,p-core pinned,powersave,1,ipc_p,30,-0.6716351501668522,calculado
+grep,io,s04,e-core only,powersave,1,ipc_p,0,,pmu_nao_medida
+grep,io,s05,e-core pinned,powersave,1,ipc_p,0,,pmu_nao_medida
+grep,io,s01,linux-scheduler,performance,2,ipc_p,30,-0.48342602892102315,calculado
+grep,io,s02,p-core only,performance,2,ipc_p,30,-0.4558398220244716,calculado
+grep,io,s03,p-core pinned,performance,2,ipc_p,30,-0.5345939933259178,calculado
+grep,io,s04,e-core only,performance,2,ipc_p,0,,pmu_nao_medida
+grep,io,s05,e-core pinned,performance,2,ipc_p,0,,pmu_nao_medida
+grep,io,s01,linux-scheduler,powersave,2,ipc_p,30,-0.2840934371523916,calculado
+grep,io,s02,p-core only,powersave,2,ipc_p,30,-0.24093437152391564,calculado
+grep,io,s03,p-core pinned,powersave,2,ipc_p,30,-0.5621802002224694,calculado
+grep,io,s04,e-core only,powersave,2,ipc_p,0,,pmu_nao_medida
+grep,io,s05,e-core pinned,powersave,2,ipc_p,0,,pmu_nao_medida
+grep,io,s01,linux-scheduler,performance,4,ipc_p,30,0.19421579532814248,calculado
+grep,io,s02,p-core only,performance,4,ipc_p,30,-0.3005561735261402,calculado
+grep,io,s03,p-core pinned,performance,4,ipc_p,30,-0.23426028921023362,calculado
+grep,io,s04,e-core only,performance,4,ipc_p,0,,pmu_nao_medida
+grep,io,s05,e-core pinned,performance,4,ipc_p,0,,pmu_nao_medida
+grep,io,s01,linux-scheduler,powersave,4,ipc_p,30,-0.16040044493882089,calculado
+grep,io,s02,p-core only,powersave,4,ipc_p,30,-0.19999999999999998,calculado
+grep,io,s03,p-core pinned,powersave,4,ipc_p,30,-0.4149054505005563,calculado
+grep,io,s04,e-core only,powersave,4,ipc_p,0,,pmu_nao_medida
+grep,io,s05,e-core pinned,powersave,4,ipc_p,0,,pmu_nao_medida
+grep,io,s01,linux-scheduler,performance,8,ipc_p,30,0.131924360400445,calculado
+grep,io,s02,p-core only,performance,8,ipc_p,30,-0.6720800889877644,calculado
+grep,io,s03,p-core pinned,performance,8,ipc_p,30,-0.888320355951057,calculado
+grep,io,s04,e-core only,performance,8,ipc_p,0,,pmu_nao_medida
+grep,io,s05,e-core pinned,performance,8,ipc_p,0,,pmu_nao_medida
+grep,io,s01,linux-scheduler,powersave,8,ipc_p,30,-0.7695216907675196,calculado
+grep,io,s02,p-core only,powersave,8,ipc_p,30,-0.7183537263626253,calculado
+grep,io,s03,p-core pinned,powersave,8,ipc_p,30,-0.6436040044493884,calculado
+grep,io,s04,e-core only,powersave,8,ipc_p,0,,pmu_nao_medida
+grep,io,s05,e-core pinned,powersave,8,ipc_p,0,,pmu_nao_medida
+grep,io,s01,linux-scheduler,performance,1,ipc_e,30,-0.22536151279199104,calculado
+grep,io,s02,p-core only,performance,1,ipc_e,0,,pmu_nao_medida
+grep,io,s03,p-core pinned,performance,1,ipc_e,0,,pmu_nao_medida
+grep,io,s04,e-core only,performance,1,ipc_e,30,-0.9982202447163512,calculado
+grep,io,s05,e-core pinned,performance,1,ipc_e,30,-0.9942157953281424,calculado
+grep,io,s01,linux-scheduler,powersave,1,ipc_e,30,0.022469410456062298,calculado
+grep,io,s02,p-core only,powersave,1,ipc_e,0,,pmu_nao_medida
+grep,io,s03,p-core pinned,powersave,1,ipc_e,0,,pmu_nao_medida
+grep,io,s04,e-core only,powersave,1,ipc_e,30,-0.852725250278087,calculado
+grep,io,s05,e-core pinned,powersave,1,ipc_e,30,0.32769744160177994,calculado
+grep,io,s01,linux-scheduler,performance,2,ipc_e,30,-0.03670745272525028,calculado
+grep,io,s02,p-core only,performance,2,ipc_e,0,,pmu_nao_medida
+grep,io,s03,p-core pinned,performance,2,ipc_e,0,,pmu_nao_medida
+grep,io,s04,e-core only,performance,2,ipc_e,30,-0.8691879866518356,calculado
+grep,io,s05,e-core pinned,performance,2,ipc_e,30,-0.7343715239154616,calculado
+grep,io,s01,linux-scheduler,powersave,2,ipc_e,30,-0.1038932146829811,calculado
+grep,io,s02,p-core only,powersave,2,ipc_e,0,,pmu_nao_medida
+grep,io,s03,p-core pinned,powersave,2,ipc_e,0,,pmu_nao_medida
+grep,io,s04,e-core only,powersave,2,ipc_e,30,-0.8803114571746387,calculado
+grep,io,s05,e-core pinned,powersave,2,ipc_e,30,0.19466073414905452,calculado
+grep,io,s01,linux-scheduler,performance,4,ipc_e,30,-0.052280311457174655,calculado
+grep,io,s02,p-core only,performance,4,ipc_e,0,,pmu_nao_medida
+grep,io,s03,p-core pinned,performance,4,ipc_e,0,,pmu_nao_medida
+grep,io,s04,e-core only,performance,4,ipc_e,30,-0.9377085650723024,calculado
+grep,io,s05,e-core pinned,performance,4,ipc_e,30,-0.30500556173526144,calculado
+grep,io,s01,linux-scheduler,powersave,4,ipc_e,30,-0.19911012235817577,calculado
+grep,io,s02,p-core only,powersave,4,ipc_e,0,,pmu_nao_medida
+grep,io,s03,p-core pinned,powersave,4,ipc_e,0,,pmu_nao_medida
+grep,io,s04,e-core only,powersave,4,ipc_e,30,-0.9661846496106785,calculado
+grep,io,s05,e-core pinned,powersave,4,ipc_e,30,-0.6547274749721915,calculado
+grep,io,s01,linux-scheduler,performance,8,ipc_e,30,-0.23781979977753062,calculado
+grep,io,s02,p-core only,performance,8,ipc_e,0,,pmu_nao_medida
+grep,io,s03,p-core pinned,performance,8,ipc_e,0,,pmu_nao_medida
+grep,io,s04,e-core only,performance,8,ipc_e,30,-0.328587319243604,calculado
+grep,io,s05,e-core pinned,performance,8,ipc_e,30,-0.5194660734149055,calculado
+grep,io,s01,linux-scheduler,powersave,8,ipc_e,30,-0.4958843159065629,calculado
+grep,io,s02,p-core only,powersave,8,ipc_e,0,,pmu_nao_medida
+grep,io,s03,p-core pinned,powersave,8,ipc_e,0,,pmu_nao_medida
+grep,io,s04,e-core only,powersave,8,ipc_e,30,-0.8798665183537265,calculado
+grep,io,s05,e-core pinned,powersave,8,ipc_e,30,0.21023359288097898,calculado
+grep,io,s01,linux-scheduler,performance,1,miss_p,30,0.067853170189099,calculado
+grep,io,s02,p-core only,performance,1,miss_p,30,0.31523915461624036,calculado
+grep,io,s03,p-core pinned,performance,1,miss_p,30,0.04338153503893217,calculado
+grep,io,s04,e-core only,performance,1,miss_p,0,,pmu_nao_medida
+grep,io,s05,e-core pinned,performance,1,miss_p,0,,pmu_nao_medida
+grep,io,s01,linux-scheduler,powersave,1,miss_p,30,-0.4527252502780869,calculado
+grep,io,s02,p-core only,powersave,1,miss_p,30,0.04382647385984427,calculado
+grep,io,s03,p-core pinned,powersave,1,miss_p,30,-0.18576195773081203,calculado
+grep,io,s04,e-core only,powersave,1,miss_p,0,,pmu_nao_medida
+grep,io,s05,e-core pinned,powersave,1,miss_p,0,,pmu_nao_medida
+grep,io,s01,linux-scheduler,performance,2,miss_p,30,0.35439377085650725,calculado
+grep,io,s02,p-core only,performance,2,miss_p,30,0.04382647385984424,calculado
+grep,io,s03,p-core pinned,performance,2,miss_p,30,0.02246941045606233,calculado
+grep,io,s04,e-core only,performance,2,miss_p,0,,pmu_nao_medida
+grep,io,s05,e-core pinned,performance,2,miss_p,0,,pmu_nao_medida
+grep,io,s01,linux-scheduler,powersave,2,miss_p,30,-0.046941045606229165,calculado
+grep,io,s02,p-core only,powersave,2,miss_p,30,-0.3036707452725251,calculado
+grep,io,s03,p-core pinned,powersave,2,miss_p,30,0.11946607341490549,calculado
+grep,io,s04,e-core only,powersave,2,miss_p,0,,pmu_nao_medida
+grep,io,s05,e-core pinned,powersave,2,miss_p,0,,pmu_nao_medida
+grep,io,s01,linux-scheduler,performance,4,miss_p,30,-0.03181312569521688,calculado
+grep,io,s02,p-core only,performance,4,miss_p,30,0.34282536151279214,calculado
+grep,io,s03,p-core pinned,performance,4,miss_p,30,0.2614015572858732,calculado
+grep,io,s04,e-core only,performance,4,miss_p,0,,pmu_nao_medida
+grep,io,s05,e-core pinned,performance,4,miss_p,0,,pmu_nao_medida
+grep,io,s01,linux-scheduler,powersave,4,miss_p,30,-0.06251390433815351,calculado
+grep,io,s02,p-core only,powersave,4,miss_p,30,0.28453837597330367,calculado
+grep,io,s03,p-core pinned,powersave,4,miss_p,30,0.4295884315906563,calculado
+grep,io,s04,e-core only,powersave,4,miss_p,0,,pmu_nao_medida
+grep,io,s05,e-core pinned,powersave,4,miss_p,0,,pmu_nao_medida
+grep,io,s01,linux-scheduler,performance,8,miss_p,30,-0.3147942157953283,calculado
+grep,io,s02,p-core only,performance,8,miss_p,30,0.4562847608453839,calculado
+grep,io,s03,p-core pinned,performance,8,miss_p,30,0.8767519466073417,calculado
+grep,io,s04,e-core only,performance,8,miss_p,0,,pmu_nao_medida
+grep,io,s05,e-core pinned,performance,8,miss_p,0,,pmu_nao_medida
+grep,io,s01,linux-scheduler,powersave,8,miss_p,30,0.8309232480533929,calculado
+grep,io,s02,p-core only,powersave,8,miss_p,30,0.68587319243604,calculado
+grep,io,s03,p-core pinned,powersave,8,miss_p,30,0.663181312569522,calculado
+grep,io,s04,e-core only,powersave,8,miss_p,0,,pmu_nao_medida
+grep,io,s05,e-core pinned,powersave,8,miss_p,0,,pmu_nao_medida
+grep,io,s01,linux-scheduler,performance,1,miss_e,30,-0.1568409343715239,calculado
+grep,io,s02,p-core only,performance,1,miss_e,0,,pmu_nao_medida
+grep,io,s03,p-core pinned,performance,1,miss_e,0,,pmu_nao_medida
+grep,io,s04,e-core only,performance,1,miss_e,30,-0.13503893214682983,calculado
+grep,io,s05,e-core pinned,performance,1,miss_e,30,-0.4767519466073414,calculado
+grep,io,s01,linux-scheduler,powersave,1,miss_e,30,0.026028921023359266,calculado
+grep,io,s02,p-core only,powersave,1,miss_e,0,,pmu_nao_medida
+grep,io,s03,p-core pinned,powersave,1,miss_e,0,,pmu_nao_medida
+grep,io,s04,e-core only,powersave,1,miss_e,30,0.3681868743047832,calculado
+grep,io,s05,e-core pinned,powersave,1,miss_e,30,-0.4771968854282538,calculado
+grep,io,s01,linux-scheduler,performance,2,miss_e,30,-0.031813125695216916,calculado
+grep,io,s02,p-core only,performance,2,miss_e,0,,pmu_nao_medida
+grep,io,s03,p-core pinned,performance,2,miss_e,0,,pmu_nao_medida
+grep,io,s04,e-core only,performance,2,miss_e,30,-0.6734149054505006,calculado
+grep,io,s05,e-core pinned,performance,2,miss_e,30,-0.048720800889877645,calculado
+grep,io,s01,linux-scheduler,powersave,2,miss_e,30,-0.22714126807563964,calculado
+grep,io,s02,p-core only,powersave,2,miss_e,0,,pmu_nao_medida
+grep,io,s03,p-core pinned,powersave,2,miss_e,0,,pmu_nao_medida
+grep,io,s04,e-core only,powersave,2,miss_e,30,-0.8362625139043381,calculado
+grep,io,s05,e-core pinned,powersave,2,miss_e,30,0.41268075639599544,calculado
+grep,io,s01,linux-scheduler,performance,4,miss_e,30,0.20800889877641826,calculado
+grep,io,s02,p-core only,performance,4,miss_e,0,,pmu_nao_medida
+grep,io,s03,p-core pinned,performance,4,miss_e,0,,pmu_nao_medida
+grep,io,s04,e-core only,performance,4,miss_e,30,-0.528364849833148,calculado
+grep,io,s05,e-core pinned,performance,4,miss_e,30,0.18709677419354837,calculado
+grep,io,s01,linux-scheduler,powersave,4,miss_e,30,0.21735261401557282,calculado
+grep,io,s02,p-core only,powersave,4,miss_e,0,,pmu_nao_medida
+grep,io,s03,p-core pinned,powersave,4,miss_e,0,,pmu_nao_medida
+grep,io,s04,e-core only,powersave,4,miss_e,30,-0.6876529477196888,calculado
+grep,io,s05,e-core pinned,powersave,4,miss_e,30,0.08342602892102335,calculado
+grep,io,s01,linux-scheduler,performance,8,miss_e,30,-0.2809788654060067,calculado
+grep,io,s02,p-core only,performance,8,miss_e,0,,pmu_nao_medida
+grep,io,s03,p-core pinned,performance,8,miss_e,0,,pmu_nao_medida
+grep,io,s04,e-core only,performance,8,miss_e,30,0.4086763070077865,calculado
+grep,io,s05,e-core pinned,performance,8,miss_e,30,0.48520578420467203,calculado
+grep,io,s01,linux-scheduler,powersave,8,miss_e,30,-0.310789766407119,calculado
+grep,io,s02,p-core only,powersave,8,miss_e,0,,pmu_nao_medida
+grep,io,s03,p-core pinned,powersave,8,miss_e,0,,pmu_nao_medida
+grep,io,s04,e-core only,powersave,8,miss_e,30,0.8856507230255841,calculado
+grep,io,s05,e-core pinned,powersave,8,miss_e,30,-0.09365962180200221,calculado
+grep,io,s01,linux-scheduler,performance,1,freq,30,-0.08011572717434184,calculado
+grep,io,s02,p-core only,performance,1,freq,30,-0.2199711232264942,calculado
+grep,io,s03,p-core pinned,performance,1,freq,30,-0.44147753651948207,calculado
+grep,io,s04,e-core only,performance,1,freq,30,0.08605514856551755,calculado
+grep,io,s05,e-core pinned,performance,1,freq,30,-0.15276702916224932,calculado
+grep,io,s01,linux-scheduler,powersave,1,freq,30,-0.3942596531238311,calculado
+grep,io,s02,p-core only,powersave,1,freq,30,-0.3809523903837465,calculado
+grep,io,s03,p-core pinned,powersave,1,freq,30,-0.021134593993325908,calculado
+grep,io,s04,e-core only,powersave,1,freq,30,-0.8416017797552838,calculado
+grep,io,s05,e-core pinned,powersave,1,freq,30,-0.5544554489755006,calculado
+grep,io,s01,linux-scheduler,performance,2,freq,30,-0.2191811358224242,calculado
+grep,io,s02,p-core only,performance,2,freq,30,-0.14462120458831276,calculado
+grep,io,s03,p-core pinned,performance,2,freq,30,0.02380422691879865,calculado
+grep,io,s04,e-core only,performance,2,freq,30,0.45720688382282804,calculado
+grep,io,s05,e-core pinned,performance,2,freq,30,-0.1811102469767486,calculado
+grep,io,s01,linux-scheduler,powersave,2,freq,30,-0.027814864952084285,calculado
+grep,io,s02,p-core only,powersave,2,freq,30,-0.4401424230017819,calculado
+grep,io,s03,p-core pinned,powersave,2,freq,30,-0.5728587319243602,calculado
+grep,io,s04,e-core only,powersave,2,freq,30,-0.7819700709941865,calculado
+grep,io,s05,e-core pinned,powersave,2,freq,30,-0.4171301446051169,calculado
+grep,io,s01,linux-scheduler,performance,4,freq,30,-0.7816219872596044,calculado
+grep,io,s02,p-core only,performance,4,freq,30,-0.23915461624026707,calculado
+grep,io,s03,p-core pinned,performance,4,freq,30,-0.3352614015572859,calculado
+grep,io,s04,e-core only,performance,4,freq,30,0.5303695264264943,calculado
+grep,io,s05,e-core pinned,performance,4,freq,30,-0.20177975528364855,calculado
+grep,io,s01,linux-scheduler,powersave,4,freq,30,-0.1611036978024723,calculado
+grep,io,s02,p-core only,powersave,4,freq,30,0.25506345727535223,calculado
+grep,io,s03,p-core pinned,powersave,4,freq,30,-0.431813125695217,calculado
+grep,io,s04,e-core only,powersave,4,freq,30,-0.4251390433815351,calculado
+grep,io,s05,e-core pinned,powersave,4,freq,30,-0.03226524334441779,calculado
+grep,io,s01,linux-scheduler,performance,8,freq,30,-0.6836484983314797,calculado
+grep,io,s02,p-core only,performance,8,freq,30,-0.4260289210233594,calculado
+grep,io,s03,p-core pinned,performance,8,freq,30,-0.28898776418242494,calculado
+grep,io,s04,e-core only,performance,8,freq,30,-0.0006798485611108024,calculado
+grep,io,s05,e-core pinned,performance,8,freq,30,-0.19421579532814245,calculado
+grep,io,s01,linux-scheduler,powersave,8,freq,30,-0.30723025583982205,calculado
+grep,io,s02,p-core only,powersave,8,freq,30,-0.47586206896551736,calculado
+grep,io,s03,p-core pinned,powersave,8,freq,30,-0.2934371523915461,calculado
+grep,io,s04,e-core only,powersave,8,freq,30,-0.7797552836484987,calculado
+grep,io,s05,e-core pinned,powersave,8,freq,30,-0.5221357063403782,calculado
+grep,io,s01,linux-scheduler,performance,1,migr,30,0.18185957779028167,calculado
+grep,io,s02,p-core only,performance,1,migr,30,0.11987194507625004,calculado
+grep,io,s03,p-core pinned,performance,1,migr,30,,metrica_constante
+grep,io,s04,e-core only,performance,1,migr,30,0.2034543231492907,calculado
+grep,io,s05,e-core pinned,performance,1,migr,30,,metrica_constante
+grep,io,s01,linux-scheduler,powersave,1,migr,30,-0.03654193393106144,calculado
+grep,io,s02,p-core only,powersave,1,migr,30,0.021936621536119125,calculado
+grep,io,s03,p-core pinned,powersave,1,migr,30,,metrica_constante
+grep,io,s04,e-core only,powersave,1,migr,30,0.27156375935465626,calculado
+grep,io,s05,e-core pinned,powersave,1,migr,30,,metrica_constante
+grep,io,s01,linux-scheduler,performance,2,migr,30,0.39696818824009406,calculado
+grep,io,s02,p-core only,performance,2,migr,30,0.46567191353788623,calculado
+grep,io,s03,p-core pinned,performance,2,migr,30,,metrica_constante
+grep,io,s04,e-core only,performance,2,migr,30,0.53901133888684,calculado
+grep,io,s05,e-core pinned,performance,2,migr,30,,metrica_constante
+grep,io,s01,linux-scheduler,powersave,2,migr,30,-0.2325497352422623,calculado
+grep,io,s02,p-core only,powersave,2,migr,30,-0.04745465597507659,calculado
+grep,io,s03,p-core pinned,powersave,2,migr,30,,metrica_constante
+grep,io,s04,e-core only,powersave,2,migr,30,0.7865971440882633,calculado
+grep,io,s05,e-core pinned,powersave,2,migr,30,,metrica_constante
+grep,io,s01,linux-scheduler,performance,4,migr,30,0.21450823851047413,calculado
+grep,io,s02,p-core only,performance,4,migr,30,-0.2612372116299757,calculado
+grep,io,s03,p-core pinned,performance,4,migr,30,,metrica_constante
+grep,io,s04,e-core only,performance,4,migr,30,0.40745962141991315,calculado
+grep,io,s05,e-core pinned,performance,4,migr,30,,metrica_constante
+grep,io,s01,linux-scheduler,powersave,4,migr,30,0.08455718945433631,calculado
+grep,io,s02,p-core only,powersave,4,migr,30,-0.06367585146030098,calculado
+grep,io,s03,p-core pinned,powersave,4,migr,30,,metrica_constante
+grep,io,s04,e-core only,powersave,4,migr,30,0.322602543905685,calculado
+grep,io,s05,e-core pinned,powersave,4,migr,30,0.05363543248605648,calculado
+grep,io,s01,linux-scheduler,performance,8,migr,30,0.262543109868014,calculado
+grep,io,s02,p-core only,performance,8,migr,30,0.47056212071782244,calculado
+grep,io,s03,p-core pinned,performance,8,migr,30,,metrica_constante
+grep,io,s04,e-core only,performance,8,migr,30,0.16131259287448613,calculado
+grep,io,s05,e-core pinned,performance,8,migr,30,-0.014915408491089426,calculado
+grep,io,s01,linux-scheduler,powersave,8,migr,30,-0.22138169010057107,calculado
+grep,io,s02,p-core only,powersave,8,migr,30,0.037609883034621566,calculado
+grep,io,s03,p-core pinned,powersave,8,migr,30,,metrica_constante
+grep,io,s04,e-core only,powersave,8,migr,30,0.47764495770976795,calculado
+grep,io,s05,e-core pinned,powersave,8,migr,30,,metrica_constante
+huffman,io,s01,linux-scheduler,performance,1,energia,30,0.6293659621802002,calculado
+huffman,io,s02,p-core only,performance,1,energia,30,0.33748609566184656,calculado
+huffman,io,s03,p-core pinned,performance,1,energia,30,0.5563959955506119,calculado
+huffman,io,s04,e-core only,performance,1,energia,30,0.18264738598442715,calculado
+huffman,io,s05,e-core pinned,performance,1,energia,30,0.36195773081201316,calculado
+huffman,io,s01,linux-scheduler,powersave,1,energia,30,0.40244716351501686,calculado
+huffman,io,s02,p-core only,powersave,1,energia,30,0.5919911012235819,calculado
+huffman,io,s03,p-core pinned,powersave,1,energia,30,0.5733036707452724,calculado
+huffman,io,s04,e-core only,powersave,1,energia,30,0.49276974416017805,calculado
+huffman,io,s05,e-core pinned,powersave,1,energia,30,0.007341490545050044,calculado
+huffman,io,s01,linux-scheduler,performance,2,energia,30,-0.09766407119021141,calculado
+huffman,io,s02,p-core only,performance,2,energia,30,0.38153503893214696,calculado
+huffman,io,s03,p-core pinned,performance,2,energia,30,-0.054060066740823184,calculado
+huffman,io,s04,e-core only,performance,2,energia,30,0.553281423804227,calculado
+huffman,io,s05,e-core pinned,performance,2,energia,30,0.23337041156840937,calculado
+huffman,io,s01,linux-scheduler,powersave,2,energia,30,0.22580645161290325,calculado
+huffman,io,s02,p-core only,powersave,2,energia,30,-0.09010011123470527,calculado
+huffman,io,s03,p-core pinned,powersave,2,energia,30,0.5474972191323695,calculado
+huffman,io,s04,e-core only,powersave,2,energia,30,0.10923248053392663,calculado
+huffman,io,s05,e-core pinned,powersave,2,energia,30,0.07497219132369301,calculado
+huffman,io,s01,linux-scheduler,performance,4,energia,30,0.0932146829810901,calculado
+huffman,io,s02,p-core only,performance,4,energia,30,0.20355951056729704,calculado
+huffman,io,s03,p-core pinned,performance,4,energia,30,0.2275862068965517,calculado
+huffman,io,s04,e-core only,performance,4,energia,30,-0.00956618464961064,calculado
+huffman,io,s05,e-core pinned,performance,4,energia,30,0.33748609566184645,calculado
+huffman,io,s01,linux-scheduler,powersave,4,energia,30,0.45361512791991093,calculado
+huffman,io,s02,p-core only,powersave,4,energia,30,0.3468298109010011,calculado
+huffman,io,s03,p-core pinned,powersave,4,energia,30,0.4344827586206896,calculado
+huffman,io,s04,e-core only,powersave,4,energia,30,0.3882091212458286,calculado
+huffman,io,s05,e-core pinned,powersave,4,energia,30,0.0656284760845384,calculado
+huffman,io,s01,linux-scheduler,performance,8,energia,30,-0.10834260289210233,calculado
+huffman,io,s02,p-core only,performance,8,energia,30,0.0460511679644049,calculado
+huffman,io,s03,p-core pinned,performance,8,energia,30,0.3058954393770857,calculado
+huffman,io,s04,e-core only,performance,8,energia,30,0.3619577308120133,calculado
+huffman,io,s05,e-core pinned,performance,8,energia,30,-0.3165739710789767,calculado
+huffman,io,s01,linux-scheduler,powersave,8,energia,30,0.4691879866518354,calculado
+huffman,io,s02,p-core only,powersave,8,energia,30,0.275194660734149,calculado
+huffman,io,s03,p-core pinned,powersave,8,energia,30,0.28142380422691887,calculado
+huffman,io,s04,e-core only,powersave,8,energia,30,-0.2778642936596218,calculado
+huffman,io,s05,e-core pinned,powersave,8,energia,30,-0.11190211345939927,calculado
+huffman,io,s01,linux-scheduler,performance,1,ipc_p,30,0.2800889877641825,calculado
+huffman,io,s02,p-core only,performance,1,ipc_p,30,-0.02246941045606233,calculado
+huffman,io,s03,p-core pinned,performance,1,ipc_p,30,0.1439377085650723,calculado
+huffman,io,s04,e-core only,performance,1,ipc_p,0,,pmu_nao_medida
+huffman,io,s05,e-core pinned,performance,1,ipc_p,0,,pmu_nao_medida
+huffman,io,s01,linux-scheduler,powersave,1,ipc_p,30,-0.18976640711902112,calculado
+huffman,io,s02,p-core only,powersave,1,ipc_p,30,0.023359288097886566,calculado
+huffman,io,s03,p-core pinned,powersave,1,ipc_p,30,-0.21334816462736375,calculado
+huffman,io,s04,e-core only,powersave,1,ipc_p,0,,pmu_nao_medida
+huffman,io,s05,e-core pinned,powersave,1,ipc_p,0,,pmu_nao_medida
+huffman,io,s01,linux-scheduler,performance,2,ipc_p,30,0.031813125695216944,calculado
+huffman,io,s02,p-core only,performance,2,ipc_p,30,0.325027808676307,calculado
+huffman,io,s03,p-core pinned,performance,2,ipc_p,30,-0.08609566184649615,calculado
+huffman,io,s04,e-core only,performance,2,ipc_p,0,,pmu_nao_medida
+huffman,io,s05,e-core pinned,performance,2,ipc_p,0,,pmu_nao_medida
+huffman,io,s01,linux-scheduler,powersave,2,ipc_p,30,0.041156840934371546,calculado
+huffman,io,s02,p-core only,powersave,2,ipc_p,30,-0.11946607341490549,calculado
+huffman,io,s03,p-core pinned,powersave,2,ipc_p,30,0.03581757508342605,calculado
+huffman,io,s04,e-core only,powersave,2,ipc_p,0,,pmu_nao_medida
+huffman,io,s05,e-core pinned,powersave,2,ipc_p,0,,pmu_nao_medida
+huffman,io,s01,linux-scheduler,performance,4,ipc_p,30,0.07141268075639601,calculado
+huffman,io,s02,p-core only,performance,4,ipc_p,30,0.10656284760845387,calculado
+huffman,io,s03,p-core pinned,performance,4,ipc_p,30,0.2854282536151279,calculado
+huffman,io,s04,e-core only,performance,4,ipc_p,0,,pmu_nao_medida
+huffman,io,s05,e-core pinned,performance,4,ipc_p,0,,pmu_nao_medida
+huffman,io,s01,linux-scheduler,powersave,4,ipc_p,30,-0.04471635150166849,calculado
+huffman,io,s02,p-core only,powersave,4,ipc_p,30,-0.22580645161290316,calculado
+huffman,io,s03,p-core pinned,powersave,4,ipc_p,30,-0.22447163515016688,calculado
+huffman,io,s04,e-core only,powersave,4,ipc_p,0,,pmu_nao_medida
+huffman,io,s05,e-core pinned,powersave,4,ipc_p,0,,pmu_nao_medida
+huffman,io,s01,linux-scheduler,performance,8,ipc_p,30,-0.221357063403782,calculado
+huffman,io,s02,p-core only,performance,8,ipc_p,30,-0.14260289210233595,calculado
+huffman,io,s03,p-core pinned,performance,8,ipc_p,30,0.05850945494994442,calculado
+huffman,io,s04,e-core only,performance,8,ipc_p,0,,pmu_nao_medida
+huffman,io,s05,e-core pinned,performance,8,ipc_p,0,,pmu_nao_medida
+huffman,io,s01,linux-scheduler,powersave,8,ipc_p,30,-0.42691879866518356,calculado
+huffman,io,s02,p-core only,powersave,8,ipc_p,30,0.10700778642936604,calculado
+huffman,io,s03,p-core pinned,powersave,8,ipc_p,30,0.26585094549499455,calculado
+huffman,io,s04,e-core only,powersave,8,ipc_p,0,,pmu_nao_medida
+huffman,io,s05,e-core pinned,powersave,8,ipc_p,0,,pmu_nao_medida
+huffman,io,s01,linux-scheduler,performance,1,ipc_e,30,0.08965517241379316,calculado
+huffman,io,s02,p-core only,performance,1,ipc_e,0,,pmu_nao_medida
+huffman,io,s03,p-core pinned,performance,1,ipc_e,0,,pmu_nao_medida
+huffman,io,s04,e-core only,performance,1,ipc_e,30,-0.14260289210233598,calculado
+huffman,io,s05,e-core pinned,performance,1,ipc_e,30,-0.2649610678531702,calculado
+huffman,io,s01,linux-scheduler,powersave,1,ipc_e,30,-0.20889877641824262,calculado
+huffman,io,s02,p-core only,powersave,1,ipc_e,0,,pmu_nao_medida
+huffman,io,s03,p-core pinned,powersave,1,ipc_e,0,,pmu_nao_medida
+huffman,io,s04,e-core only,powersave,1,ipc_e,30,0.09187986651835371,calculado
+huffman,io,s05,e-core pinned,powersave,1,ipc_e,30,0.18086763070077866,calculado
+huffman,io,s01,linux-scheduler,performance,2,ipc_e,30,-0.06562847608453838,calculado
+huffman,io,s02,p-core only,performance,2,ipc_e,0,,pmu_nao_medida
+huffman,io,s03,p-core pinned,performance,2,ipc_e,0,,pmu_nao_medida
+huffman,io,s04,e-core only,performance,2,ipc_e,30,-0.20578420467185765,calculado
+huffman,io,s05,e-core pinned,performance,2,ipc_e,30,-0.2048943270300334,calculado
+huffman,io,s01,linux-scheduler,powersave,2,ipc_e,30,-0.1448275862068965,calculado
+huffman,io,s02,p-core only,powersave,2,ipc_e,0,,pmu_nao_medida
+huffman,io,s03,p-core pinned,powersave,2,ipc_e,0,,pmu_nao_medida
+huffman,io,s04,e-core only,powersave,2,ipc_e,30,0.15016685205784208,calculado
+huffman,io,s05,e-core pinned,powersave,2,ipc_e,30,-0.14349276974416014,calculado
+huffman,io,s01,linux-scheduler,performance,4,ipc_e,30,0.1586206896551724,calculado
+huffman,io,s02,p-core only,performance,4,ipc_e,0,,pmu_nao_medida
+huffman,io,s03,p-core pinned,performance,4,ipc_e,0,,pmu_nao_medida
+huffman,io,s04,e-core only,performance,4,ipc_e,30,-0.1755283648498332,calculado
+huffman,io,s05,e-core pinned,performance,4,ipc_e,30,-0.07986651835372642,calculado
+huffman,io,s01,linux-scheduler,powersave,4,ipc_e,30,0.12969966629588436,calculado
+huffman,io,s02,p-core only,powersave,4,ipc_e,0,,pmu_nao_medida
+huffman,io,s03,p-core pinned,powersave,4,ipc_e,0,,pmu_nao_medida
+huffman,io,s04,e-core only,powersave,4,ipc_e,30,-0.09588431590656286,calculado
+huffman,io,s05,e-core pinned,powersave,4,ipc_e,30,0.12035595105672975,calculado
+huffman,io,s01,linux-scheduler,performance,8,ipc_e,30,-0.03937708565072304,calculado
+huffman,io,s02,p-core only,performance,8,ipc_e,0,,pmu_nao_medida
+huffman,io,s03,p-core pinned,performance,8,ipc_e,0,,pmu_nao_medida
+huffman,io,s04,e-core only,performance,8,ipc_e,30,0.246273637374861,calculado
+huffman,io,s05,e-core pinned,performance,8,ipc_e,30,-0.02113459399332594,calculado
+huffman,io,s01,linux-scheduler,powersave,8,ipc_e,30,0.02424916573971082,calculado
+huffman,io,s02,p-core only,powersave,8,ipc_e,0,,pmu_nao_medida
+huffman,io,s03,p-core pinned,powersave,8,ipc_e,0,,pmu_nao_medida
+huffman,io,s04,e-core only,powersave,8,ipc_e,30,0.09543937708565073,calculado
+huffman,io,s05,e-core pinned,powersave,8,ipc_e,30,-0.17641824249165747,calculado
+huffman,io,s01,linux-scheduler,performance,1,miss_p,30,0.12391546162402672,calculado
+huffman,io,s02,p-core only,performance,1,miss_p,30,-0.07408231368186875,calculado
+huffman,io,s03,p-core pinned,performance,1,miss_p,30,-0.13236929922135704,calculado
+huffman,io,s04,e-core only,performance,1,miss_p,0,,pmu_nao_medida
+huffman,io,s05,e-core pinned,performance,1,miss_p,0,,pmu_nao_medida
+huffman,io,s01,linux-scheduler,powersave,1,miss_p,30,-0.09899888765294772,calculado
+huffman,io,s02,p-core only,powersave,1,miss_p,30,-0.31612903225806466,calculado
+huffman,io,s03,p-core pinned,powersave,1,miss_p,30,0.24760845383759736,calculado
+huffman,io,s04,e-core only,powersave,1,miss_p,0,,pmu_nao_medida
+huffman,io,s05,e-core pinned,powersave,1,miss_p,0,,pmu_nao_medida
+huffman,io,s01,linux-scheduler,performance,2,miss_p,30,-0.23959955506117914,calculado
+huffman,io,s02,p-core only,performance,2,miss_p,30,-0.28720800889877657,calculado
+huffman,io,s03,p-core pinned,performance,2,miss_p,30,-0.07764182424916574,calculado
+huffman,io,s04,e-core only,performance,2,miss_p,0,,pmu_nao_medida
+huffman,io,s05,e-core pinned,performance,2,miss_p,0,,pmu_nao_medida
+huffman,io,s01,linux-scheduler,powersave,2,miss_p,30,-0.025139043381535033,calculado
+huffman,io,s02,p-core only,powersave,2,miss_p,30,-0.20355951056729693,calculado
+huffman,io,s03,p-core pinned,powersave,2,miss_p,30,-0.32725250278086754,calculado
+huffman,io,s04,e-core only,powersave,2,miss_p,0,,pmu_nao_medida
+huffman,io,s05,e-core pinned,powersave,2,miss_p,0,,pmu_nao_medida
+huffman,io,s01,linux-scheduler,performance,4,miss_p,30,0.08387096774193546,calculado
+huffman,io,s02,p-core only,performance,4,miss_p,30,0.29833147942157956,calculado
+huffman,io,s03,p-core pinned,performance,4,miss_p,30,0.14705228031145715,calculado
+huffman,io,s04,e-core only,performance,4,miss_p,0,,pmu_nao_medida
+huffman,io,s05,e-core pinned,performance,4,miss_p,0,,pmu_nao_medida
+huffman,io,s01,linux-scheduler,powersave,4,miss_p,30,-0.44694104560622916,calculado
+huffman,io,s02,p-core only,powersave,4,miss_p,30,-0.09810901001112346,calculado
+huffman,io,s03,p-core pinned,powersave,4,miss_p,30,-0.16885428253615134,calculado
+huffman,io,s04,e-core only,powersave,4,miss_p,0,,pmu_nao_medida
+huffman,io,s05,e-core pinned,powersave,4,miss_p,0,,pmu_nao_medida
+huffman,io,s01,linux-scheduler,performance,8,miss_p,30,-0.3828698553948833,calculado
+huffman,io,s02,p-core only,performance,8,miss_p,30,0.4220244716351501,calculado
+huffman,io,s03,p-core pinned,performance,8,miss_p,30,0.17196885428253617,calculado
+huffman,io,s04,e-core only,performance,8,miss_p,0,,pmu_nao_medida
+huffman,io,s05,e-core pinned,performance,8,miss_p,0,,pmu_nao_medida
+huffman,io,s01,linux-scheduler,powersave,8,miss_p,30,0.0295884315906563,calculado
+huffman,io,s02,p-core only,powersave,8,miss_p,30,0.07986651835372635,calculado
+huffman,io,s03,p-core pinned,powersave,8,miss_p,30,0.017130144605116807,calculado
+huffman,io,s04,e-core only,powersave,8,miss_p,0,,pmu_nao_medida
+huffman,io,s05,e-core pinned,powersave,8,miss_p,0,,pmu_nao_medida
+huffman,io,s01,linux-scheduler,performance,1,miss_e,30,0.29076751946607354,calculado
+huffman,io,s02,p-core only,performance,1,miss_e,0,,pmu_nao_medida
+huffman,io,s03,p-core pinned,performance,1,miss_e,0,,pmu_nao_medida
+huffman,io,s04,e-core only,performance,1,miss_e,30,0.10211345939933263,calculado
+huffman,io,s05,e-core pinned,performance,1,miss_e,30,0.25250278086763067,calculado
+huffman,io,s01,linux-scheduler,powersave,1,miss_e,30,-0.07853170189099001,calculado
+huffman,io,s02,p-core only,powersave,1,miss_e,0,,pmu_nao_medida
+huffman,io,s03,p-core pinned,powersave,1,miss_e,0,,pmu_nao_medida
+huffman,io,s04,e-core only,powersave,1,miss_e,30,-0.11946607341490546,calculado
+huffman,io,s05,e-core pinned,powersave,1,miss_e,30,-0.10389321468298114,calculado
+huffman,io,s01,linux-scheduler,performance,2,miss_e,30,-0.18353726362625147,calculado
+huffman,io,s02,p-core only,performance,2,miss_e,0,,pmu_nao_medida
+huffman,io,s03,p-core pinned,performance,2,miss_e,0,,pmu_nao_medida
+huffman,io,s04,e-core only,performance,2,miss_e,30,0.1185761957730812,calculado
+huffman,io,s05,e-core pinned,performance,2,miss_e,30,-0.010901001112347056,calculado
+huffman,io,s01,linux-scheduler,powersave,2,miss_e,30,-0.12258064516129032,calculado
+huffman,io,s02,p-core only,powersave,2,miss_e,0,,pmu_nao_medida
+huffman,io,s03,p-core pinned,powersave,2,miss_e,0,,pmu_nao_medida
+huffman,io,s04,e-core only,powersave,2,miss_e,30,-0.018464961067853173,calculado
+huffman,io,s05,e-core pinned,powersave,2,miss_e,30,0.34371523915461627,calculado
+huffman,io,s01,linux-scheduler,performance,4,miss_e,30,-0.28676307007786433,calculado
+huffman,io,s02,p-core only,performance,4,miss_e,0,,pmu_nao_medida
+huffman,io,s03,p-core pinned,performance,4,miss_e,0,,pmu_nao_medida
+huffman,io,s04,e-core only,performance,4,miss_e,30,-0.2169076751946607,calculado
+huffman,io,s05,e-core pinned,performance,4,miss_e,30,0.09810901001112353,calculado
+huffman,io,s01,linux-scheduler,powersave,4,miss_e,30,-0.2226918798665183,calculado
+huffman,io,s02,p-core only,powersave,4,miss_e,0,,pmu_nao_medida
+huffman,io,s03,p-core pinned,powersave,4,miss_e,0,,pmu_nao_medida
+huffman,io,s04,e-core only,powersave,4,miss_e,30,-0.09899888765294775,calculado
+huffman,io,s05,e-core pinned,powersave,4,miss_e,30,0.0620689655172414,calculado
+huffman,io,s01,linux-scheduler,performance,8,miss_e,30,0.05717463848720798,calculado
+huffman,io,s02,p-core only,performance,8,miss_e,0,,pmu_nao_medida
+huffman,io,s03,p-core pinned,performance,8,miss_e,0,,pmu_nao_medida
+huffman,io,s04,e-core only,performance,8,miss_e,30,0.014015572858731949,calculado
+huffman,io,s05,e-core pinned,performance,8,miss_e,30,-0.2671857619577308,calculado
+huffman,io,s01,linux-scheduler,powersave,8,miss_e,30,0.005561735261401552,calculado
+huffman,io,s02,p-core only,powersave,8,miss_e,0,,pmu_nao_medida
+huffman,io,s03,p-core pinned,powersave,8,miss_e,0,,pmu_nao_medida
+huffman,io,s04,e-core only,powersave,8,miss_e,30,-0.23870967741935478,calculado
+huffman,io,s05,e-core pinned,powersave,8,miss_e,30,0.011790878754171312,calculado
+huffman,io,s01,linux-scheduler,performance,1,freq,30,-0.28052997496496235,calculado
+huffman,io,s02,p-core only,performance,1,freq,30,0.08766269939660808,calculado
+huffman,io,s03,p-core pinned,performance,1,freq,30,-0.6649610678531703,calculado
+huffman,io,s04,e-core only,performance,1,freq,30,-0.3881931299351897,calculado
+huffman,io,s05,e-core pinned,performance,1,freq,30,-0.5072866868636201,calculado
+huffman,io,s01,linux-scheduler,powersave,1,freq,30,-0.30222735888428914,calculado
+huffman,io,s02,p-core only,powersave,1,freq,30,0.08146912780639685,calculado
+huffman,io,s03,p-core pinned,powersave,1,freq,30,-0.892324805339266,calculado
+huffman,io,s04,e-core only,powersave,1,freq,30,-0.43245740175370956,calculado
+huffman,io,s05,e-core pinned,powersave,1,freq,30,-0.5119590642426274,calculado
+huffman,io,s01,linux-scheduler,performance,2,freq,30,0.2229887739685847,calculado
+huffman,io,s02,p-core only,performance,2,freq,30,-0.3023826628026227,calculado
+huffman,io,s03,p-core pinned,performance,2,freq,30,-0.1412680756395996,calculado
+huffman,io,s04,e-core only,performance,2,freq,30,0.3192883710588715,calculado
+huffman,io,s05,e-core pinned,performance,2,freq,30,0.050055617352614046,calculado
+huffman,io,s01,linux-scheduler,powersave,2,freq,30,0.2926123792959269,calculado
+huffman,io,s02,p-core only,powersave,2,freq,30,-0.042491657397107856,calculado
+huffman,io,s03,p-core pinned,powersave,2,freq,30,0.11279199110122358,calculado
+huffman,io,s04,e-core only,powersave,2,freq,30,0.04964382229123794,calculado
+huffman,io,s05,e-core pinned,powersave,2,freq,30,-0.44587829845381344,calculado
+huffman,io,s01,linux-scheduler,performance,4,freq,30,-0.06297285425151886,calculado
+huffman,io,s02,p-core only,performance,4,freq,30,-0.052549564375124425,calculado
+huffman,io,s03,p-core pinned,performance,4,freq,30,-0.2146829810901001,calculado
+huffman,io,s04,e-core only,performance,4,freq,30,-0.3047824453696677,calculado
+huffman,io,s05,e-core pinned,performance,4,freq,30,-0.06251390433815351,calculado
+huffman,io,s01,linux-scheduler,powersave,4,freq,30,-0.11570983820067067,calculado
+huffman,io,s02,p-core only,powersave,4,freq,30,0.1435406778540291,calculado
+huffman,io,s03,p-core pinned,powersave,4,freq,30,-0.3263989340477767,calculado
+huffman,io,s04,e-core only,powersave,4,freq,30,0.013352621195723622,calculado
+huffman,io,s05,e-core pinned,powersave,4,freq,30,-0.48476084538375996,calculado
+huffman,io,s01,linux-scheduler,performance,8,freq,30,0.26396619574918645,calculado
+huffman,io,s02,p-core only,performance,8,freq,30,0.007346395226954514,calculado
+huffman,io,s03,p-core pinned,performance,8,freq,30,0.16974416017797556,calculado
+huffman,io,s04,e-core only,performance,8,freq,30,0.06205017802622696,calculado
+huffman,io,s05,e-core pinned,performance,8,freq,30,-0.40333704115684094,calculado
+huffman,io,s01,linux-scheduler,powersave,8,freq,30,-0.4768580447385332,calculado
+huffman,io,s02,p-core only,powersave,8,freq,30,-0.03671970828823998,calculado
+huffman,io,s03,p-core pinned,powersave,8,freq,30,-0.2502780867630702,calculado
+huffman,io,s04,e-core only,powersave,8,freq,30,-0.3665517930044641,calculado
+huffman,io,s05,e-core pinned,powersave,8,freq,30,-0.140393815531116,calculado
+huffman,io,s01,linux-scheduler,performance,1,migr,30,0.2554334239908189,calculado
+huffman,io,s02,p-core only,performance,1,migr,30,0.15302383684891907,calculado
+huffman,io,s03,p-core pinned,performance,1,migr,30,,metrica_constante
+huffman,io,s04,e-core only,performance,1,migr,30,0.14127803715729975,calculado
+huffman,io,s05,e-core pinned,performance,1,migr,30,,metrica_constante
+huffman,io,s01,linux-scheduler,powersave,1,migr,30,-0.031661171230276,calculado
+huffman,io,s02,p-core only,powersave,1,migr,30,0.43779670353222677,calculado
+huffman,io,s03,p-core pinned,powersave,1,migr,30,,metrica_constante
+huffman,io,s04,e-core only,powersave,1,migr,30,0.34869272098663445,calculado
+huffman,io,s05,e-core pinned,powersave,1,migr,30,,metrica_constante
+huffman,io,s01,linux-scheduler,performance,2,migr,30,0.23878715070653275,calculado
+huffman,io,s02,p-core only,performance,2,migr,30,0.0911625396267408,calculado
+huffman,io,s03,p-core pinned,performance,2,migr,30,,metrica_constante
+huffman,io,s04,e-core only,performance,2,migr,30,0.09021892035081969,calculado
+huffman,io,s05,e-core pinned,performance,2,migr,30,,metrica_constante
+huffman,io,s01,linux-scheduler,powersave,2,migr,30,0.36557953880354616,calculado
+huffman,io,s02,p-core only,powersave,2,migr,30,0.16875094589717293,calculado
+huffman,io,s03,p-core pinned,powersave,2,migr,30,,metrica_constante
+huffman,io,s04,e-core only,powersave,2,migr,30,-0.026855121458100543,calculado
+huffman,io,s05,e-core pinned,powersave,2,migr,30,,metrica_constante
+huffman,io,s01,linux-scheduler,performance,4,migr,30,-0.5289023805368994,calculado
+huffman,io,s02,p-core only,performance,4,migr,30,0.26108287968167787,calculado
+huffman,io,s03,p-core pinned,performance,4,migr,30,,metrica_constante
+huffman,io,s04,e-core only,performance,4,migr,30,0.20713108499163516,calculado
+huffman,io,s05,e-core pinned,performance,4,migr,30,0.03218125949163388,calculado
+huffman,io,s01,linux-scheduler,powersave,4,migr,30,-0.07670887343803487,calculado
+huffman,io,s02,p-core only,powersave,4,migr,30,-0.2154995430888351,calculado
+huffman,io,s03,p-core pinned,powersave,4,migr,30,,metrica_constante
+huffman,io,s04,e-core only,powersave,4,migr,30,0.21557994703672398,calculado
+huffman,io,s05,e-core pinned,powersave,4,migr,30,,metrica_constante
+huffman,io,s01,linux-scheduler,performance,8,migr,30,0.01158646685619022,calculado
+huffman,io,s02,p-core only,performance,8,migr,30,0.09776199096534614,calculado
+huffman,io,s03,p-core pinned,performance,8,migr,30,,metrica_constante
+huffman,io,s04,e-core only,performance,8,migr,30,0.140578569334819,calculado
+huffman,io,s05,e-core pinned,performance,8,migr,30,,metrica_constante
+huffman,io,s01,linux-scheduler,powersave,8,migr,30,0.5032305675775686,calculado
+huffman,io,s02,p-core only,powersave,8,migr,30,0.260181923562538,calculado
+huffman,io,s03,p-core pinned,powersave,8,migr,30,,metrica_constante
+huffman,io,s04,e-core only,powersave,8,migr,30,-0.11940309173155232,calculado
+huffman,io,s05,e-core pinned,powersave,8,migr,30,,metrica_constante

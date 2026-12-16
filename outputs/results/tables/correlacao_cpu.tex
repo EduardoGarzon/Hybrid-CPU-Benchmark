@@ -1,0 +1,23 @@
+\begin{table}[H]
+\centering
+\caption{Correlação de Spearman ($\rho$) entre o tempo de execução e as demais métricas, calculada com as 30 execuções de cada configuração dos programas \textit{CPU-bound}. Para cada programa: mediana de $\rho$ entre as configurações e número de configurações com $|\rho| \geq 0{,}60$ / número de configurações em que $\rho$ pôde ser calculado}
+\label{tab:correlacao-cpu}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{l|l|rrrrrrr}
+\hline
+ & & \multicolumn{7}{c}{Tempo de execução $\times$} \\
+Programa & & Energia & IPC P & IPC E & \textit{Miss} P & \textit{Miss} E & Freq. & Migr. \\
+\hline
+ & Mediana de $\rho$ & 0,16 & -0,50 & -0,45 & -0,01 & 0,12 & -0,39 & 0,09 \\
+\raisebox{0.5\normalbaselineskip}[0pt][0pt]{\textbf{Molecular Dynamics}} & $|\rho| \geq 0{,}60$ & 3/40 & 9/24 & 7/24 & 1/24 & 0/24 & 14/40 & 4/24 \\
+\hline
+ & Mediana de $\rho$ & 0,22 & -0,27 & -0,15 & 0,05 & 0,08 & -0,24 & 0,18 \\
+\raisebox{0.5\normalbaselineskip}[0pt][0pt]{\textbf{Mandelbrot}} & $|\rho| \geq 0{,}60$ & 4/40 & 3/24 & 1/24 & 2/24 & 0/24 & 11/40 & 2/24 \\
+\hline
+ & Mediana de $\rho$ & 0,67 & -0,72 & -0,92 & 0,75 & 0,21 & -0,38 & 0,08 \\
+\raisebox{0.5\normalbaselineskip}[0pt][0pt]{\textbf{LU Decomposition}} & $|\rho| \geq 0{,}60$ & 25/40 & 15/24 & 15/24 & 15/24 & 2/24 & 13/40 & 2/24 \\
+\hline
+\end{tabular}
+\legend{Fonte: Elaborado pelo autor.}
+\end{table}

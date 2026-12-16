@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+
+# Binários gerados ao compilar os programas (ver README)
+applications/cpu_bound/lu_decomposition/c_lu
+applications/cpu_bound/mandelbrot/c_mandel_grid
+applications/cpu_bound/molecular_dynamics/c_md
+applications/memory_bound/bfs/c_bfs
+applications/memory_bound/jacobi/c_jacobi
+applications/memory_bound/spmv/c_spmv
+applications/io_bound/parallel_grep/c_io_grep
+applications/io_bound/huffman_io_pipeline/c_io_huffman
+applications/io_bound/external_merge_sort/c_io_merge_sort
+applications/io_bound/file_generator/gen_file
+
+# Matrizes de entrada (baixadas da SuiteSparse Matrix Collection; ver README)
+*.mtx
+
+# Biblioteca OmpSCR compilada (ver README); mantém só a pasta
+ompscr/lib/*
+!ompscr/lib/.gitkeep
+
+# Arquivos de entrada e saída dos programas I/O-bound; mantém só as pastas
+io_data/**
+!io_data/**/
+!io_data/**/.gitkeep
+
+# Resultados gerados pelos scripts; mantém só a pasta e os resultados do TCC
+# (outputs/results: tabelas e gráficos gerados pelo analyze)
+outputs/*
+!outputs/.gitkeep
+!outputs/results/

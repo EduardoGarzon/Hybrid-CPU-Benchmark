@@ -1,0 +1,52 @@
+\begin{table}[H]
+\centering
+\caption{IPC por cenário e número de \textit{threads} dos programas \textit{I/O-bound}: média (CV em \%)}
+\label{tab:ipc-io}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{lll|rrrr}
+\hline
+Programa & \textit{Governor} & Cenário & 1 \textit{thread} & 2 \textit{threads} & 4 \textit{threads} & 8 \textit{threads} \\
+\hline
+External Merge Sort & performance & Linux Scheduler (P) & 1,31 (0,2) & 1,26 (0,1) & 1,26 (0,2) & 1,26 (0,2) \\
+ &  & P-cores Only & 1,31 (0,1) & 1,26 (0,1) & 1,25 (0,1) & 1,25 (0,3) \\
+ &  & P-cores Pinned & 1,32 (0,1) & 1,26 (0,3) & 1,25 (0,1) & 1,25 (0,3) \\
+ &  & Linux Scheduler (E)* & 0,63 (14,4) & 0,61 (11,0) & 0,58 (6,7) & 0,59 (5,2) \\
+ &  & E-cores Only & 1,26 (0,2) & 1,22 (0,2) & 1,22 (0,3) & 1,21 (0,4) \\
+ &  & E-cores Pinned & 1,26 (0,1) & 1,22 (0,1) & 1,19 (0,4) & 1,19 (0,4) \\
+ & powersave & Linux Scheduler (P) & 1,35 (0,1) & 1,29 (0,1) & 1,29 (0,1) & 1,29 (0,2) \\
+ &  & P-cores Only & 1,35 (0,1) & 1,28 (0,1) & 1,28 (0,1) & 1,28 (0,1) \\
+ &  & P-cores Pinned & 1,34 (0,2) & 1,28 (0,1) & 1,28 (0,1) & 1,28 (0,1) \\
+ &  & Linux Scheduler (E)* & 0,85 (9,2) & 0,70 (7,6) & 0,69 (8,1) & 0,66 (3,9) \\
+ &  & E-cores Only & 1,28 (0,2) & 1,24 (0,2) & 1,23 (0,4) & 1,22 (0,4) \\
+ &  & E-cores Pinned & 1,28 (0,2) & 1,23 (0,2) & 1,21 (0,2) & 1,21 (0,2) \\
+\hline
+Parallel Grep & performance & Linux Scheduler (P) & 1,08 (2,1) & 0,99 (1,2) & 0,73 (1,2) & 0,38 (1,6) \\
+ &  & P-cores Only & 1,07 (2,0) & 0,99 (0,9) & 0,73 (0,9) & 0,38 (1,3) \\
+ &  & P-cores Pinned & 1,10 (1,0) & 1,04 (0,9) & 0,74 (0,8) & 0,38 (2,0) \\
+ &  & Linux Scheduler (E)* & 0,44 (1,3) & 0,44 (1,8) & 0,44 (2,2) & 0,38 (3,9) \\
+ &  & E-cores Only & 0,73 (1,4) & 0,70 (7,9) & 0,61 (6,6) & 0,34 (5,7) \\
+ &  & E-cores Pinned & 0,75 (0,3) & 0,59 (0,7) & 0,45 (0,4) & 0,23 (0,4) \\
+ & powersave & Linux Scheduler (P) & 1,45 (0,3) & 1,40 (0,3) & 1,25 (0,6) & 0,66 (1,3) \\
+ &  & P-cores Only & 1,45 (0,3) & 1,40 (0,4) & 1,24 (0,7) & 0,66 (0,8) \\
+ &  & P-cores Pinned & 1,41 (0,5) & 1,41 (0,4) & 1,24 (0,6) & 0,67 (0,7) \\
+ &  & Linux Scheduler (E)* & 0,70 (6,1) & 0,67 (3,4) & 0,66 (3,2) & 0,53 (9,4) \\
+ &  & E-cores Only & 0,84 (1,5) & 0,80 (6,9) & 0,73 (9,1) & 0,53 (4,4) \\
+ &  & E-cores Pinned & 0,86 (0,7) & 0,69 (0,4) & 0,48 (0,6) & 0,39 (2,0) \\
+\hline
+Huffman & performance & Linux Scheduler (P) & 3,44 (0,1) & 3,44 (0,1) & 3,44 (0,1) & 3,44 (0,1) \\
+ &  & P-cores Only & 3,41 (0,1) & 3,41 (0,1) & 3,41 (0,1) & 3,41 (0,1) \\
+ &  & P-cores Pinned & 3,42 (0,1) & 3,42 (0,1) & 3,41 (0,1) & 3,41 (0,1) \\
+ &  & Linux Scheduler (E)* & 1,44 (0,5) & 1,45 (0,6) & 1,44 (0,4) & 1,43 (0,5) \\
+ &  & E-cores Only & 2,85 (0,1) & 2,85 (0,1) & 2,85 (0,1) & 2,85 (0,1) \\
+ &  & E-cores Pinned & 2,85 (0,1) & 2,85 (0,1) & 2,85 (0,1) & 2,85 (0,1) \\
+ & powersave & Linux Scheduler (P) & 3,49 (0,1) & 3,49 (0,0) & 3,49 (0,0) & 3,48 (0,1) \\
+ &  & P-cores Only & 3,48 (0,0) & 3,48 (0,0) & 3,48 (0,0) & 3,46 (0,0) \\
+ &  & P-cores Pinned & 3,48 (0,0) & 3,47 (0,1) & 3,47 (0,0) & 3,47 (0,1) \\
+ &  & Linux Scheduler (E)* & 1,74 (2,2) & 1,69 (1,3) & 1,69 (0,7) & 1,64 (1,1) \\
+ &  & E-cores Only & 2,88 (0,1) & 2,88 (0,1) & 2,88 (0,1) & 2,87 (0,1) \\
+ &  & E-cores Pinned & 2,88 (0,1) & 2,88 (0,1) & 2,88 (0,1) & 2,88 (0,1) \\
+\hline
+\end{tabular}
+\legend{Fonte: Elaborado pelo autor. * Linux Scheduler (E): contadores da PMU de E-cores, estimados pelo \texttt{perf} por extrapolação a partir do curto tempo que as \textit{threads} passam em E-cores.}
+\end{table}

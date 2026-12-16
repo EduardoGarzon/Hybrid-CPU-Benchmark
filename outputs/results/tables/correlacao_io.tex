@@ -1,0 +1,23 @@
+\begin{table}[H]
+\centering
+\caption{Correlação de Spearman ($\rho$) entre o tempo de execução e as demais métricas, calculada com as 30 execuções de cada configuração dos programas \textit{I/O-bound}. Para cada programa: mediana de $\rho$ entre as configurações e número de configurações com $|\rho| \geq 0{,}60$ / número de configurações em que $\rho$ pôde ser calculado}
+\label{tab:correlacao-io}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{l|l|rrrrrrr}
+\hline
+ & & \multicolumn{7}{c}{Tempo de execução $\times$} \\
+Programa & & Energia & IPC P & IPC E & \textit{Miss} P & \textit{Miss} E & Freq. & Migr. \\
+\hline
+ & Mediana de $\rho$ & 0,24 & 0,04 & 0,10 & -0,13 & -0,04 & -0,22 & 0,05 \\
+\raisebox{0.5\normalbaselineskip}[0pt][0pt]{\textbf{External Merge Sort}} & $|\rho| \geq 0{,}60$ & 8/40 & 0/24 & 3/24 & 0/24 & 2/24 & 7/40 & 2/28 \\
+\hline
+ & Mediana de $\rho$ & 0,16 & -0,55 & -0,41 & 0,09 & -0,07 & -0,29 & 0,17 \\
+\raisebox{0.5\normalbaselineskip}[0pt][0pt]{\textbf{Parallel Grep}} & $|\rho| \geq 0{,}60$ & 10/40 & 9/24 & 10/24 & 4/24 & 4/24 & 5/40 & 1/26 \\
+\hline
+ & Mediana de $\rho$ & 0,28 & 0,03 & -0,05 & -0,08 & -0,01 & -0,13 & 0,14 \\
+\raisebox{0.5\normalbaselineskip}[0pt][0pt]{\textbf{Huffman}} & $|\rho| \geq 0{,}60$ & 1/40 & 0/24 & 0/24 & 0/24 & 0/24 & 2/40 & 0/25 \\
+\hline
+\end{tabular}
+\legend{Fonte: Elaborado pelo autor.}
+\end{table}

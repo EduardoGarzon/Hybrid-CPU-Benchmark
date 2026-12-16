@@ -1,0 +1,32 @@
+\begin{table}[H]
+\centering
+\caption{Tempo com 1 \textit{thread} ($T_1$, base do \textit{speedup}), \textit{speedup} ($S_n$) e eficiência com 8 \textit{threads} ($E_8$) dos programas \textit{memory-bound}}
+\label{tab:speedup-mem}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llccccc|ccccc}
+\hline
+ & & \multicolumn{5}{c}{performance} & \multicolumn{5}{c}{powersave} \\
+Programa & Cenário & $T_1$ (s) & $S_2$ & $S_4$ & $S_8$ & $E_8$ & $T_1$ (s) & $S_2$ & $S_4$ & $S_8$ & $E_8$ \\
+\hline
+SpMV & Linux Scheduler & 159,5 & 1,94 & 2,70 & 5,18 & 0,65 & 183,6 & 1,92 & 3,60 & 6,66 & 0,83 \\
+ & P-cores Only & 159,4 & 1,94 & 2,56 & 5,33 & 0,67 & 181,3 & 1,87 & 3,53 & 6,65 & 0,83 \\
+ & P-cores Pinned & 159,9 & 1,93 & 3,01 & 5,50 & 0,69 & 180,1 & 1,93 & 3,64 & 6,61 & 0,83 \\
+ & E-cores Only & 404,6 & 1,72 & 3,61 & 6,17 & 0,77 & 451,0 & 1,87 & 3,42 & 6,65 & 0,83 \\
+ & E-cores Pinned & 396,6 & 1,43 & 2,50 & 4,77 & 0,60 & 444,8 & 1,41 & 2,44 & 4,76 & 0,59 \\
+\hline
+Jacobi & Linux Scheduler & 124,9 & 1,39 & 1,75 & 1,97 & 0,25 & 149,4 & 1,70 & 2,30 & 2,66 & 0,33 \\
+ & P-cores Only & 128,3 & 1,42 & 1,80 & 2,03 & 0,25 & 149,3 & 1,70 & 2,30 & 2,66 & 0,33 \\
+ & P-cores Pinned & 126,0 & 1,48 & 1,78 & 1,99 & 0,25 & 149,9 & 1,71 & 2,35 & 2,68 & 0,33 \\
+ & E-cores Only & 303,5 & 1,84 & 2,86 & 3,30 & 0,41 & 366,5 & 1,88 & 2,92 & 3,79 & 0,47 \\
+ & E-cores Pinned & 302,1 & 1,34 & 2,14 & 3,28 & 0,41 & 364,7 & 1,36 & 2,10 & 3,72 & 0,47 \\
+\hline
+BFS & Linux Scheduler & 130,6 & 0,77 & 0,68 & 0,64 & 0,08 & 181,6 & 0,72 & 0,81 & 0,83 & 0,10 \\
+ & P-cores Only & 130,6 & 0,77 & 0,68 & 0,64 & 0,08 & 181,6 & 0,72 & 0,81 & 0,83 & 0,10 \\
+ & P-cores Pinned & 137,3 & 0,73 & 0,72 & 0,69 & 0,09 & 187,6 & 0,69 & 0,79 & 0,84 & 0,11 \\
+ & E-cores Only & 197,3 & 0,78 & 0,90 & 0,91 & 0,11 & 216,5 & 0,78 & 0,89 & 0,90 & 0,11 \\
+ & E-cores Pinned & 197,2 & 0,84 & 0,89 & 0,93 & 0,12 & 215,9 & 0,82 & 0,91 & 0,92 & 0,12 \\
+\hline
+\end{tabular}
+\legend{Fonte: Elaborado pelo autor.}
+\end{table}

@@ -1,0 +1,22 @@
+programa,par,mediana_rho,n_fortes,n_calculadas,n_base,n_indefinidas
+Molecular Dynamics,Tempo x Energia,0.15550611790878754,3,40,40,0
+Molecular Dynamics,Tempo x IPC P,-0.5014460511679644,9,24,24,0
+Molecular Dynamics,Tempo x IPC E,-0.4462736373748611,7,24,24,0
+Molecular Dynamics,Tempo x \textit{Miss} P,-0.014238042269187998,1,24,24,0
+Molecular Dynamics,Tempo x \textit{Miss} E,0.12124582869855399,0,24,24,0
+Molecular Dynamics,Tempo x Freq.,-0.3863700277149561,14,40,40,0
+Molecular Dynamics,Tempo x Migr.,0.09238820233657793,4,24,40,16
+Mandelbrot,Tempo x Energia,0.2151279199110122,4,40,40,0
+Mandelbrot,Tempo x IPC P,-0.26629588431590656,3,24,24,0
+Mandelbrot,Tempo x IPC E,-0.15194660734149057,1,24,24,0
+Mandelbrot,Tempo x \textit{Miss} P,0.05139043381535041,2,24,24,0
+Mandelbrot,Tempo x \textit{Miss} E,0.07808676307007789,0,24,24,0
+Mandelbrot,Tempo x Freq.,-0.23546833194889544,11,40,40,0
+Mandelbrot,Tempo x Migr.,0.18128010610260958,2,24,40,16
+LU Decomposition,Tempo x Energia,0.6734149054505008,25,40,40,0
+LU Decomposition,Tempo x IPC P,-0.7176863181312569,15,24,24,0
+LU Decomposition,Tempo x IPC E,-0.9236929922135708,15,24,24,0
+LU Decomposition,Tempo x \textit{Miss} P,0.7479421579532816,15,24,24,0
+LU Decomposition,Tempo x \textit{Miss} E,0.20578420467185768,2,24,24,0
+LU Decomposition,Tempo x Freq.,-0.3846371711583315,13,40,40,0
+LU Decomposition,Tempo x Migr.,0.0801963665366419,2,24,40,16

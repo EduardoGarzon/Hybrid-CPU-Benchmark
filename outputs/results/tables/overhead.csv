@@ -1,0 +1,50 @@
+classe,programa,sessao,condicao,runs,tempo_medio_s,cv_pct,overhead_pct,overhead_pct_mediana,entra_no_maximo
+CPU-bound,Molecular Dynamics,overhead_md,limpo,15,89.104,0.02,,,False
+CPU-bound,Molecular Dynamics,overhead_md,turbostat,15,89.291,0.35,0.21,0.02,True
+CPU-bound,Molecular Dynamics,overhead_md,powercap,15,89.181,0.2,0.09,0.01,True
+CPU-bound,Molecular Dynamics,overhead_md,perf,15,89.334,0.32,0.26,0.09,True
+CPU-bound,Molecular Dynamics,overhead_md,all,15,89.134,0.07,0.03,0.02,True
+CPU-bound,Mandelbrot,overhead_cpu,limpo,15,76.491,0.02,,,False
+CPU-bound,Mandelbrot,overhead_cpu,turbostat,15,76.5,0.02,0.01,0.01,True
+CPU-bound,Mandelbrot,overhead_cpu,powercap,15,76.497,0.02,0.01,0.01,True
+CPU-bound,Mandelbrot,overhead_cpu,perf,15,76.532,0.02,0.05,0.05,True
+CPU-bound,Mandelbrot,overhead_cpu,all,15,76.531,0.02,0.05,0.05,True
+CPU-bound,LU Decomposition,overhead_cpu,limpo,15,47.061,0.93,,,False
+CPU-bound,LU Decomposition,overhead_cpu,turbostat,15,46.905,0.97,-0.33,-1.73,True
+CPU-bound,LU Decomposition,overhead_cpu,powercap,15,46.994,0.95,-0.14,-1.62,True
+CPU-bound,LU Decomposition,overhead_cpu,perf,15,46.961,0.9,-0.21,-1.48,True
+CPU-bound,LU Decomposition,overhead_cpu,all,15,47.154,0.95,0.2,0.07,True
+Memory-bound,SpMV,overhead_mem,limpo,15,166.82,0.42,,,False
+Memory-bound,SpMV,overhead_mem,turbostat,15,166.458,0.36,-0.22,-0.15,True
+Memory-bound,SpMV,overhead_mem,powercap,15,166.648,0.22,-0.1,-0.0,True
+Memory-bound,SpMV,overhead_mem,perf,15,166.697,0.52,-0.07,-0.06,True
+Memory-bound,SpMV,overhead_mem,all,15,167.086,0.23,0.16,0.21,True
+Memory-bound,Jacobi,overhead_mem,limpo,15,130.879,0.36,,,False
+Memory-bound,Jacobi,overhead_mem,turbostat,15,130.897,0.12,0.01,0.13,True
+Memory-bound,Jacobi,overhead_mem,powercap,15,130.902,0.11,0.02,0.14,True
+Memory-bound,Jacobi,overhead_mem,perf,15,130.813,0.15,-0.05,0.09,True
+Memory-bound,Jacobi,overhead_mem,all,15,130.874,0.13,-0.0,0.09,True
+Memory-bound,BFS,overhead_mem,limpo,15,144.86,0.54,,,False
+Memory-bound,BFS,overhead_mem,turbostat,15,144.824,0.7,-0.02,-0.13,True
+Memory-bound,BFS,overhead_mem,powercap,15,145.143,1.02,0.2,-0.15,True
+Memory-bound,BFS,overhead_mem,perf,15,145.108,0.62,0.17,0.19,True
+Memory-bound,BFS,overhead_mem,all,15,145.146,0.66,0.2,0.16,True
+I/O-bound,External Merge Sort,overhead_io,limpo,15,129.646,0.99,,,False
+I/O-bound,External Merge Sort,overhead_io,turbostat,15,124.297,1.07,-4.13,-4.06,False
+I/O-bound,External Merge Sort,overhead_io,powercap,15,124.887,2.03,-3.67,-4.04,False
+I/O-bound,External Merge Sort,overhead_io,perf,15,125.956,2.03,-2.85,-3.28,False
+I/O-bound,External Merge Sort,overhead_io,all,15,125.795,2.05,-2.97,-3.39,False
+I/O-bound,Parallel Grep,overhead_io,limpo,15,79.121,0.64,,,False
+I/O-bound,Parallel Grep,overhead_io,turbostat,15,80.219,2.16,1.39,0.79,False
+I/O-bound,Parallel Grep,overhead_io,powercap,15,82.374,2.19,4.11,5.09,False
+I/O-bound,Parallel Grep,overhead_io,perf,15,81.505,2.65,3.01,5.08,False
+I/O-bound,Parallel Grep,overhead_io,all,15,80.156,2.48,1.31,-0.22,False
+I/O-bound,Huffman,overhead_io,limpo,15,101.042,7.44,,,False
+I/O-bound,Huffman,overhead_io,turbostat,15,106.986,4.58,5.88,14.09,False
+I/O-bound,Huffman,overhead_io,powercap,15,101.271,7.52,0.23,1.39,False
+I/O-bound,Huffman,overhead_io,perf,15,103.586,7.19,2.52,13.97,False
+I/O-bound,Huffman,overhead_io,all,15,107.464,4.82,6.36,14.34,False
+CPU-bound e Memory-bound,maior valor absoluto,,turbostat,,,,0.33,,
+CPU-bound e Memory-bound,maior valor absoluto,,powercap,,,,0.2,,
+CPU-bound e Memory-bound,maior valor absoluto,,perf,,,,0.26,,
+CPU-bound e Memory-bound,maior valor absoluto,,all,,,,0.2,,

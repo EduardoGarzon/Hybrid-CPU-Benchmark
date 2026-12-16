@@ -1,0 +1,22 @@
+programa,par,mediana_rho,n_fortes,n_calculadas,n_base,n_indefinidas
+External Merge Sort,Tempo x Energia,0.24404894327030038,8,40,40,0
+External Merge Sort,Tempo x IPC P,0.04271412680756393,0,24,24,0
+External Merge Sort,Tempo x IPC E,0.10166852057842046,3,24,24,0
+External Merge Sort,Tempo x \textit{Miss} P,-0.13370411568409346,0,24,24,0
+External Merge Sort,Tempo x \textit{Miss} E,-0.0413793103448276,2,24,24,0
+External Merge Sort,Tempo x Freq.,-0.21884735744299924,7,40,40,0
+External Merge Sort,Tempo x Migr.,0.04529917503571948,2,28,40,12
+Parallel Grep,Tempo x Energia,0.16373748609566183,10,40,40,0
+Parallel Grep,Tempo x IPC P,-0.5483870967741936,9,24,24,0
+Parallel Grep,Tempo x IPC E,-0.41223581757508343,10,24,24,0
+Parallel Grep,Tempo x \textit{Miss} P,0.09365962180200224,4,24,24,0
+Parallel Grep,Tempo x \textit{Miss} E,-0.07119021134593993,4,24,24,0
+Parallel Grep,Tempo x Freq.,-0.2912124582869855,5,40,40,0
+Parallel Grep,Tempo x Migr.,0.1715860853323839,1,26,40,14
+Huffman,Tempo x Energia,0.27830923248053396,1,40,40,0
+Huffman,Tempo x IPC P,0.027586206896551755,0,24,24,0
+Huffman,Tempo x IPC E,-0.05250278086763071,0,24,24,0
+Huffman,Tempo x \textit{Miss} P,-0.07586206896551725,0,24,24,0
+Huffman,Tempo x \textit{Miss} E,-0.014682981090100114,0,24,24,0
+Huffman,Tempo x Freq.,-0.12805182686589334,2,40,40,0
+Huffman,Tempo x Migr.,0.14127803715729975,0,25,40,15

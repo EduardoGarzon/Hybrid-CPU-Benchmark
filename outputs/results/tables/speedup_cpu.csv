@@ -1,0 +1,16 @@
+programa,cenario,performance_T1_s,performance_S2,performance_S4,performance_S8,performance_E8,powersave_T1_s,powersave_S2,powersave_S4,powersave_S8,powersave_E8
+Molecular Dynamics,Linux Scheduler,83.1,1.89,3.64,6.75,0.84,105.5,2.0,4.01,7.86,0.98
+Molecular Dynamics,P-cores Only,82.1,1.87,3.52,6.69,0.84,105.1,1.99,3.99,7.9,0.99
+Molecular Dynamics,P-cores Pinned,79.5,1.78,3.5,6.56,0.82,104.9,2.0,3.98,7.87,0.98
+Molecular Dynamics,E-cores Only,181.2,2.0,3.98,7.14,0.89,199.3,2.0,3.98,7.93,0.99
+Molecular Dynamics,E-cores Pinned,181.5,1.99,3.98,7.74,0.97,199.5,2.0,3.98,7.92,0.99
+Mandelbrot,Linux Scheduler,72.8,1.99,2.15,3.35,0.42,109.3,1.99,2.22,3.63,0.45
+Mandelbrot,P-cores Only,72.8,2.0,2.2,3.33,0.42,109.5,1.99,2.23,3.64,0.45
+Mandelbrot,P-cores Pinned,76.7,2.0,2.22,3.49,0.44,109.4,2.0,2.22,3.63,0.45
+Mandelbrot,E-cores Only,110.3,2.0,2.22,3.63,0.45,121.5,2.0,2.22,3.63,0.45
+Mandelbrot,E-cores Pinned,110.6,2.0,2.22,3.63,0.45,121.6,2.0,2.22,3.63,0.45
+LU Decomposition,Linux Scheduler,47.3,1.69,1.78,1.92,0.24,54.9,1.82,1.87,2.27,0.28
+LU Decomposition,P-cores Only,47.2,1.69,1.73,1.89,0.24,54.9,1.83,2.31,2.52,0.32
+LU Decomposition,P-cores Pinned,47.7,1.71,1.78,1.92,0.24,54.9,1.82,2.32,2.51,0.31
+LU Decomposition,E-cores Only,76.8,1.78,2.5,2.75,0.34,85.8,1.79,2.69,2.98,0.37
+LU Decomposition,E-cores Pinned,76.8,1.26,1.9,2.83,0.35,84.8,1.19,1.77,3.01,0.38

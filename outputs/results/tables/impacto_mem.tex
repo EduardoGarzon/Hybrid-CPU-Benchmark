@@ -1,0 +1,32 @@
+\begin{table}[H]
+\centering
+\caption{Configurações de menor tempo, de menor energia e de menor EDP dos programas \textit{memory-bound}; $\Delta$T e $\Delta$E em relação à base serial (Linux Scheduler, 1 \textit{thread}, \texttt{performance}). Tempo e energia: média (CV em \%); EDP: energia média $\times$ tempo médio, em kJ$\cdot$s}
+\label{tab:impacto-mem}
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{llll|rr|rr|r}
+\hline
+Critério & Cenário & \textit{Thr.} & \textit{Governor} & Tempo & Energia & $\Delta$T & $\Delta$E & EDP \\
+ & & & & (s) & (kJ) & (\%) & (\%) & (kJ$\cdot$s) \\
+\hline
+\multicolumn{9}{l}{\textbf{SpMV}} \\
+Base & Linux Scheduler & 1 & performance & 159,5 (1,2) & 8,29 (1,4) & -- & -- & 1322,55 \\
+Menor tempo & P-cores Only & 8 & powersave & 27,3 (0,9) & 1,73 (0,7) & -82,9 & -79,1 & 47,28 \\
+Menor energia & P-cores Pinned & 8 & powersave & 27,3 (1,6) & 1,73 (0,8) & -82,9 & -79,1 & 47,24 \\
+Menor EDP & P-cores Pinned & 8 & powersave & 27,3 (1,6) & 1,73 (0,8) & -82,9 & -79,1 & 47,24 \\
+\hline
+\multicolumn{9}{l}{\textbf{Jacobi}} \\
+Base & Linux Scheduler & 1 & performance & 124,9 (2,2) & 6,68 (2,9) & -- & -- & 833,68 \\
+Menor tempo & P-cores Pinned & 8 & powersave & 56,0 (0,6) & 2,13 (2,6) & -55,1 & -68,0 & 119,62 \\
+Menor energia & P-cores Pinned & 4 & powersave & 63,9 (0,3) & 1,78 (0,8) & -48,8 & -73,4 & 113,42 \\
+Menor EDP & P-cores Pinned & 4 & powersave & 63,9 (0,3) & 1,78 (0,8) & -48,8 & -73,4 & 113,42 \\
+\hline
+\multicolumn{9}{l}{\textbf{BFS}} \\
+Base & Linux Scheduler & 1 & performance & 130,6 (0,4) & 6,08 (0,4) & -- & -- & 794,18 \\
+Menor tempo & Linux Scheduler & 1 & performance & 130,6 (0,4) & 6,08 (0,4) & 0,0 & 0,0 & 794,18 \\
+Menor energia & P-cores Only & 1 & powersave & 181,6 (0,7) & 2,24 (0,6) & 39,1 & -63,2 & 406,62 \\
+Menor EDP & Linux Scheduler & 1 & powersave & 181,6 (0,6) & 2,24 (0,6) & 39,1 & -63,2 & 406,59 \\
+\hline
+\end{tabular}
+\legend{Fonte: Elaborado pelo autor.}
+\end{table}

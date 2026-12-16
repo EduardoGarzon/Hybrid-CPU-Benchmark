@@ -1,0 +1,224 @@
+programa,cenario,governor,threads,item,pct_amostras,n_amostras
+Molecular Dynamics,E-cores Only,performance,1,R,100.0,180
+Molecular Dynamics,E-cores Only,performance,1,S,0.0,180
+Molecular Dynamics,E-cores Only,performance,1,D,0.0,180
+Molecular Dynamics,E-cores Only,performance,2,R,100.0,180
+Molecular Dynamics,E-cores Only,performance,2,S,0.0,180
+Molecular Dynamics,E-cores Only,performance,2,D,0.0,180
+Molecular Dynamics,E-cores Only,performance,4,R,98.88888888888889,180
+Molecular Dynamics,E-cores Only,performance,4,S,1.1111111111111112,180
+Molecular Dynamics,E-cores Only,performance,4,D,0.0,180
+Molecular Dynamics,E-cores Only,performance,8,R,100.0,208
+Molecular Dynamics,E-cores Only,performance,8,S,0.0,208
+Molecular Dynamics,E-cores Only,performance,8,D,0.0,208
+Molecular Dynamics,E-cores Only,powersave,1,R,100.0,198
+Molecular Dynamics,E-cores Only,powersave,1,S,0.0,198
+Molecular Dynamics,E-cores Only,powersave,1,D,0.0,198
+Molecular Dynamics,E-cores Only,powersave,2,R,100.0,198
+Molecular Dynamics,E-cores Only,powersave,2,S,0.0,198
+Molecular Dynamics,E-cores Only,powersave,2,D,0.0,198
+Molecular Dynamics,E-cores Only,powersave,4,R,99.48979591836735,196
+Molecular Dynamics,E-cores Only,powersave,4,S,0.5102040816326531,196
+Molecular Dynamics,E-cores Only,powersave,4,D,0.0,196
+Molecular Dynamics,E-cores Only,powersave,8,R,99.0,200
+Molecular Dynamics,E-cores Only,powersave,8,S,1.0,200
+Molecular Dynamics,E-cores Only,powersave,8,D,0.0,200
+Mandelbrot,E-cores Only,performance,1,R,100.0,110
+Mandelbrot,E-cores Only,performance,1,S,0.0,110
+Mandelbrot,E-cores Only,performance,1,D,0.0,110
+Mandelbrot,E-cores Only,performance,2,R,100.0,110
+Mandelbrot,E-cores Only,performance,2,S,0.0,110
+Mandelbrot,E-cores Only,performance,2,D,0.0,110
+Mandelbrot,E-cores Only,performance,4,R,55.10204081632652,196
+Mandelbrot,E-cores Only,performance,4,S,44.89795918367347,196
+Mandelbrot,E-cores Only,performance,4,D,0.0,196
+Mandelbrot,E-cores Only,performance,8,R,45.0,240
+Mandelbrot,E-cores Only,performance,8,S,55.00000000000001,240
+Mandelbrot,E-cores Only,performance,8,D,0.0,240
+Mandelbrot,E-cores Only,powersave,1,R,100.0,121
+Mandelbrot,E-cores Only,powersave,1,S,0.0,121
+Mandelbrot,E-cores Only,powersave,1,D,0.0,121
+Mandelbrot,E-cores Only,powersave,2,R,100.0,120
+Mandelbrot,E-cores Only,powersave,2,S,0.0,120
+Mandelbrot,E-cores Only,powersave,2,D,0.0,120
+Mandelbrot,E-cores Only,powersave,4,R,55.55555555555556,216
+Mandelbrot,E-cores Only,powersave,4,S,44.44444444444444,216
+Mandelbrot,E-cores Only,powersave,4,D,0.0,216
+Mandelbrot,E-cores Only,powersave,8,R,44.696969696969695,264
+Mandelbrot,E-cores Only,powersave,8,S,55.3030303030303,264
+Mandelbrot,E-cores Only,powersave,8,D,0.0,264
+LU Decomposition,E-cores Only,performance,1,R,100.0,75
+LU Decomposition,E-cores Only,performance,1,S,0.0,75
+LU Decomposition,E-cores Only,performance,1,D,0.0,75
+LU Decomposition,E-cores Only,performance,2,R,100.0,82
+LU Decomposition,E-cores Only,performance,2,S,0.0,82
+LU Decomposition,E-cores Only,performance,2,D,0.0,82
+LU Decomposition,E-cores Only,performance,4,R,100.0,104
+LU Decomposition,E-cores Only,performance,4,S,0.0,104
+LU Decomposition,E-cores Only,performance,4,D,0.0,104
+LU Decomposition,E-cores Only,performance,8,R,84.375,224
+LU Decomposition,E-cores Only,performance,8,S,15.625,224
+LU Decomposition,E-cores Only,performance,8,D,0.0,224
+LU Decomposition,E-cores Only,powersave,1,R,100.0,82
+LU Decomposition,E-cores Only,powersave,1,S,0.0,82
+LU Decomposition,E-cores Only,powersave,1,D,0.0,82
+LU Decomposition,E-cores Only,powersave,2,R,98.86363636363636,88
+LU Decomposition,E-cores Only,powersave,2,S,1.1363636363636365,88
+LU Decomposition,E-cores Only,powersave,2,D,0.0,88
+LU Decomposition,E-cores Only,powersave,4,R,99.07407407407408,108
+LU Decomposition,E-cores Only,powersave,4,S,0.9259259259259258,108
+LU Decomposition,E-cores Only,powersave,4,D,0.0,108
+LU Decomposition,E-cores Only,powersave,8,R,84.375,224
+LU Decomposition,E-cores Only,powersave,8,S,15.625,224
+LU Decomposition,E-cores Only,powersave,8,D,0.0,224
+SpMV,E-cores Only,performance,1,R,100.0,372
+SpMV,E-cores Only,performance,1,S,0.0,372
+SpMV,E-cores Only,performance,1,D,0.0,372
+SpMV,E-cores Only,performance,2,R,97.40259740259741,462
+SpMV,E-cores Only,performance,2,S,2.5974025974025974,462
+SpMV,E-cores Only,performance,2,D,0.0,462
+SpMV,E-cores Only,performance,4,R,83.63636363636363,440
+SpMV,E-cores Only,performance,4,S,16.363636363636363,440
+SpMV,E-cores Only,performance,4,D,0.0,440
+SpMV,E-cores Only,performance,4,outros,1.4210854715202004e-14,440
+SpMV,E-cores Only,performance,8,R,76.66666666666667,480
+SpMV,E-cores Only,performance,8,S,23.333333333333332,480
+SpMV,E-cores Only,performance,8,D,0.0,480
+SpMV,E-cores Only,powersave,1,R,100.0,437
+SpMV,E-cores Only,powersave,1,S,0.0,437
+SpMV,E-cores Only,powersave,1,D,0.0,437
+SpMV,E-cores Only,powersave,2,R,97.78761061946902,452
+SpMV,E-cores Only,powersave,2,S,2.2123893805309733,452
+SpMV,E-cores Only,powersave,2,D,0.0,452
+SpMV,E-cores Only,powersave,4,R,84.4758064516129,496
+SpMV,E-cores Only,powersave,4,S,15.524193548387096,496
+SpMV,E-cores Only,powersave,4,D,0.0,496
+SpMV,E-cores Only,powersave,8,R,74.43181818181817,528
+SpMV,E-cores Only,powersave,8,S,25.568181818181817,528
+SpMV,E-cores Only,powersave,8,D,0.0,528
+SpMV,E-cores Only,powersave,8,outros,1.4210854715202004e-14,528
+Jacobi,E-cores Only,performance,1,R,100.0,303
+Jacobi,E-cores Only,performance,1,S,0.0,303
+Jacobi,E-cores Only,performance,1,D,0.0,303
+Jacobi,E-cores Only,performance,2,R,99.41176470588235,340
+Jacobi,E-cores Only,performance,2,S,0.5882352941176471,340
+Jacobi,E-cores Only,performance,2,D,0.0,340
+Jacobi,E-cores Only,performance,4,R,84.91735537190083,484
+Jacobi,E-cores Only,performance,4,S,15.082644628099173,484
+Jacobi,E-cores Only,performance,4,D,0.0,484
+Jacobi,E-cores Only,performance,8,R,89.72222222222223,720
+Jacobi,E-cores Only,performance,8,S,10.277777777777777,720
+Jacobi,E-cores Only,performance,8,D,0.0,720
+Jacobi,E-cores Only,powersave,1,R,100.0,359
+Jacobi,E-cores Only,powersave,1,S,0.0,359
+Jacobi,E-cores Only,powersave,1,D,0.0,359
+Jacobi,E-cores Only,powersave,2,R,98.96373056994818,386
+Jacobi,E-cores Only,powersave,2,S,0.7772020725388601,386
+Jacobi,E-cores Only,powersave,2,D,0.0,386
+Jacobi,E-cores Only,powersave,2,outros,0.2590673575129614,386
+Jacobi,E-cores Only,powersave,4,R,99.52380952380952,420
+Jacobi,E-cores Only,powersave,4,S,0.4761904761904762,420
+Jacobi,E-cores Only,powersave,4,D,0.0,420
+Jacobi,E-cores Only,powersave,8,R,97.1590909090909,704
+Jacobi,E-cores Only,powersave,8,S,2.840909090909091,704
+Jacobi,E-cores Only,powersave,8,D,0.0,704
+BFS,E-cores Only,performance,1,R,100.0,197
+BFS,E-cores Only,performance,1,S,0.0,197
+BFS,E-cores Only,performance,1,D,0.0,197
+BFS,E-cores Only,performance,2,R,97.04016913319239,473
+BFS,E-cores Only,performance,2,S,2.9598308668076108,473
+BFS,E-cores Only,performance,2,D,0.0,473
+BFS,E-cores Only,performance,4,R,89.30817610062893,795
+BFS,E-cores Only,performance,4,S,10.69182389937107,795
+BFS,E-cores Only,performance,4,D,0.0,795
+BFS,E-cores Only,performance,8,R,78.67240319606637,1627
+BFS,E-cores Only,performance,8,S,21.32759680393362,1627
+BFS,E-cores Only,performance,8,D,0.0,1627
+BFS,E-cores Only,performance,8,outros,1.4210854715202004e-14,1627
+BFS,E-cores Only,powersave,1,R,100.0,214
+BFS,E-cores Only,powersave,1,S,0.0,214
+BFS,E-cores Only,powersave,1,D,0.0,214
+BFS,E-cores Only,powersave,2,R,96.02272727272727,528
+BFS,E-cores Only,powersave,2,S,3.977272727272727,528
+BFS,E-cores Only,powersave,2,D,0.0,528
+BFS,E-cores Only,powersave,4,R,87.39406779661016,944
+BFS,E-cores Only,powersave,4,S,12.60593220338983,944
+BFS,E-cores Only,powersave,4,D,0.0,944
+BFS,E-cores Only,powersave,4,outros,1.4210854715202004e-14,944
+BFS,E-cores Only,powersave,8,R,77.24839400428264,1868
+BFS,E-cores Only,powersave,8,S,22.751605995717345,1868
+BFS,E-cores Only,powersave,8,D,0.0,1868
+BFS,E-cores Only,powersave,8,outros,1.4210854715202004e-14,1868
+External Merge Sort,E-cores Only,performance,1,R,66.18705035971223,139
+External Merge Sort,E-cores Only,performance,1,S,0.0,139
+External Merge Sort,E-cores Only,performance,1,D,33.81294964028777,139
+External Merge Sort,E-cores Only,performance,2,R,43.925233644859816,214
+External Merge Sort,E-cores Only,performance,2,S,21.02803738317757,214
+External Merge Sort,E-cores Only,performance,2,D,35.046728971962615,214
+External Merge Sort,E-cores Only,performance,4,R,26.08695652173913,368
+External Merge Sort,E-cores Only,performance,4,S,43.75,368
+External Merge Sort,E-cores Only,performance,4,D,30.16304347826087,368
+External Merge Sort,E-cores Only,performance,8,R,14.329268292682926,656
+External Merge Sort,E-cores Only,performance,8,S,56.25,656
+External Merge Sort,E-cores Only,performance,8,D,29.42073170731707,656
+External Merge Sort,E-cores Only,powersave,1,R,73.61111111111111,144
+External Merge Sort,E-cores Only,powersave,1,S,0.0,144
+External Merge Sort,E-cores Only,powersave,1,D,26.38888888888889,144
+External Merge Sort,E-cores Only,powersave,2,R,46.017699115044245,226
+External Merge Sort,E-cores Only,powersave,2,S,21.238938053097346,226
+External Merge Sort,E-cores Only,powersave,2,D,32.743362831858406,226
+External Merge Sort,E-cores Only,powersave,4,R,29.395604395604398,364
+External Merge Sort,E-cores Only,powersave,4,S,45.879120879120876,364
+External Merge Sort,E-cores Only,powersave,4,D,24.725274725274726,364
+External Merge Sort,E-cores Only,powersave,8,R,18.485915492957748,568
+External Merge Sort,E-cores Only,powersave,8,S,50.352112676056336,568
+External Merge Sort,E-cores Only,powersave,8,D,31.161971830985912,568
+Parallel Grep,E-cores Only,performance,1,R,84.0909090909091,132
+Parallel Grep,E-cores Only,performance,1,S,0.0,132
+Parallel Grep,E-cores Only,performance,1,D,15.909090909090908,132
+Parallel Grep,E-cores Only,performance,2,R,70.0,160
+Parallel Grep,E-cores Only,performance,2,S,0.0,160
+Parallel Grep,E-cores Only,performance,2,D,30.0,160
+Parallel Grep,E-cores Only,performance,4,R,58.2089552238806,268
+Parallel Grep,E-cores Only,performance,4,S,8.582089552238806,268
+Parallel Grep,E-cores Only,performance,4,D,33.2089552238806,268
+Parallel Grep,E-cores Only,performance,8,R,54.009433962264154,424
+Parallel Grep,E-cores Only,performance,8,S,10.377358490566039,424
+Parallel Grep,E-cores Only,performance,8,D,35.613207547169814,424
+Parallel Grep,E-cores Only,powersave,1,R,89.54248366013073,153
+Parallel Grep,E-cores Only,powersave,1,S,0.0,153
+Parallel Grep,E-cores Only,powersave,1,D,10.457516339869281,153
+Parallel Grep,E-cores Only,powersave,2,R,74.73684210526315,190
+Parallel Grep,E-cores Only,powersave,2,S,2.631578947368421,190
+Parallel Grep,E-cores Only,powersave,2,D,22.63157894736842,190
+Parallel Grep,E-cores Only,powersave,2,outros,1.4210854715202004e-14,190
+Parallel Grep,E-cores Only,powersave,4,R,56.07142857142857,280
+Parallel Grep,E-cores Only,powersave,4,S,13.571428571428571,280
+Parallel Grep,E-cores Only,powersave,4,D,30.357142857142854,280
+Parallel Grep,E-cores Only,powersave,8,R,55.6640625,512
+Parallel Grep,E-cores Only,powersave,8,S,13.671875,512
+Parallel Grep,E-cores Only,powersave,8,D,30.6640625,512
+Huffman,E-cores Only,performance,1,R,81.89655172413794,116
+Huffman,E-cores Only,performance,1,S,0.0,116
+Huffman,E-cores Only,performance,1,D,18.103448275862068,116
+Huffman,E-cores Only,performance,2,R,38.61788617886179,246
+Huffman,E-cores Only,performance,2,S,41.05691056910569,246
+Huffman,E-cores Only,performance,2,D,20.32520325203252,246
+Huffman,E-cores Only,performance,4,R,18.69918699186992,492
+Huffman,E-cores Only,performance,4,S,62.19512195121951,492
+Huffman,E-cores Only,performance,4,D,19.10569105691057,492
+Huffman,E-cores Only,performance,8,R,9.6875,960
+Huffman,E-cores Only,performance,8,S,73.02083333333333,960
+Huffman,E-cores Only,performance,8,D,17.291666666666668,960
+Huffman,E-cores Only,powersave,1,R,85.6,125
+Huffman,E-cores Only,powersave,1,S,0.0,125
+Huffman,E-cores Only,powersave,1,D,14.399999999999999,125
+Huffman,E-cores Only,powersave,2,R,41.796875,256
+Huffman,E-cores Only,powersave,2,S,41.015625,256
+Huffman,E-cores Only,powersave,2,D,17.1875,256
+Huffman,E-cores Only,powersave,4,R,20.3125,512
+Huffman,E-cores Only,powersave,4,S,62.109375,512
+Huffman,E-cores Only,powersave,4,D,17.578125,512
+Huffman,E-cores Only,powersave,8,R,10.236220472440944,1016
+Huffman,E-cores Only,powersave,8,S,74.11417322834646,1016
+Huffman,E-cores Only,powersave,8,D,15.649606299212598,1016

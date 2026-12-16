@@ -1,0 +1,32 @@
+\begin{table}[H]
+\centering
+\caption{Tempo com 1 \textit{thread} ($T_1$, base do \textit{speedup}), \textit{speedup} ($S_n$) e eficiência com 8 \textit{threads} ($E_8$) dos programas \textit{I/O-bound}}
+\label{tab:speedup-io}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llccccc|ccccc}
+\hline
+ & & \multicolumn{5}{c}{performance} & \multicolumn{5}{c}{powersave} \\
+Programa & Cenário & $T_1$ (s) & $S_2$ & $S_4$ & $S_8$ & $E_8$ & $T_1$ (s) & $S_2$ & $S_4$ & $S_8$ & $E_8$ \\
+\hline
+External Merge Sort & Linux Scheduler & 122,8 & 1,32 & 1,57 & 1,61 & 0,20 & 143,4 & 1,37 & 1,53 & 1,64 & 0,21 \\
+ & P-cores Only & 121,9 & 1,30 & 1,53 & 1,66 & 0,21 & 143,7 & 1,35 & 1,56 & 1,66 & 0,21 \\
+ & P-cores Pinned & 123,5 & 1,29 & 1,46 & 1,71 & 0,21 & 143,9 & 1,33 & 1,58 & 1,68 & 0,21 \\
+ & E-cores Only & 139,1 & 1,28 & 1,53 & 1,71 & 0,21 & 143,7 & 1,27 & 1,47 & 1,67 & 0,21 \\
+ & E-cores Pinned & 139,3 & 1,29 & 1,53 & 1,71 & 0,21 & 143,9 & 1,34 & 1,46 & 1,63 & 0,20 \\
+\hline
+Parallel Grep & Linux Scheduler & 78,0 & 1,36 & 1,63 & 1,58 & 0,20 & 99,5 & 1,43 & 2,02 & 2,03 & 0,25 \\
+ & P-cores Only & 78,1 & 1,37 & 1,61 & 1,57 & 0,20 & 102,6 & 1,45 & 2,06 & 2,08 & 0,26 \\
+ & P-cores Pinned & 79,4 & 1,42 & 1,61 & 1,61 & 0,20 & 104,6 & 1,52 & 2,11 & 2,13 & 0,27 \\
+ & E-cores Only & 131,6 & 1,56 & 2,12 & 2,35 & 0,29 & 155,1 & 1,55 & 2,23 & 2,36 & 0,30 \\
+ & E-cores Pinned & 129,4 & 1,38 & 1,70 & 1,92 & 0,24 & 151,9 & 1,32 & 1,67 & 1,99 & 0,25 \\
+\hline
+Huffman & Linux Scheduler & 105,7 & 0,94 & 0,92 & 0,96 & 0,12 & 110,6 & 0,92 & 0,93 & 0,94 & 0,12 \\
+ & P-cores Only & 106,4 & 0,95 & 0,91 & 0,96 & 0,12 & 111,1 & 0,93 & 0,94 & 0,94 & 0,12 \\
+ & P-cores Pinned & 109,0 & 0,94 & 0,94 & 0,96 & 0,12 & 113,4 & 0,95 & 0,96 & 0,96 & 0,12 \\
+ & E-cores Only & 118,6 & 0,95 & 0,96 & 0,97 & 0,12 & 126,1 & 0,97 & 0,98 & 0,98 & 0,12 \\
+ & E-cores Pinned & 117,7 & 0,94 & 0,95 & 0,96 & 0,12 & 123,3 & 0,95 & 0,96 & 0,96 & 0,12 \\
+\hline
+\end{tabular}
+\legend{Fonte: Elaborado pelo autor.}
+\end{table}

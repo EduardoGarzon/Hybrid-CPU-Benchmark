@@ -1,0 +1,221 @@
+programa,cenario,governor,threads,item,pct_amostras,n_amostras
+Molecular Dynamics,Linux Scheduler,performance,1,R,100.0,86
+Molecular Dynamics,Linux Scheduler,performance,1,S,0.0,86
+Molecular Dynamics,Linux Scheduler,performance,1,D,0.0,86
+Molecular Dynamics,Linux Scheduler,performance,2,R,96.80851063829788,94
+Molecular Dynamics,Linux Scheduler,performance,2,S,3.1914893617021276,94
+Molecular Dynamics,Linux Scheduler,performance,2,D,0.0,94
+Molecular Dynamics,Linux Scheduler,performance,4,R,96.73913043478261,92
+Molecular Dynamics,Linux Scheduler,performance,4,S,3.260869565217391,92
+Molecular Dynamics,Linux Scheduler,performance,4,D,0.0,92
+Molecular Dynamics,Linux Scheduler,performance,8,R,100.0,88
+Molecular Dynamics,Linux Scheduler,performance,8,S,0.0,88
+Molecular Dynamics,Linux Scheduler,performance,8,D,0.0,88
+Molecular Dynamics,Linux Scheduler,powersave,1,R,100.0,105
+Molecular Dynamics,Linux Scheduler,powersave,1,S,0.0,105
+Molecular Dynamics,Linux Scheduler,powersave,1,D,0.0,105
+Molecular Dynamics,Linux Scheduler,powersave,2,R,100.0,104
+Molecular Dynamics,Linux Scheduler,powersave,2,S,0.0,104
+Molecular Dynamics,Linux Scheduler,powersave,2,D,0.0,104
+Molecular Dynamics,Linux Scheduler,powersave,4,R,94.64285714285714,112
+Molecular Dynamics,Linux Scheduler,powersave,4,S,5.357142857142857,112
+Molecular Dynamics,Linux Scheduler,powersave,4,D,0.0,112
+Molecular Dynamics,Linux Scheduler,powersave,8,R,100.0,104
+Molecular Dynamics,Linux Scheduler,powersave,8,S,0.0,104
+Molecular Dynamics,Linux Scheduler,powersave,8,D,0.0,104
+Mandelbrot,Linux Scheduler,performance,1,R,100.0,82
+Mandelbrot,Linux Scheduler,performance,1,S,0.0,82
+Mandelbrot,Linux Scheduler,performance,1,D,0.0,82
+Mandelbrot,Linux Scheduler,performance,2,R,100.0,72
+Mandelbrot,Linux Scheduler,performance,2,S,0.0,72
+Mandelbrot,Linux Scheduler,performance,2,D,0.0,72
+Mandelbrot,Linux Scheduler,performance,4,R,53.78787878787878,132
+Mandelbrot,Linux Scheduler,performance,4,S,46.21212121212121,132
+Mandelbrot,Linux Scheduler,performance,4,D,0.0,132
+Mandelbrot,Linux Scheduler,performance,8,R,45.0,160
+Mandelbrot,Linux Scheduler,performance,8,S,55.00000000000001,160
+Mandelbrot,Linux Scheduler,performance,8,D,0.0,160
+Mandelbrot,Linux Scheduler,powersave,1,R,100.0,108
+Mandelbrot,Linux Scheduler,powersave,1,S,0.0,108
+Mandelbrot,Linux Scheduler,powersave,1,D,0.0,108
+Mandelbrot,Linux Scheduler,powersave,2,R,91.53846153846153,130
+Mandelbrot,Linux Scheduler,powersave,2,S,8.461538461538462,130
+Mandelbrot,Linux Scheduler,powersave,2,D,0.0,130
+Mandelbrot,Linux Scheduler,powersave,4,R,54.59183673469388,196
+Mandelbrot,Linux Scheduler,powersave,4,S,45.40816326530612,196
+Mandelbrot,Linux Scheduler,powersave,4,D,0.0,196
+Mandelbrot,Linux Scheduler,powersave,8,R,41.28787878787879,264
+Mandelbrot,Linux Scheduler,powersave,8,S,58.71212121212122,264
+Mandelbrot,Linux Scheduler,powersave,8,D,0.0,264
+LU Decomposition,Linux Scheduler,performance,1,R,100.0,46
+LU Decomposition,Linux Scheduler,performance,1,S,0.0,46
+LU Decomposition,Linux Scheduler,performance,1,D,0.0,46
+LU Decomposition,Linux Scheduler,performance,2,R,100.0,52
+LU Decomposition,Linux Scheduler,performance,2,S,0.0,52
+LU Decomposition,Linux Scheduler,performance,2,D,0.0,52
+LU Decomposition,Linux Scheduler,performance,4,R,96.73913043478261,92
+LU Decomposition,Linux Scheduler,performance,4,S,3.260869565217391,92
+LU Decomposition,Linux Scheduler,performance,4,D,0.0,92
+LU Decomposition,Linux Scheduler,performance,8,R,96.02272727272727,176
+LU Decomposition,Linux Scheduler,performance,8,S,3.977272727272727,176
+LU Decomposition,Linux Scheduler,performance,8,D,0.0,176
+LU Decomposition,Linux Scheduler,powersave,1,R,100.0,53
+LU Decomposition,Linux Scheduler,powersave,1,S,0.0,53
+LU Decomposition,Linux Scheduler,powersave,1,D,0.0,53
+LU Decomposition,Linux Scheduler,powersave,2,R,100.0,58
+LU Decomposition,Linux Scheduler,powersave,2,S,0.0,58
+LU Decomposition,Linux Scheduler,powersave,2,D,0.0,58
+LU Decomposition,Linux Scheduler,powersave,4,R,80.35714285714286,112
+LU Decomposition,Linux Scheduler,powersave,4,S,19.642857142857142,112
+LU Decomposition,Linux Scheduler,powersave,4,D,0.0,112
+LU Decomposition,Linux Scheduler,powersave,8,R,83.17307692307693,208
+LU Decomposition,Linux Scheduler,powersave,8,S,16.826923076923077,208
+LU Decomposition,Linux Scheduler,powersave,8,D,0.0,208
+SpMV,Linux Scheduler,performance,1,R,100.0,152
+SpMV,Linux Scheduler,performance,1,S,0.0,152
+SpMV,Linux Scheduler,performance,1,D,0.0,152
+SpMV,Linux Scheduler,performance,2,R,100.0,154
+SpMV,Linux Scheduler,performance,2,S,0.0,154
+SpMV,Linux Scheduler,performance,2,D,0.0,154
+SpMV,Linux Scheduler,performance,4,R,92.3469387755102,196
+SpMV,Linux Scheduler,performance,4,S,7.653061224489796,196
+SpMV,Linux Scheduler,performance,4,D,0.0,196
+SpMV,Linux Scheduler,performance,4,outros,1.4210854715202004e-14,196
+SpMV,Linux Scheduler,performance,8,R,83.92857142857143,224
+SpMV,Linux Scheduler,performance,8,S,16.071428571428573,224
+SpMV,Linux Scheduler,performance,8,D,0.0,224
+SpMV,Linux Scheduler,powersave,1,R,100.0,178
+SpMV,Linux Scheduler,powersave,1,S,0.0,178
+SpMV,Linux Scheduler,powersave,1,D,0.0,178
+SpMV,Linux Scheduler,powersave,2,R,96.3157894736842,190
+SpMV,Linux Scheduler,powersave,2,S,3.684210526315789,190
+SpMV,Linux Scheduler,powersave,2,D,0.0,190
+SpMV,Linux Scheduler,powersave,4,R,92.64705882352942,204
+SpMV,Linux Scheduler,powersave,4,S,7.352941176470589,204
+SpMV,Linux Scheduler,powersave,4,D,0.0,204
+SpMV,Linux Scheduler,powersave,8,R,92.3076923076923,208
+SpMV,Linux Scheduler,powersave,8,S,7.6923076923076925,208
+SpMV,Linux Scheduler,powersave,8,D,0.0,208
+Jacobi,Linux Scheduler,performance,1,R,100.0,133
+Jacobi,Linux Scheduler,performance,1,S,0.0,133
+Jacobi,Linux Scheduler,performance,1,D,0.0,133
+Jacobi,Linux Scheduler,performance,2,R,100.0,172
+Jacobi,Linux Scheduler,performance,2,S,0.0,172
+Jacobi,Linux Scheduler,performance,2,D,0.0,172
+Jacobi,Linux Scheduler,performance,4,R,100.0,264
+Jacobi,Linux Scheduler,performance,4,S,0.0,264
+Jacobi,Linux Scheduler,performance,4,D,0.0,264
+Jacobi,Linux Scheduler,performance,8,R,95.41666666666667,480
+Jacobi,Linux Scheduler,performance,8,S,4.583333333333333,480
+Jacobi,Linux Scheduler,performance,8,D,0.0,480
+Jacobi,Linux Scheduler,powersave,1,R,100.0,149
+Jacobi,Linux Scheduler,powersave,1,S,0.0,149
+Jacobi,Linux Scheduler,powersave,1,D,0.0,149
+Jacobi,Linux Scheduler,powersave,2,R,99.42528735632183,174
+Jacobi,Linux Scheduler,powersave,2,S,0.5747126436781609,174
+Jacobi,Linux Scheduler,powersave,2,D,0.0,174
+Jacobi,Linux Scheduler,powersave,2,outros,1.4210854715202004e-14,174
+Jacobi,Linux Scheduler,powersave,4,R,98.828125,256
+Jacobi,Linux Scheduler,powersave,4,S,1.171875,256
+Jacobi,Linux Scheduler,powersave,4,D,0.0,256
+Jacobi,Linux Scheduler,powersave,8,R,97.45370370370371,432
+Jacobi,Linux Scheduler,powersave,8,S,2.5462962962962963,432
+Jacobi,Linux Scheduler,powersave,8,D,0.0,432
+BFS,Linux Scheduler,performance,1,R,100.0,131
+BFS,Linux Scheduler,performance,1,S,0.0,131
+BFS,Linux Scheduler,performance,1,D,0.0,131
+BFS,Linux Scheduler,performance,2,R,97.91666666666666,336
+BFS,Linux Scheduler,performance,2,S,2.083333333333333,336
+BFS,Linux Scheduler,performance,2,D,0.0,336
+BFS,Linux Scheduler,performance,2,outros,1.4210854715202004e-14,336
+BFS,Linux Scheduler,performance,4,R,96.35568513119533,686
+BFS,Linux Scheduler,performance,4,S,3.6443148688046647,686
+BFS,Linux Scheduler,performance,4,D,0.0,686
+BFS,Linux Scheduler,performance,8,R,95.55690809494827,1643
+BFS,Linux Scheduler,performance,8,S,4.443091905051735,1643
+BFS,Linux Scheduler,performance,8,D,0.0,1643
+BFS,Linux Scheduler,powersave,1,R,100.0,174
+BFS,Linux Scheduler,powersave,1,S,0.0,174
+BFS,Linux Scheduler,powersave,1,D,0.0,174
+BFS,Linux Scheduler,powersave,2,R,100.0,537
+BFS,Linux Scheduler,powersave,2,S,0.0,537
+BFS,Linux Scheduler,powersave,2,D,0.0,537
+BFS,Linux Scheduler,powersave,4,R,97.08963911525029,859
+BFS,Linux Scheduler,powersave,4,S,2.910360884749709,859
+BFS,Linux Scheduler,powersave,4,D,0.0,859
+BFS,Linux Scheduler,powersave,8,R,96.11940298507463,1675
+BFS,Linux Scheduler,powersave,8,S,3.880597014925373,1675
+BFS,Linux Scheduler,powersave,8,D,0.0,1675
+External Merge Sort,Linux Scheduler,performance,1,R,56.779661016949156,118
+External Merge Sort,Linux Scheduler,performance,1,S,0.0,118
+External Merge Sort,Linux Scheduler,performance,1,D,43.22033898305085,118
+External Merge Sort,Linux Scheduler,performance,2,R,37.5,192
+External Merge Sort,Linux Scheduler,performance,2,S,23.958333333333336,192
+External Merge Sort,Linux Scheduler,performance,2,D,38.54166666666667,192
+External Merge Sort,Linux Scheduler,performance,4,R,22.289156626506024,332
+External Merge Sort,Linux Scheduler,performance,4,S,47.89156626506024,332
+External Merge Sort,Linux Scheduler,performance,4,D,29.819277108433734,332
+External Merge Sort,Linux Scheduler,performance,8,R,13.157894736842104,608
+External Merge Sort,Linux Scheduler,performance,8,S,58.05921052631579,608
+External Merge Sort,Linux Scheduler,performance,8,D,28.782894736842106,608
+External Merge Sort,Linux Scheduler,powersave,1,R,68.66666666666667,150
+External Merge Sort,Linux Scheduler,powersave,1,S,0.0,150
+External Merge Sort,Linux Scheduler,powersave,1,D,31.333333333333336,150
+External Merge Sort,Linux Scheduler,powersave,2,R,45.45454545454545,220
+External Merge Sort,Linux Scheduler,powersave,2,S,20.0,220
+External Merge Sort,Linux Scheduler,powersave,2,D,34.54545454545455,220
+External Merge Sort,Linux Scheduler,powersave,4,R,29.213483146067414,356
+External Merge Sort,Linux Scheduler,powersave,4,S,43.258426966292134,356
+External Merge Sort,Linux Scheduler,powersave,4,D,27.52808988764045,356
+External Merge Sort,Linux Scheduler,powersave,8,R,14.705882352941178,680
+External Merge Sort,Linux Scheduler,powersave,8,S,58.529411764705884,680
+External Merge Sort,Linux Scheduler,powersave,8,D,26.764705882352942,680
+Parallel Grep,Linux Scheduler,performance,1,R,69.62025316455697,79
+Parallel Grep,Linux Scheduler,performance,1,S,0.0,79
+Parallel Grep,Linux Scheduler,performance,1,D,30.37974683544304,79
+Parallel Grep,Linux Scheduler,performance,2,R,56.25,112
+Parallel Grep,Linux Scheduler,performance,2,S,1.7857142857142856,112
+Parallel Grep,Linux Scheduler,performance,2,D,41.964285714285715,112
+Parallel Grep,Linux Scheduler,performance,4,R,46.19565217391305,184
+Parallel Grep,Linux Scheduler,performance,4,S,4.3478260869565215,184
+Parallel Grep,Linux Scheduler,performance,4,D,49.45652173913043,184
+Parallel Grep,Linux Scheduler,performance,8,R,50.78125,384
+Parallel Grep,Linux Scheduler,performance,8,S,6.510416666666667,384
+Parallel Grep,Linux Scheduler,performance,8,D,42.70833333333333,384
+Parallel Grep,Linux Scheduler,powersave,1,R,85.0,100
+Parallel Grep,Linux Scheduler,powersave,1,S,0.0,100
+Parallel Grep,Linux Scheduler,powersave,1,D,15.0,100
+Parallel Grep,Linux Scheduler,powersave,2,R,65.44117647058823,136
+Parallel Grep,Linux Scheduler,powersave,2,S,2.2058823529411766,136
+Parallel Grep,Linux Scheduler,powersave,2,D,32.35294117647059,136
+Parallel Grep,Linux Scheduler,powersave,4,R,55.00000000000001,200
+Parallel Grep,Linux Scheduler,powersave,4,S,3.5000000000000004,200
+Parallel Grep,Linux Scheduler,powersave,4,D,41.5,200
+Parallel Grep,Linux Scheduler,powersave,8,R,49.21875,384
+Parallel Grep,Linux Scheduler,powersave,8,S,10.15625,384
+Parallel Grep,Linux Scheduler,powersave,8,D,40.625,384
+Huffman,Linux Scheduler,performance,1,R,59.82142857142857,112
+Huffman,Linux Scheduler,performance,1,S,0.0,112
+Huffman,Linux Scheduler,performance,1,D,40.17857142857143,112
+Huffman,Linux Scheduler,performance,2,R,29.411764705882355,238
+Huffman,Linux Scheduler,performance,2,S,41.596638655462186,238
+Huffman,Linux Scheduler,performance,2,D,28.991596638655466,238
+Huffman,Linux Scheduler,performance,4,R,14.046121593291405,477
+Huffman,Linux Scheduler,performance,4,S,60.37735849056604,477
+Huffman,Linux Scheduler,performance,4,D,25.366876310272534,477
+Huffman,Linux Scheduler,performance,4,outros,0.20964360587002773,477
+Huffman,Linux Scheduler,performance,8,R,6.956521739130435,920
+Huffman,Linux Scheduler,performance,8,S,72.82608695652173,920
+Huffman,Linux Scheduler,performance,8,D,20.217391304347824,920
+Huffman,Linux Scheduler,powersave,1,R,79.82456140350878,114
+Huffman,Linux Scheduler,powersave,1,S,0.0,114
+Huffman,Linux Scheduler,powersave,1,D,20.175438596491226,114
+Huffman,Linux Scheduler,powersave,2,R,37.826086956521735,230
+Huffman,Linux Scheduler,powersave,2,S,40.43478260869565,230
+Huffman,Linux Scheduler,powersave,2,D,21.73913043478261,230
+Huffman,Linux Scheduler,powersave,4,R,20.97457627118644,472
+Huffman,Linux Scheduler,powersave,4,S,60.80508474576271,472
+Huffman,Linux Scheduler,powersave,4,D,18.220338983050848,472
+Huffman,Linux Scheduler,powersave,8,R,9.110169491525424,944
+Huffman,Linux Scheduler,powersave,8,S,72.66949152542372,944
+Huffman,Linux Scheduler,powersave,8,D,18.220338983050848,944

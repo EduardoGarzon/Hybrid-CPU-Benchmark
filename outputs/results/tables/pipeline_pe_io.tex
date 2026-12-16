@@ -1,0 +1,41 @@
+\begin{table}[H]
+\centering
+\caption{Comparação entre P-cores e E-cores dos programas \textit{I/O-bound}: razões de tempo (E $\div$ P), de IPC (P $\div$ E) e de frequência (P $\div$ E)}
+\label{tab:pipeline-pe-io}
+\footnotesize
+\begin{tabular}{l|ll|rrr|rrr}
+\hline
+ & & & \multicolumn{3}{c|}{Pinned (P $\times$ E)} & \multicolumn{3}{c}{Only (P $\times$ E)} \\
+Programa & \textit{Governor} & \textit{Threads} & Tempo & IPC & Freq. & Tempo & IPC & Freq. \\
+ & & & E $\div$ P & P $\div$ E & P $\div$ E & E $\div$ P & P $\div$ E & P $\div$ E \\
+\hline
+ & performance & 1 & 1,13 & 1,05 & 1,18 & 1,14 & 1,05 & 1,32 \\
+ &  & 2 & 1,13 & 1,03 & 1,06 & 1,16 & 1,03 & 1,36 \\
+ &  & 4 & 1,08 & 1,05 & 1,02 & 1,14 & 1,03 & 1,32 \\
+ &  & 8 & 1,13 & 1,04 & 0,99 & 1,11 & 1,03 & 1,22 \\
+\raisebox{0.5\normalbaselineskip}[0pt][0pt]{\textbf{External Merge Sort}} & powersave & 1 & 1,00 & 1,05 & 1,00 & 1,00 & 1,05 & 1,01 \\
+ &  & 2 & 1,00 & 1,04 & 0,89 & 1,06 & 1,04 & 1,00 \\
+ &  & 4 & 1,08 & 1,06 & 0,91 & 1,06 & 1,04 & 1,00 \\
+ &  & 8 & 1,03 & 1,06 & 0,88 & 0,99 & 1,05 & 1,00 \\
+\hline
+ & performance & 1 & 1,63 & 1,47 & 1,25 & 1,68 & 1,46 & 1,35 \\
+ &  & 2 & 1,67 & 1,76 & 1,20 & 1,48 & 1,41 & 1,36 \\
+ &  & 4 & 1,55 & 1,63 & 1,09 & 1,28 & 1,20 & 1,19 \\
+ &  & 8 & 1,37 & 1,69 & 1,02 & 1,12 & 1,11 & 1,05 \\
+\raisebox{0.5\normalbaselineskip}[0pt][0pt]{\textbf{Parallel Grep}} & powersave & 1 & 1,45 & 1,64 & 0,94 & 1,51 & 1,72 & 0,99 \\
+ &  & 2 & 1,67 & 2,03 & 0,92 & 1,42 & 1,75 & 0,97 \\
+ &  & 4 & 1,83 & 2,56 & 0,78 & 1,40 & 1,71 & 0,92 \\
+ &  & 8 & 1,55 & 1,70 & 1,08 & 1,33 & 1,26 & 1,17 \\
+\hline
+ & performance & 1 & 1,08 & 1,20 & 1,11 & 1,11 & 1,20 & 1,36 \\
+ &  & 2 & 1,07 & 1,20 & 0,90 & 1,10 & 1,20 & 1,36 \\
+ &  & 4 & 1,07 & 1,20 & 0,86 & 1,06 & 1,20 & 1,36 \\
+ &  & 8 & 1,08 & 1,20 & 0,89 & 1,10 & 1,20 & 1,36 \\
+\raisebox{0.5\normalbaselineskip}[0pt][0pt]{\textbf{Huffman}} & powersave & 1 & 1,09 & 1,20 & 0,94 & 1,14 & 1,21 & 1,00 \\
+ &  & 2 & 1,10 & 1,21 & 0,72 & 1,09 & 1,21 & 1,00 \\
+ &  & 4 & 1,08 & 1,21 & 0,66 & 1,09 & 1,21 & 1,00 \\
+ &  & 8 & 1,08 & 1,20 & 0,80 & 1,09 & 1,20 & 1,00 \\
+\hline
+\end{tabular}
+\legend{Fonte: Elaborado pelo autor.}
+\end{table}

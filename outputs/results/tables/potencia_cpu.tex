@@ -1,0 +1,31 @@
+\begin{table}[H]
+\centering
+\caption{Potência média do pacote ($P_n$, em W, com $n$ \textit{threads}) dos programas \textit{CPU-bound}}
+\label{tab:potencia-cpu}
+\footnotesize
+\begin{tabular}{llcccc|cccc}
+\hline
+ & & \multicolumn{4}{c}{performance} & \multicolumn{4}{c}{powersave} \\
+Programa & Cenário & $P_1$ & $P_2$ & $P_4$ & $P_8$ & $P_1$ & $P_2$ & $P_4$ & $P_8$ \\
+\hline
+Molecular Dynamics & Linux Scheduler & 47,5 & 64,8 & 105,0 & 154,4 & 16,3 & 23,6 & 38,5 & 70,0 \\
+ & P-cores Only & 47,8 & 64,7 & 102,7 & 153,7 & 15,6 & 23,5 & 38,4 & 70,7 \\
+ & P-cores Pinned & 45,7 & 58,7 & 104,9 & 155,2 & 15,9 & 23,6 & 38,4 & 70,6 \\
+ & E-cores Only & 27,5 & 32,1 & 46,2 & 70,4 & 13,8 & 20,6 & 29,9 & 50,4 \\
+ & E-cores Pinned & 26,8 & 32,4 & 45,8 & 75,3 & 14,8 & 20,0 & 29,8 & 49,7 \\
+\hline
+Mandelbrot & Linux Scheduler & 36,9 & 53,3 & 56,0 & 72,4 & 10,2 & 16,1 & 16,1 & 22,2 \\
+ & P-cores Only & 36,7 & 53,7 & 56,5 & 72,0 & 10,9 & 16,2 & 16,1 & 22,0 \\
+ & P-cores Pinned & 32,0 & 46,8 & 49,9 & 70,5 & 12,0 & 16,1 & 16,2 & 21,7 \\
+ & E-cores Only & 18,2 & 23,5 & 24,3 & 30,6 & 12,6 & 16,4 & 15,9 & 19,8 \\
+ & E-cores Pinned & 18,2 & 22,9 & 23,7 & 30,3 & 11,4 & 16,1 & 15,5 & 19,7 \\
+\hline
+LU Decomposition & Linux Scheduler & 50,3 & 72,2 & 79,6 & 117,9 & 14,4 & 22,3 & 22,1 & 35,5 \\
+ & P-cores Only & 50,4 & 72,2 & 77,1 & 117,1 & 14,4 & 22,3 & 29,6 & 44,0 \\
+ & P-cores Pinned & 44,5 & 63,8 & 76,7 & 116,4 & 14,4 & 22,3 & 29,5 & 43,9 \\
+ & E-cores Only & 25,7 & 34,6 & 46,4 & 60,5 & 9,7 & 12,9 & 17,3 & 21,7 \\
+ & E-cores Pinned & 25,7 & 29,7 & 40,9 & 59,1 & 9,8 & 8,7 & 11,5 & 18,8 \\
+\hline
+\end{tabular}
+\legend{Fonte: Elaborado pelo autor.}
+\end{table}

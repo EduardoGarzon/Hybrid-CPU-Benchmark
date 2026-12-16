@@ -1,0 +1,16 @@
+scenario_id,scenario_name,mode,threads,governor,busy_filter,busy_threshold,cpu_list,run,nparts,nsteps,pcore_instructions,ecore_instructions,pcore_cycles,ecore_cycles,pcore_ipc,ecore_ipc,pcore_cache_refs,ecore_cache_refs,pcore_cache_misses,ecore_cache_misses,pcore_cache_miss_rate_pct,ecore_cache_miss_rate_pct,cpu_migrations,wall_time_s,energy_pkg_j,energy_cores_j,freq_mean_mhz,temp_mean_c,temp_max_c
+s01,linux-scheduler,serial,1,performance,1,50,0-23,1,4096,1200,N/A,N/A,N/A,N/A,0.3,2.0,N/A,N/A,1000,2000,10.0,40.0,20,100,4000,3900,5000,50,60
+s01,linux-scheduler,serial,1,performance,1,50,0-23,2,4096,1200,N/A,N/A,N/A,N/A,0.32,2.1,N/A,N/A,1000,2100,10.0,40.0,21,110,4000,3900,5000,50,60
+s01,linux-scheduler,serial,1,performance,1,50,0-23,3,4096,1200,N/A,N/A,N/A,N/A,0.34,2.2,N/A,N/A,1000,2200,10.0,40.0,22,120,4000,3900,5000,50,60
+s01,linux-scheduler,serial,1,performance,1,50,0-23,4,4096,1200,N/A,N/A,N/A,N/A,0.36,2.3,N/A,N/A,1000,2300,10.0,40.0,23,130,4000,3900,5000,50,60
+s01,linux-scheduler,serial,1,performance,1,50,0-23,5,4096,1200,N/A,N/A,N/A,N/A,0.38,2.4,N/A,N/A,1000,2400,10.0,40.0,24,140,4000,3900,5000,50,60
+s03,p-core pinned,serial,1,performance,1,50,0,1,4096,1200,N/A,N/A,N/A,N/A,0.3,N/A,N/A,N/A,1000,N/A,10.0,N/A,20,100,4000,3900,5000,50,60
+s03,p-core pinned,serial,1,performance,1,50,0,2,4096,1200,N/A,N/A,N/A,N/A,0.32,N/A,N/A,N/A,1000,N/A,10.0,N/A,21,110,4000,3900,5000,50,60
+s03,p-core pinned,serial,1,performance,1,50,0,3,4096,1200,N/A,N/A,N/A,N/A,0.34,N/A,N/A,N/A,1000,N/A,10.0,N/A,22,120,4000,3900,5000,50,60
+s03,p-core pinned,serial,1,performance,1,50,0,4,4096,1200,N/A,N/A,N/A,N/A,0.36,N/A,N/A,N/A,1000,N/A,10.0,N/A,23,130,4000,3900,5000,50,60
+s03,p-core pinned,serial,1,performance,1,50,0,5,4096,1200,N/A,N/A,N/A,N/A,0.38,N/A,N/A,N/A,1000,N/A,10.0,N/A,90,140,4000,3900,5000,50,60
+s04,e-core only,serial,1,performance,1,50,8-23,1,4096,1200,N/A,N/A,N/A,N/A,N/A,2.0,N/A,N/A,N/A,2000,N/A,40.0,20,100,4000,3900,5000,50,60
+s04,e-core only,serial,1,performance,1,50,8-23,2,4096,1200,N/A,N/A,N/A,N/A,N/A,2.1,N/A,N/A,N/A,2100,N/A,40.0,21,110,4000,3900,5000,51,60
+s04,e-core only,serial,1,performance,1,50,8-23,3,4096,1200,N/A,N/A,N/A,N/A,N/A,2.2,N/A,N/A,N/A,2200,N/A,40.0,22,120,4000,3900,5000,52,60
+s04,e-core only,serial,1,performance,1,50,8-23,4,4096,1200,N/A,N/A,N/A,N/A,N/A,2.3,N/A,N/A,N/A,2300,N/A,40.0,23,130,4000,3900,5000,53,60
+s04,e-core only,serial,1,performance,1,50,8-23,5,4096,1200,N/A,N/A,N/A,N/A,N/A,2.4,N/A,N/A,N/A,2400,N/A,40.0,24,140,4000,3900,5000,60,60

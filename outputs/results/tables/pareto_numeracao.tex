@@ -1,0 +1,24 @@
+\begin{table}[H]
+\centering
+\caption{Numeração das 40 configurações nas figuras da fronteira de Pareto, por \textit{governor}, cenário e número de \textit{threads}. A configuração 1 é a base (Linux Scheduler, 1 \textit{thread}, \texttt{performance})}
+\label{tab:pareto-numeracao}
+\footnotesize
+\begin{tabular}{ll|cccc}
+\hline
+\textit{Governor} & Cenário & 1 \textit{thread} & 2 \textit{threads} & 4 \textit{threads} & 8 \textit{threads} \\
+\hline
+performance & Linux Scheduler & 1 & 11 & 21 & 31 \\
+ & P-cores Only & 2 & 12 & 22 & 32 \\
+ & P-cores Pinned & 3 & 13 & 23 & 33 \\
+ & E-cores Only & 4 & 14 & 24 & 34 \\
+ & E-cores Pinned & 5 & 15 & 25 & 35 \\
+\hline
+powersave & Linux Scheduler & 6 & 16 & 26 & 36 \\
+ & P-cores Only & 7 & 17 & 27 & 37 \\
+ & P-cores Pinned & 8 & 18 & 28 & 38 \\
+ & E-cores Only & 9 & 19 & 29 & 39 \\
+ & E-cores Pinned & 10 & 20 & 30 & 40 \\
+\hline
+\end{tabular}
+\legend{Fonte: Elaborado pelo autor.}
+\end{table}
